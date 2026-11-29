@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {installWeekStudy,patternMarkup,phraseRanges} from '../docs/week-study.mjs';
 import {resolveAudio} from '../docs/audio-source.mjs';
 import {practiceForLine,practiceSteps} from '../docs/practice-model.mjs';
+import {shuffledExamples} from '../docs/shadow-session.mjs';
 const weeks=JSON.parse(fs.readFileSync(new URL('../docs/weeks.json',import.meta.url))).weeks;
 const module=JSON.parse(fs.readFileSync(new URL('../docs/week-04-study.json',import.meta.url)));
 const study=installWeekStudy(weeks,module)[3];
@@ -47,4 +48,23 @@ test('all 18 workbook answers reconstruct the source answer sentences, including
  assert.equal(module.patterns.length,6);assert.equal(module.patterns.flatMap(p=>p.exercises).length,18);
  assert.equal(module.patterns[0].exercises[1].answer,'knee pain after your run');
  for(const p of module.patterns)for(const q of p.exercises){assert(q.ko&&q.before&&q.answer&&q.after);assert((q.before+q.answer+q.after).endsWith('?'));}
+});
+
+test('Week 5 adds its four patterns and 12 examples without changing the recorded dialogue',()=>{
+ const data=JSON.parse(fs.readFileSync(new URL('../docs/week-05-study.json',import.meta.url)));
+ const base=weeks.find(w=>w.id==='week-05');
+ const installed=installWeekStudy(weeks,data);
+ const week=installed.find(w=>w.id===base.id);
+ assert.notEqual(week,base);
+ assert.equal(installed[3],weeks[3]);
+ assert.equal(week.practice,base.practice);
+ assert.deepEqual(week.lines.map(({patternRanges,...line})=>line),base.lines);
+ assert.equal(week.study.patterns.length,4);
+ assert.equal(week.lines.filter(l=>l.patternRanges).length,5);
+ const examples=shuffledExamples(week.study.patterns);
+ assert.equal(new Set(examples.map(item=>item.id)).size,12);
+ for(const item of examples)assert.equal(phraseRanges(item.en,item.pattern.emphasis).length,item.pattern.emphasis.length);
+ for(const edit of [d=>d.baseScriptRevision='stale',d=>d.highlights[0].text+='!',d=>d.highlights[0].phrases=['missing'],d=>d.patterns[0].exercises.pop()]){
+   const stale=structuredClone(data);edit(stale);assert.equal(installWeekStudy(weeks,stale),weeks);
+ }
 });

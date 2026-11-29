@@ -9,6 +9,7 @@ import {resolveAudio} from '../docs/audio-source.mjs';
 
 const content=JSON.parse(fs.readFileSync(new URL('../docs/weeks.json',import.meta.url),'utf8'));
 const study=JSON.parse(fs.readFileSync(new URL('../docs/week-04-study.json',import.meta.url),'utf8'));
+const week5Study=JSON.parse(fs.readFileSync(new URL('../docs/week-05-study.json',import.meta.url),'utf8'));
 const release=JSON.parse(fs.readFileSync(new URL('../docs/free-weeks.json',import.meta.url),'utf8'));
 const appSource=fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/gm,'');
 
@@ -24,7 +25,7 @@ test('free release reuses Week 1 and displays canonical Week 3 as Week 2',()=>{
   for(const invalid of [undefined,null,'all',['week-99']])assert.throws(()=>selectPublishedWeeks(content.weeks,invalid));
 });
 
-async function load({free=false,hash='',failedRelease=false,failedStudy=false,staleStudy=false}={}){
+async function load({free=false,hash='',failedRelease=false,failedStudy=false,staleStudy=false,failedWeek5=false}={}){
   const elements=new Map(),requests=[],replaced=[];
   function element(id){
     if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',disabled:false,hidden:false,style:{},append(){},setAttribute(){},classList:{add(){},remove(){}}});
@@ -36,7 +37,11 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
     document:{documentElement:{dataset:free?{releaseConfig:'free-weeks.json'}:{}},querySelector:element,querySelectorAll(){return [];},addEventListener(){}},
     window:{addEventListener(){}},location:{hash},history:{replaceState(...args){replaced.push(args[2]);}},
     matchMedia:()=>({matches:false,addEventListener(){}}),setTimeout,clearTimeout,
-    fetch:async url=>{requests.push(url);return {ok:!((url==='free-weeks.json'&&failedRelease)||(url==='week-04-study.json'&&failedStudy)),json:async()=>url==='weeks.json'?content:url==='week-04-study.json'?(staleStudy?{...study,baseScriptRevision:'stale'}:study):release};},
+    fetch:async url=>{
+      requests.push(url);
+      const files={'weeks.json':content,'free-weeks.json':failedRelease?null:release,'week-04-study.json':failedStudy?null:staleStudy?{...study,baseScriptRevision:'stale'}:study,'week-05-study.json':failedWeek5?null:week5Study};
+      return {ok:Boolean(files[url]),json:async()=>files[url]};
+    },
   };
   vm.createContext(sandbox);vm.runInContext(appSource,sandbox);await tick();
   return {elements,requests,replaced};
@@ -44,12 +49,30 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
 
 test('main entry retains all weeks and never loads the free release list',async()=>{
   const result=await load({hash:'#week-04'});
-  assert.deepEqual(result.requests,['weeks.json','week-04-study.json']);
+  assert.deepEqual(result.requests,['weeks.json','week-04-study.json','week-05-study.json']);
   assert(result.elements.get('#content').innerHTML.includes('패턴 쉐도잉'));
   assert.equal((result.elements.get('#content').innerHTML.match(/data-play=/g)||[]).length,27);
   const nav=result.elements.get('#weeks').innerHTML;
   for(const week of content.weeks)assert(nav.includes(`data-week="${week.id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[3].shortTitle));
+});
+
+test('Week 5 renders the same tabs and all its existing dialogue playback buttons',async()=>{
+  const result=await load({hash:'#week-05',failedStudy:true});
+  const html=result.elements.get('#content').innerHTML;
+  assert(html.includes('aria-label="Week 5 학습"'));
+  assert(html.includes('패턴 쉐도잉'));
+  assert(html.includes('<strong class="pattern-frame">Based on</strong>'));
+  assert.equal((html.match(/data-play=/g)||[]).length,24);
+  assert.equal(result.elements.get('#playAll').disabled,false);
+});
+
+test('Week 5 falls back to its playable dialogue if the workbook is unavailable',async()=>{
+  const result=await load({hash:'#week-05',failedWeek5:true});
+  const html=result.elements.get('#content').innerHTML;
+  assert(!html.includes('role="tablist"'));
+  assert(html.includes('대화는 그대로 연습'));
+  assert.equal(result.elements.get('#playAll').disabled,false);
 });
 
 test('free entry cannot select canonical Week 2 with its URL hash',async()=>{

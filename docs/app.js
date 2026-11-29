@@ -1,6 +1,6 @@
 import {createBrowserVoice} from './shadow-voice.mjs?v=1';
-import {installWeekStudy,patternMarkup} from './week-study.mjs?v=2';
-import {createWorkbook} from './workbook-ui.mjs?v=3';
+import {installWeekStudy,patternMarkup} from './week-study.mjs?v=3';
+import {createWorkbook} from './workbook-ui.mjs?v=4';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
 import {selectPublishedWeeks} from './week-catalog.mjs?v=2';
@@ -46,7 +46,7 @@ function modeHint(){
   }
   return mode==='ko'?'한국어를 보고 외운 영어 대사를 떠올려 말해 보세요. 말풍선을 누르면 영어로 바뀝니다.':'대본 없이 말해 보세요. 말풍선을 누르면 한국어, 한 번 더 누르면 영어가 보여요.';
 }
-function studyTabs(){return week.study?`<div class="study-tabs" role="tablist" aria-label="Week 4 학습"><button type="button" id="dialogueTab" class="study-tab" role="tab" data-study-view="dialogue" aria-selected="${studyView==='dialogue'}" tabindex="${studyView==='dialogue'?0:-1}" aria-controls="dialogueView">대화 연습</button><button type="button" id="workbookTab" class="study-tab" role="tab" data-study-view="workbook" aria-selected="${studyView==='workbook'}" tabindex="${studyView==='workbook'?0:-1}" aria-controls="workbookView">패턴 쉐도잉</button></div>`:''}
+function studyTabs(){return week.study?`<div class="study-tabs" role="tablist" aria-label="${esc(week.label)} 학습"><button type="button" id="dialogueTab" class="study-tab" role="tab" data-study-view="dialogue" aria-selected="${studyView==='dialogue'}" tabindex="${studyView==='dialogue'?0:-1}" aria-controls="dialogueView">대화 연습</button><button type="button" id="workbookTab" class="study-tab" role="tab" data-study-view="workbook" aria-selected="${studyView==='workbook'}" tabindex="${studyView==='workbook'?0:-1}" aria-controls="workbookView">패턴 쉐도잉</button></div>`:''}
 function showStudyView(view){
   if(view!=='workbook')workbook.stop();practice.close();stop();studyView=view;
   $('#dialogueView').hidden=view!=='dialogue';$('#workbookView').hidden=view!=='workbook';
@@ -91,13 +91,20 @@ fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.
     weeks=selectPublishedWeeks(data.weeks,release.publishedWeekIds,release.displayLabels);
   }else{
     weeks=data.weeks;
-    let studyTimer;
-    try{
-      const data=await Promise.race([(async()=>{const response=await fetch('week-04-study.json',{cache:'no-cache'});if(!response.ok)throw Error();return response.json();})(),new Promise((_,reject)=>{studyTimer=setTimeout(()=>reject(new Error('study timeout')),6000);})]);
-      const installed=installWeekStudy(weeks,data);
-      if(installed===weeks)throw Error();
-      weeks=installed;
-    }catch{weeks=weeks.map(w=>w.id==='week-04'?{...w,studyUnavailable:true}:w);}finally{clearTimeout(studyTimer);}
+    const studyWeeks=['week-04','week-05'].filter(id=>weeks.some(w=>w.id===id));
+    const studies=await Promise.all(studyWeeks.map(async id=>{
+      let timer;
+      try{
+        const load=async()=>{const response=await fetch(`${id}-study.json`,{cache:'no-cache'});if(!response.ok)throw Error();return response.json();};
+        const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('study timeout')),6000);});
+        const study=await Promise.race([load(),timeout]);
+        return study?.weekId===id?study:null;
+      }catch{return null;}finally{clearTimeout(timer);}
+    }));
+    for(const [index,id] of studyWeeks.entries()){
+      const installed=installWeekStudy(weeks,studies[index]);
+      weeks=installed===weeks?weeks.map(w=>w.id===id?{...w,studyUnavailable:true}:w):installed;
+    }
   }
   if(!weeks.length){$('#content').innerHTML='<div class="empty"><h1>첫 대화를 준비하고 있어요</h1><p>새 주제가 등록되면 이곳에 표시됩니다.</p></div>';return;}
   let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{}
