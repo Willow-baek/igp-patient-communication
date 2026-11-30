@@ -3261,7 +3261,7 @@
       "title": "Addressing Patient Concerns",
       "shortTitle": "환자의 걱정에 답하기",
       "description": "환자의 걱정에 공감하고, 회복에 대한 질문에 답하며, 원하는 활동으로 조금씩 돌아가는 방법을 함께 이야기해요.",
-      "scenario": "앞선 상담에서 허리 상태에 대한 설명을 들은 John은 기대만큼 통증이 나아지지 않아 아직 걱정입니다. 예전처럼 달릴 수 있을지 피지오에게 묻습니다.",
+      "scenario": "앞선 상담에서 허리 상태에 대한 설명을 들은 John은 기대만큼 통증이 나아지지 않아 아직 걱정입니다. 예전처럼 달릴 수 있을지 피지오에게 묻습니다. 음성은 ElevenLabs에서 제작했습니다.",
       "audio": null,
       "expressions": [
         "I can understand why you're concerned",
@@ -3278,13 +3278,15 @@
           "speaker": "Patient",
           "turn": 1,
           "en": "I understand what you explained earlier, but I'm still a bit worried.",
-          "ko": "아까 설명해 주신 건 이해했는데, 아직 좀 걱정돼요."
+          "ko": "아까 설명해 주신 건 이해했는데, 아직 좀 걱정돼요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/01.m4a"
         },
         {
           "speaker": "Patient",
           "turn": 1,
           "en": "My back hasn't really improved over the past few weeks. Do you think it will get better?",
-          "ko": "지난 몇 주 동안 허리가 별로 나아지지 않았어요. 앞으로 좋아질까요?"
+          "ko": "지난 몇 주 동안 허리가 별로 나아지지 않았어요. 앞으로 좋아질까요?",
+          "audio": "audio/week-06/2026-11-30-v1/patient/02.m4a"
         },
         {
           "speaker": "Physio",
@@ -3296,7 +3298,11 @@
               "start": 0,
               "end": 37
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/03.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/03.m4a"
+          }
         },
         {
           "speaker": "Physio",
@@ -3308,25 +3314,35 @@
               "start": 0,
               "end": 21
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/04.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/04.m4a"
+          }
         },
         {
           "speaker": "Patient",
           "turn": 3,
           "en": "Yeah, especially because I haven't been able to run at all.",
-          "ko": "네, 특히 달리기를 전혀 못 하고 있어서요."
+          "ko": "네, 특히 달리기를 전혀 못 하고 있어서요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/05.m4a"
         },
         {
           "speaker": "Patient",
           "turn": 3,
           "en": "I'm worried I won't be able to run like I used to.",
-          "ko": "예전처럼 달리지 못할까 봐 걱정돼요."
+          "ko": "예전처럼 달리지 못할까 봐 걱정돼요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/06.m4a"
         },
         {
           "speaker": "Physio",
           "turn": 4,
           "en": "I remember you mentioned that you enjoy running.",
-          "ko": "달리기를 좋아하신다고 하셨죠."
+          "ko": "달리기를 좋아하신다고 하셨죠.",
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/07.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/07.m4a"
+          }
         },
         {
           "speaker": "Physio",
@@ -3338,31 +3354,45 @@
               "start": 0,
               "end": 47
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/08.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/08.m4a"
+          }
         },
         {
           "speaker": "Patient",
           "turn": 5,
           "en": "Definitely. I'm also worried that this might turn into a long-term problem.",
-          "ko": "그럼요. 이게 오래가는 문제로 이어질까 봐 걱정도 돼요."
+          "ko": "그럼요. 이게 오래가는 문제로 이어질까 봐 걱정도 돼요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/09.m4a"
         },
         {
           "speaker": "Patient",
           "turn": 5,
           "en": "What if my back never gets back to normal?",
-          "ko": "허리가 예전 상태로 돌아오지 않으면 어쩌죠?"
+          "ko": "허리가 예전 상태로 돌아오지 않으면 어쩌죠?",
+          "audio": "audio/week-06/2026-11-30-v1/patient/10.m4a"
         },
         {
           "speaker": "Physio",
           "turn": 6,
           "en": "I understand why that might be worrying you.",
-          "ko": "왜 그렇게 걱정되시는지 이해해요."
+          "ko": "왜 그렇게 걱정되시는지 이해해요.",
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/11.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/11.m4a"
+          }
         },
         {
           "speaker": "Physio",
           "turn": 6,
           "en": "But having symptoms for a few weeks doesn't necessarily mean you're going to have ongoing problems.",
-          "ko": "하지만 증상이 몇 주 동안 이어졌다고 해서 앞으로도 계속 문제가 생긴다는 뜻은 아니에요."
+          "ko": "하지만 증상이 몇 주 동안 이어졌다고 해서 앞으로도 계속 문제가 생긴다는 뜻은 아니에요.",
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/12.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/12.m4a"
+          }
         },
         {
           "speaker": "Physio",
@@ -3374,19 +3404,28 @@
               "start": 0,
               "end": 76
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/13.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/13.m4a"
+          }
         },
         {
           "speaker": "Patient",
           "turn": 7,
           "en": "That's reassuring. Do you think I should avoid running completely for now?",
-          "ko": "그렇게 말씀해 주시니 안심이 되네요. 당분간 달리기는 아예 하지 않는 게 좋을까요?"
+          "ko": "그렇게 말씀해 주시니 안심이 되네요. 당분간 달리기는 아예 하지 않는 게 좋을까요?",
+          "audio": "audio/week-06/2026-11-30-v1/patient/14.m4a"
         },
         {
           "speaker": "Physio",
           "turn": 8,
           "en": "Not necessarily.",
-          "ko": "꼭 그럴 필요는 없어요."
+          "ko": "꼭 그럴 필요는 없어요.",
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/15.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/15.m4a"
+          }
         },
         {
           "speaker": "Physio",
@@ -3398,19 +3437,28 @@
               "start": 0,
               "end": 61
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/16.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/16.m4a"
+          }
         },
         {
           "speaker": "Patient",
           "turn": 9,
           "en": "Okay. I just don't want to make things worse.",
-          "ko": "알겠어요. 더 나빠지지만 않았으면 좋겠어요."
+          "ko": "알겠어요. 그냥 더 악화시키고 싶지 않아요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/17.m4a"
         },
         {
           "speaker": "Physio",
           "turn": 10,
           "en": "That's understandable.",
-          "ko": "그런 마음이 드는 건 당연해요."
+          "ko": "그런 마음이 드는 건 당연해요.",
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/18.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/18.m4a"
+          }
         },
         {
           "speaker": "Physio",
@@ -3426,13 +3474,18 @@
               "start": 52,
               "end": 76
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/19.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/19.m4a"
+          }
         },
         {
           "speaker": "Patient",
           "turn": 11,
           "en": "Yeah, that sounds good. I'll let you know if anything worries me.",
-          "ko": "네, 좋아요. 걱정되는 게 있으면 말씀드릴게요."
+          "ko": "네, 좋아요. 걱정되는 게 있으면 말씀드릴게요.",
+          "audio": "audio/week-06/2026-11-30-v1/patient/20.m4a"
         },
         {
           "speaker": "Physio",
@@ -3444,7 +3497,11 @@
               "start": 12,
               "end": 44
             }
-          ]
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/2026-11-30-v1/female/21.m4a",
+            "male": "audio/week-06/2026-11-30-v1/male/21.m4a"
+          }
         }
       ],
       "patient": {
@@ -3452,14 +3509,77 @@
         "name": "John Thompson"
       },
       "physioAudio": {
-        "female": null,
-        "male": null
+        "female": "audio/week-06/2026-11-30-v1/female/full.m4a",
+        "male": "audio/week-06/original/W6_PT_male.mp3"
       },
-      "patientAudio": null,
+      "patientAudio": "audio/week-06/original/W6_pt.mp3",
       "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
       "source": {
         "type": "google-docs",
         "url": "https://docs.google.com/document/d/12ICQDlhwW27aswKXWDUX8OxQ6GnuPGyWQXOxxTHngME"
+      },
+      "practice": {
+        "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
+        "units": [
+          {
+            "id": "w6-line-01",
+            "lines": [
+              0
+            ],
+            "speaker": "Patient",
+            "text": "I understand what you explained earlier, but I'm still a bit worried.",
+            "chunks": [
+              "I understand what you explained earlier,",
+              "but I'm still a bit worried."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-13",
+            "lines": [
+              12
+            ],
+            "speaker": "Physio",
+            "text": "Many people recover well, even when symptoms take a little longer to settle.",
+            "chunks": [
+              "Many people recover well,",
+              "even when symptoms take a little longer to settle."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
+              }
+            }
+          }
+        ]
       }
     }
   ]

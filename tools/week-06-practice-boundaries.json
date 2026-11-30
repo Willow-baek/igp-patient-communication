@@ -1,0 +1,79 @@
+{
+  "week": "week-06",
+  "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
+  "assetVersion": "practice-2026-11-30-v1",
+  "units": [
+    {
+      "id": "w6-line-01",
+      "lines": [
+        0
+      ],
+      "speaker": "Patient",
+      "text": "I understand what you explained earlier, but I'm still a bit worried.",
+      "chunks": [
+        "I understand what you explained earlier,",
+        "but I'm still a bit worried."
+      ]
+    },
+    {
+      "id": "w6-line-13",
+      "lines": [
+        12
+      ],
+      "speaker": "Physio",
+      "text": "Many people recover well, even when symptoms take a little longer to settle.",
+      "chunks": [
+        "Many people recover well,",
+        "even when symptoms take a little longer to settle."
+      ]
+    }
+  ],
+  "tracks": {
+    "patient": [
+      {
+        "unit": 0,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 0,
+        "cuts": [
+          1.575
+        ],
+        "end": 2.95,
+        "tailPadding": [
+          0.035,
+          0
+        ]
+      }
+    ],
+    "female": [
+      {
+        "unit": 1,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 19.19,
+        "cuts": [
+          20.63
+        ],
+        "end": 22.84,
+        "tailPadding": [
+          0.008,
+          0
+        ],
+        "gainDb": 10.45
+      }
+    ],
+    "male": [
+      {
+        "unit": 1,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 20.03,
+        "cuts": [
+          21.66
+        ],
+        "end": 24.05,
+        "tailPadding": [
+          0.16,
+          0
+        ]
+      }
+    ]
+  }
+}

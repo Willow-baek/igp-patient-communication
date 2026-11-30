@@ -1,0 +1,261 @@
+{
+  "week": "week-06",
+  "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
+  "generation": {
+    "service": "ElevenLabs",
+    "model": "Eleven Multilingual v2",
+    "voices": {
+      "female": "Rachel - Fun, Casual, Australian Woman, English speaker",
+      "male": "Australian Neutral - Calm / Professional",
+      "patient": "John C"
+    }
+  },
+  "sourceMeasurements": {
+    "female": {
+      "lufs": -34.8,
+      "truePeakDbfs": -15,
+      "bubbleMedianLufs": -34.3,
+      "gainDb": 10.45,
+      "playback": {
+        "lufs": -24.3,
+        "truePeakDbfs": -4.6
+      }
+    },
+    "male": {
+      "lufs": -24.2,
+      "truePeakDbfs": -2.2,
+      "bubbleMedianLufs": -23.85
+    },
+    "patient": {
+      "lufs": -17.8,
+      "truePeakDbfs": -0.8
+    }
+  },
+  "tracks": {
+    "female": {
+      "original": "audio/week-06/original/W6_PT_female.mp3",
+      "sha256": "bbc32f608f3a7310006c787d3f6a7bacb8bbe174f7a078b667dc2dd3628209a4",
+      "fullPlaybackSource": "audio/week-06/2026-11-30-v1/female/full.m4a",
+      "clips": [
+        {
+          "line": 3,
+          "start": 0,
+          "end": 2.16,
+          "audio": "audio/week-06/2026-11-30-v1/female/03.m4a"
+        },
+        {
+          "line": 4,
+          "start": 2.46,
+          "end": 6,
+          "audio": "audio/week-06/2026-11-30-v1/female/04.m4a"
+        },
+        {
+          "line": 7,
+          "start": 6.61,
+          "end": 8.84,
+          "audio": "audio/week-06/2026-11-30-v1/female/07.m4a"
+        },
+        {
+          "line": 8,
+          "start": 9.17,
+          "end": 11.36,
+          "audio": "audio/week-06/2026-11-30-v1/female/08.m4a"
+        },
+        {
+          "line": 11,
+          "start": 11.87,
+          "end": 14.21,
+          "audio": "audio/week-06/2026-11-30-v1/female/11.m4a"
+        },
+        {
+          "line": 12,
+          "start": 14.23,
+          "end": 18.88,
+          "audio": "audio/week-06/2026-11-30-v1/female/12.m4a"
+        },
+        {
+          "line": 13,
+          "start": 19.19,
+          "end": 22.84,
+          "audio": "audio/week-06/2026-11-30-v1/female/13.m4a"
+        },
+        {
+          "line": 15,
+          "start": 23.13,
+          "end": 24.35,
+          "audio": "audio/week-06/2026-11-30-v1/female/15.m4a"
+        },
+        {
+          "line": 16,
+          "start": 24.36,
+          "end": 29.85,
+          "audio": "audio/week-06/2026-11-30-v1/female/16.m4a"
+        },
+        {
+          "line": 18,
+          "start": 30.56,
+          "end": 31.92,
+          "audio": "audio/week-06/2026-11-30-v1/female/18.m4a"
+        },
+        {
+          "line": 19,
+          "start": 32.63,
+          "end": 37.9,
+          "audio": "audio/week-06/2026-11-30-v1/female/19.m4a"
+        },
+        {
+          "line": 21,
+          "start": 38.81,
+          "end": 42.1616,
+          "audio": "audio/week-06/2026-11-30-v1/female/21.m4a"
+        }
+      ]
+    },
+    "male": {
+      "original": "audio/week-06/original/W6_PT_male.mp3",
+      "sha256": "4df309ef32aee576c93796246b27ad3f88acbe61f2cf7d6311c92178a8ab013b",
+      "fullPlaybackSource": "audio/week-06/original/W6_PT_male.mp3",
+      "clips": [
+        {
+          "line": 3,
+          "start": 0,
+          "end": 2.08,
+          "audio": "audio/week-06/2026-11-30-v1/male/03.m4a"
+        },
+        {
+          "line": 4,
+          "start": 2.37,
+          "end": 5.95,
+          "audio": "audio/week-06/2026-11-30-v1/male/04.m4a"
+        },
+        {
+          "line": 7,
+          "start": 6.79,
+          "end": 9.26,
+          "audio": "audio/week-06/2026-11-30-v1/male/07.m4a"
+        },
+        {
+          "line": 8,
+          "start": 9.56,
+          "end": 11.78,
+          "audio": "audio/week-06/2026-11-30-v1/male/08.m4a"
+        },
+        {
+          "line": 11,
+          "start": 12.09,
+          "end": 14.72,
+          "audio": "audio/week-06/2026-11-30-v1/male/11.m4a"
+        },
+        {
+          "line": 12,
+          "start": 14.93,
+          "end": 19.71,
+          "audio": "audio/week-06/2026-11-30-v1/male/12.m4a"
+        },
+        {
+          "line": 13,
+          "start": 20.03,
+          "end": 24.05,
+          "audio": "audio/week-06/2026-11-30-v1/male/13.m4a"
+        },
+        {
+          "line": 15,
+          "start": 24.28,
+          "end": 25.46,
+          "audio": "audio/week-06/2026-11-30-v1/male/15.m4a"
+        },
+        {
+          "line": 16,
+          "start": 25.78,
+          "end": 31.28,
+          "audio": "audio/week-06/2026-11-30-v1/male/16.m4a"
+        },
+        {
+          "line": 18,
+          "start": 31.55,
+          "end": 32.78,
+          "audio": "audio/week-06/2026-11-30-v1/male/18.m4a"
+        },
+        {
+          "line": 19,
+          "start": 33.03,
+          "end": 37.25,
+          "audio": "audio/week-06/2026-11-30-v1/male/19.m4a"
+        },
+        {
+          "line": 21,
+          "start": 37.48,
+          "end": 40.1501,
+          "audio": "audio/week-06/2026-11-30-v1/male/21.m4a"
+        }
+      ]
+    },
+    "patient": {
+      "original": "audio/week-06/original/W6_pt.mp3",
+      "sha256": "aa1c6c42abc23b5eb97371f0a719f9b7cac4712981028a86ccf53e2b3159370f",
+      "fullPlaybackSource": "audio/week-06/original/W6_pt.mp3",
+      "clips": [
+        {
+          "line": 1,
+          "start": 0,
+          "end": 2.95,
+          "audio": "audio/week-06/2026-11-30-v1/patient/01.m4a"
+        },
+        {
+          "line": 2,
+          "start": 3.75,
+          "end": 7.97,
+          "audio": "audio/week-06/2026-11-30-v1/patient/02.m4a"
+        },
+        {
+          "line": 5,
+          "start": 8.83,
+          "end": 11.79,
+          "audio": "audio/week-06/2026-11-30-v1/patient/05.m4a"
+        },
+        {
+          "line": 6,
+          "start": 12.29,
+          "end": 14.4,
+          "audio": "audio/week-06/2026-11-30-v1/patient/06.m4a"
+        },
+        {
+          "line": 9,
+          "start": 14.97,
+          "end": 19.55,
+          "audio": "audio/week-06/2026-11-30-v1/patient/09.m4a"
+        },
+        {
+          "line": 10,
+          "start": 20.07,
+          "end": 21.97,
+          "audio": "audio/week-06/2026-11-30-v1/patient/10.m4a"
+        },
+        {
+          "line": 14,
+          "start": 22.68,
+          "end": 26.42,
+          "audio": "audio/week-06/2026-11-30-v1/patient/14.m4a"
+        },
+        {
+          "line": 17,
+          "start": 27.26,
+          "end": 29.9,
+          "audio": "audio/week-06/2026-11-30-v1/patient/17.m4a"
+        },
+        {
+          "line": 20,
+          "start": 30.39,
+          "end": 33.0188,
+          "audio": "audio/week-06/2026-11-30-v1/patient/20.m4a"
+        }
+      ]
+    }
+  },
+  "verification": {
+    "method": "Whisper small.en, compared with the script after normalizing case and punctuation",
+    "dialogueClipsMatched": 33,
+    "practiceClipsMatched": 9,
+    "directListeningReview": false
+  }
+}

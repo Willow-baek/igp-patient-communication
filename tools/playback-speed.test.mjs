@@ -120,3 +120,27 @@ test('the 27-bubble Week 4 study dialogue plays all sentences in order for both 
   a.audio.onended();assert.equal(a.element('#playAll').textContent,'전체 듣기');
  }
 });
+
+test('Week 6 full listening reaches all 21 bubbles with a fixed patient voice',async()=>{
+  const index=content.findIndex(week=>week.id==='week-06');
+  const week=content[index];
+  const patientUrls=[];
+  assert.equal(week.lines.length,21);
+  for(const voice of ['female','male']){
+    const a=app(index,voice);
+    await a.play(0,true);
+    for(const [lineIndex,line] of week.lines.entries()){
+      if(lineIndex>0)await a.next();
+      const url=a.audio.plays.at(-1).url;
+      assert.match(url,new RegExp(`^audio/week-06/[^/]+/${line.speaker==='Patient'?'patient':voice}/`));
+      assert(fs.statSync(new URL('../docs/'+url,import.meta.url)).size>0);
+      if(line.speaker==='Patient'){
+        if(voice==='female')patientUrls[lineIndex]=url;
+        else assert.equal(url,patientUrls[lineIndex]);
+      }
+      a.audio.onended();
+    }
+    assert.equal(a.audio.plays.length,week.lines.length);
+    assert.equal(a.element('#playAll').textContent,'전체 듣기');
+  }
+});
