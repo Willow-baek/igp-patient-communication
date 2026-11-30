@@ -13,12 +13,13 @@ const week5Study=JSON.parse(fs.readFileSync(new URL('../docs/week-05-study.json'
 const release=JSON.parse(fs.readFileSync(new URL('../docs/free-weeks.json',import.meta.url),'utf8'));
 const appSource=fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/gm,'');
 
-test('free release reuses Week 1 and displays canonical Week 3 as Week 2',()=>{
-  assert.deepEqual(release.publishedWeekIds,['week-01','week-03']);
+test('free release reuses Week 1 and relabels canonical Weeks 3 and 4',()=>{
+  assert.deepEqual(release.publishedWeekIds,['week-01','week-03','week-04']);
   const initial=selectPublishedWeeks(content.weeks,release.publishedWeekIds,release.displayLabels);
   assert.equal(initial[0],content.weeks[0]);
   assert.deepEqual(initial[1],{...content.weeks[2],label:'Week 2'});
   assert.equal(initial[1].lines,content.weeks[2].lines);
+  assert.deepEqual(initial[2],{...content.weeks[3],label:'Week 3'});
   assert.equal(content.weeks[2].label,'Week 3');
   assert.deepEqual(selectPublishedWeeks(content.weeks,['week-03','week-01','week-02']).map(w=>w.id),['week-01','week-02','week-03']);
   assert.deepEqual(selectPublishedWeeks(content.weeks,[]),[]);
@@ -77,13 +78,25 @@ test('Week 5 falls back to its playable dialogue if the workbook is unavailable'
 
 test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
   const result=await load({free:true,hash:'#week-02'});
-  assert.deepEqual(result.requests,['weeks.json','free-weeks.json']);
+  assert.deepEqual(result.requests,['weeks.json','free-weeks.json','week-04-study.json']);
   const nav=result.elements.get('#weeks').innerHTML;
   assert(nav.includes('data-week="week-01"'));
   assert(nav.includes('data-week="week-03"'));
-  for(const id of ['week-02','week-04'])assert(!nav.includes(`data-week="${id}"`));
+  assert(nav.includes('data-week="week-04"'));
+  for(const id of ['week-02','week-05'])assert(!nav.includes(`data-week="${id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[0].title));
   assert.deepEqual(result.replaced,['#week-01']);
+});
+
+test('free Week 3 reuses the full Week 4 dialogue and workbook under its free label',async()=>{
+  const result=await load({free:true,hash:'#week-04'});
+  assert.equal(result.elements.get('#currentWeek').textContent,'Week 3');
+  const html=result.elements.get('#content').innerHTML;
+  assert(html.includes('aria-label="Week 3 학습"'));
+  assert(html.includes('패턴 쉐도잉'));
+  assert.equal((html.match(/data-play=/g)||[]).length,27);
+  assert.equal(result.elements.get('#playAll').disabled,false);
+  assert.deepEqual(result.replaced,[]);
 });
 
 test('the free Week 3 link opens the shared dialogue under the Week 2 label',async()=>{

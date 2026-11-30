@@ -15,7 +15,7 @@
 - ASR 검증과 직접 청취 검수를 구분한다. 배포 성공을 확인하고 사용자가 검수할 링크를 제공한다.
 - 기능 변경 시 문서를 최종 동작에 맞춰 정리한다. 불필요한 승인 단계나 매주 자동 실행 일정은 추가하지 않는다.
 
-- 무료 공개 페이지는 `docs/free.html`, 공개 주차 목록은 `docs/free-weeks.json`이다. 현재 Week 1과 무료 Week 2를 표시한다. 무료 Week 2는 기존 Week 3 자료를 사용하며 `displayLabels`에서 `week-03`의 화면 이름만 지정한다. 이후 공개할 원본 주차 id는 `publishedWeekIds`에 추가한다. 기존 전체 페이지와 원본 자료·오디오·기능을 공유한다. `docs/index.html`을 수정한 뒤 `node tools/build-free-page.mjs`로 무료 화면을 갱신한다.
+- 무료 공개 페이지는 `docs/free.html`, 공개 주차 목록은 `docs/free-weeks.json`이다. 현재 Week 1·2·3을 표시한다. 무료 Week 2와 Week 3은 각각 전체 앱의 Week 3과 Week 4를 사용하며 `displayLabels`에서 화면 이름을 지정한다. 이후 공개할 원본 주차 id는 `publishedWeekIds`에 추가한다. 기존 전체 페이지와 원본 자료·오디오·기능을 공유한다. `docs/index.html`을 수정한 뒤 `node tools/build-free-page.mjs`로 무료 화면을 갱신한다.
 
 - `free.html`에만 공통 비밀번호 편의 입장을 유지한다. 확인 전 학습 UI·학습 데이터 로딩을 보류하고 확인 후 기존 공유 앱을 실행한다. `docs/free-access.json`은 salt·SHA-256 digest·version만 보관하고 문서에 평문 비밀번호를 쓰지 않는다. localStorage의 `version:digest` 확인값으로 재방문을 기억하며 설정 교체·사이트 데이터 삭제 시 다시 입력한다. 저장 차단 시 현재 페이지 입장은 허용하되 재방문은 다시 확인한다. 생성기는 입장 HTML·CSS·`free-entry.mjs`를 삽입하고 `data-study-app`에 공유 앱의 현재 버전을 보존한다. 서버 인증·비공개 자료라고 설명하지 않는다. 기존 전체 페이지와 정적 자산은 직접 접근 가능한 공개 상태다.
 
@@ -25,8 +25,8 @@
 
 - Week 4 전체 수동 구분의 최신 기준은 `tools/week-04-all-manual-v7.json`이며 마지막 재현 단계는 `python tools/build-week-04-all-manual-practice.py`다. 20개 말풍선에 사용자 지정 70구간을 적용한다. 사용자가 마침표를 가로질러 한 구간으로 표시한 부분도 그대로 유지한다. 이전 첫 환자 v6 구분으로 되돌리지 않는다.
 
-- 기존 전체 앱의 Week 4 시험 버전은 `docs/week-04-study.json`이다. `docs/weeks.json`·v7 원본·무료 앱은 유지하고, 기존 앱에서만 대본 버전·원본 말풍선을 검증해 27개 말풍선으로 교체한다. 환자 문장 경계를 우선하며 v7의 문장 사이를 가로지르는 한 구간만 나눈다. 최종 시험 빌드는 v7 뒤 `python tools/build-week-04-study.py`다. 24개 말풍선에서 나눠 연습을 제공하고 짧은 3개는 일반 재생한다.
+- 전체 앱 Week 4와 무료 앱 Week 3은 `docs/week-04-study.json`을 공유한다. `docs/weeks.json`과 v7 원본을 보존하고, 앱에서 대본 버전·원본 말풍선을 검증해 27개 말풍선으로 교체한다. 환자 문장 경계를 우선하며 v7의 문장 사이를 가로지르는 한 구간만 나눈다. 최종 시험 빌드는 v7 뒤 `python tools/build-week-04-study.py`다. 24개 말풍선에서 나눠 연습을 제공하고 짧은 3개는 일반 재생한다.
 - Week 4 본문은 대화 연습 / 패턴 쉐도잉 두 탭이며 왼쪽 목록은 주차 선택만 담당한다. 영어 패턴은 기본 볼드, 나눠 연습 중에는 구간 강조가 우선한다. `tools/week-04-workbook-patterns.json`의 6개 패턴·18개 예문을 무작위로 중복 없이 듣고 따라 말한다. 음성→발화 시간→다음 예문이며 18개 후에는 끝난다. 문장전체·빈칸·한국어·가리기는 수동 선택이다. 퀴즈·타이핑·채점은 제거했다. 탭·주차 이동·브라우저 탭 숨김 시 음성과 타이머를 중단한다.
-- 시험용 패턴 예문에만 기기의 영어 읽기 음성을 사용한다(2026-11-22 사용자 선택). 원래 대화의 고정 ElevenLabs 보이스를 대체하지 않는다. 음성 엔진은 `docs/shadow-voice.mjs`, 순서·대기는 `docs/shadow-session.mjs`로 분리한다. 원본 오류 1-2는 사용자 승인으로 knee pain을 사용한다. 무료 앱·다른 주차로의 확대는 추가 요청을 따른다.
+- 시험용 패턴 예문에만 기기의 영어 읽기 음성을 사용한다(2026-11-22 사용자 선택). 원래 대화의 고정 ElevenLabs 보이스를 대체하지 않는다. 음성 엔진은 `docs/shadow-voice.mjs`, 순서·대기는 `docs/shadow-session.mjs`로 분리한다. 원본 오류 1-2는 사용자 승인으로 knee pain을 사용한다. 다른 주차의 공개는 추가 요청을 따른다.
 
 - 기존 전체 앱의 Week 5에도 Week 4와 같은 대화 연습·패턴 쉐도잉 탭을 제공한다. `docs/week-05-study.json`에서 제공된 워크북의 4개 패턴·12개 예문과 영어 말풍선의 고정 표현을 관리한다. 대본 버전과 강조 대상 원문을 확인한 뒤 적용하며 기존 24개 말풍선·ElevenLabs 음성·나눠 연습 38구간을 사용한다.

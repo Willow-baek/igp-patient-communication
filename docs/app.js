@@ -91,20 +91,20 @@ fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.
     weeks=selectPublishedWeeks(data.weeks,release.publishedWeekIds,release.displayLabels);
   }else{
     weeks=data.weeks;
-    const studyWeeks=['week-04','week-05'].filter(id=>weeks.some(w=>w.id===id));
-    const studies=await Promise.all(studyWeeks.map(async id=>{
-      let timer;
-      try{
-        const load=async()=>{const response=await fetch(`${id}-study.json`,{cache:'no-cache'});if(!response.ok)throw Error();return response.json();};
-        const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('study timeout')),6000);});
-        const study=await Promise.race([load(),timeout]);
-        return study?.weekId===id?study:null;
-      }catch{return null;}finally{clearTimeout(timer);}
-    }));
-    for(const [index,id] of studyWeeks.entries()){
-      const installed=installWeekStudy(weeks,studies[index]);
-      weeks=installed===weeks?weeks.map(w=>w.id===id?{...w,studyUnavailable:true}:w):installed;
-    }
+  }
+  const studyWeeks=['week-04','week-05'].filter(id=>weeks.some(w=>w.id===id));
+  const studies=await Promise.all(studyWeeks.map(async id=>{
+    let timer;
+    try{
+      const load=async()=>{const response=await fetch(`${id}-study.json`,{cache:'no-cache'});if(!response.ok)throw Error();return response.json();};
+      const timeout=new Promise((_,reject)=>{timer=setTimeout(()=>reject(new Error('study timeout')),6000);});
+      const study=await Promise.race([load(),timeout]);
+      return study?.weekId===id?study:null;
+    }catch{return null;}finally{clearTimeout(timer);}
+  }));
+  for(const [index,id] of studyWeeks.entries()){
+    const installed=installWeekStudy(weeks,studies[index]);
+    weeks=installed===weeks?weeks.map(w=>w.id===id?{...w,studyUnavailable:true}:w):installed;
   }
   if(!weeks.length){$('#content').innerHTML='<div class="empty"><h1>첫 대화를 준비하고 있어요</h1><p>새 주제가 등록되면 이곳에 표시됩니다.</p></div>';return;}
   let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{}
