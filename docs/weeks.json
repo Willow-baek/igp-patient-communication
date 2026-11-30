@@ -3284,9 +3284,16 @@
         {
           "speaker": "Patient",
           "turn": 1,
-          "en": "My back hasn't really improved over the past few weeks. Do you think it will get better?",
-          "ko": "지난 몇 주 동안 허리가 별로 나아지지 않았어요. 앞으로 좋아질까요?",
-          "audio": "audio/week-06/2026-11-30-v1/patient/02.m4a"
+          "en": "My back hasn't really improved over the past few weeks.",
+          "ko": "지난 몇 주 동안 허리가 별로 나아지지 않았어요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/02.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 1,
+          "en": "Do you think it will get better?",
+          "ko": "앞으로 좋아질까요?",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/03.m4a"
         },
         {
           "speaker": "Physio",
@@ -3363,9 +3370,16 @@
         {
           "speaker": "Patient",
           "turn": 5,
-          "en": "Definitely. I'm also worried that this might turn into a long-term problem.",
-          "ko": "그럼요. 이게 오래가는 문제로 이어질까 봐 걱정도 돼요.",
-          "audio": "audio/week-06/2026-11-30-v1/patient/09.m4a"
+          "en": "Definitely.",
+          "ko": "그럼요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/10.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 5,
+          "en": "I'm also worried that this might turn into a long-term problem.",
+          "ko": "이게 오래가는 문제로 이어질까 봐 걱정도 돼요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/11.m4a"
         },
         {
           "speaker": "Patient",
@@ -3413,9 +3427,16 @@
         {
           "speaker": "Patient",
           "turn": 7,
-          "en": "That's reassuring. Do you think I should avoid running completely for now?",
-          "ko": "그렇게 말씀해 주시니 안심이 되네요. 당분간 달리기는 아예 하지 않는 게 좋을까요?",
-          "audio": "audio/week-06/2026-11-30-v1/patient/14.m4a"
+          "en": "That's reassuring.",
+          "ko": "그렇게 말씀해 주시니 안심이 되네요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/16.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 7,
+          "en": "Do you think I should avoid running completely for now?",
+          "ko": "당분간 달리기는 아예 하지 않는 게 좋을까요?",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/17.m4a"
         },
         {
           "speaker": "Physio",
@@ -3446,9 +3467,16 @@
         {
           "speaker": "Patient",
           "turn": 9,
-          "en": "Okay. I just don't want to make things worse.",
-          "ko": "알겠어요. 그냥 더 악화시키고 싶지 않아요.",
-          "audio": "audio/week-06/2026-11-30-v1/patient/17.m4a"
+          "en": "Okay.",
+          "ko": "알겠어요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/20.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 9,
+          "en": "I just don't want to make things worse.",
+          "ko": "그냥 더 악화시키고 싶지 않아요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/21.m4a"
         },
         {
           "speaker": "Physio",
@@ -3463,44 +3491,73 @@
         {
           "speaker": "Physio",
           "turn": 10,
-          "en": "We'll take it gradually and adjust things as we go. There's no need to rush.",
-          "ko": "천천히 진행하면서 상황에 맞게 조절할 거예요. 서두를 필요는 없어요.",
+          "en": "We'll take it gradually and adjust things as we go.",
+          "ko": "천천히 진행하면서 상황에 맞게 조절할 거예요.",
           "patternRanges": [
             {
               "start": 0,
               "end": 51
-            },
-            {
-              "start": 52,
-              "end": 76
             }
           ],
           "audioVoices": {
-            "female": "audio/week-06/2026-11-30-v1/female/19.m4a",
-            "male": "audio/week-06/2026-11-30-v1/male/19.m4a"
+            "female": "audio/week-06/sentences-2026-11-30-v2/female/23.m4a",
+            "male": "audio/week-06/sentences-2026-11-30-v2/male/23.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 10,
+          "en": "There's no need to rush.",
+          "ko": "서두를 필요는 없어요.",
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "audioVoices": {
+            "female": "audio/week-06/sentences-2026-11-30-v2/female/24.m4a",
+            "male": "audio/week-06/sentences-2026-11-30-v2/male/24.m4a"
           }
         },
         {
           "speaker": "Patient",
           "turn": 11,
-          "en": "Yeah, that sounds good. I'll let you know if anything worries me.",
-          "ko": "네, 좋아요. 걱정되는 게 있으면 말씀드릴게요.",
-          "audio": "audio/week-06/2026-11-30-v1/patient/20.m4a"
+          "en": "Yeah, that sounds good.",
+          "ko": "네, 좋아요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/25.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 11,
+          "en": "I'll let you know if anything worries me.",
+          "ko": "걱정되는 게 있으면 말씀드릴게요.",
+          "audio": "audio/week-06/sentences-2026-11-30-v2/patient/26.m4a"
         },
         {
           "speaker": "Physio",
           "turn": 12,
-          "en": "Absolutely. We can work through it together.",
-          "ko": "물론이죠. 함께 해결해 나갈 수 있어요.",
+          "en": "Absolutely.",
+          "ko": "물론이죠.",
+          "audioVoices": {
+            "female": "audio/week-06/sentences-2026-11-30-v2/female/27.m4a",
+            "male": "audio/week-06/sentences-2026-11-30-v2/male/27.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 12,
+          "en": "We can work through it together.",
+          "ko": "함께 해결해 나갈 수 있어요.",
           "patternRanges": [
             {
-              "start": 12,
-              "end": 44
+              "start": 0,
+              "end": 32
             }
           ],
           "audioVoices": {
-            "female": "audio/week-06/2026-11-30-v1/female/21.m4a",
-            "male": "audio/week-06/2026-11-30-v1/male/21.m4a"
+            "female": "audio/week-06/sentences-2026-11-30-v2/female/28.m4a",
+            "male": "audio/week-06/sentences-2026-11-30-v2/male/28.m4a"
           }
         }
       ],
@@ -3513,13 +3570,13 @@
         "male": "audio/week-06/original/W6_PT_male.mp3"
       },
       "patientAudio": "audio/week-06/original/W6_pt.mp3",
-      "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
+      "scriptRevision": "2026-11-30-google-docs-week-06-day-02-sentences-v2",
       "source": {
         "type": "google-docs",
         "url": "https://docs.google.com/document/d/12ICQDlhwW27aswKXWDUX8OxQ6GnuPGyWQXOxxTHngME"
       },
       "practice": {
-        "scriptRevision": "2026-11-30-google-docs-week-06-day-02",
+        "scriptRevision": "2026-11-30-google-docs-week-06-day-02-sentences-v2",
         "units": [
           {
             "id": "w6-line-01",
@@ -3546,9 +3603,188 @@
             }
           },
           {
+            "id": "w6-line-02",
+            "lines": [
+              1
+            ],
+            "speaker": "Patient",
+            "text": "My back hasn't really improved over the past few weeks.",
+            "chunks": [
+              "My back hasn't really improved",
+              "over the past few weeks."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-05",
+            "lines": [
+              4
+            ],
+            "speaker": "Physio",
+            "text": "It can be frustrating when things aren't improving as quickly as you'd hoped.",
+            "chunks": [
+              "It can be frustrating",
+              "when things aren't improving as quickly as you'd hoped."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-06",
+            "lines": [
+              5
+            ],
+            "speaker": "Patient",
+            "text": "Yeah, especially because I haven't been able to run at all.",
+            "chunks": [
+              "Yeah,",
+              "especially because I haven't been able to run at all."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-08",
+            "lines": [
+              7
+            ],
+            "speaker": "Physio",
+            "text": "I remember you mentioned that you enjoy running.",
+            "chunks": [
+              "I remember you mentioned",
+              "that you enjoy running."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-11",
+            "lines": [
+              10
+            ],
+            "speaker": "Patient",
+            "text": "I'm also worried that this might turn into a long-term problem.",
+            "chunks": [
+              "I'm also worried",
+              "that this might turn into a long-term problem."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-14",
+            "lines": [
+              13
+            ],
+            "speaker": "Physio",
+            "text": "But having symptoms for a few weeks doesn't necessarily mean you're going to have ongoing problems.",
+            "chunks": [
+              "But having symptoms for a few weeks",
+              "doesn't necessarily mean",
+              "you're going to have ongoing problems."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/build-2.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/build-2.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/full.m4a"
+              }
+            }
+          },
+          {
             "id": "w6-line-13",
             "lines": [
-              12
+              14
             ],
             "speaker": "Physio",
             "text": "Many people recover well, even when symptoms take a little longer to settle.",
@@ -3576,6 +3812,74 @@
                   "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
                 ],
                 "full": "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-19",
+            "lines": [
+              18
+            ],
+            "speaker": "Physio",
+            "text": "We can look at how your back responds to different activities and gradually work towards getting you back to running.",
+            "chunks": [
+              "We can look at how your back responds to different activities",
+              "and gradually work towards getting you back to running."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-23",
+            "lines": [
+              22
+            ],
+            "speaker": "Physio",
+            "text": "We'll take it gradually and adjust things as we go.",
+            "chunks": [
+              "We'll take it gradually",
+              "and adjust things as we go."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/full.m4a"
               }
             }
           }

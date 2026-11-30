@@ -77,7 +77,9 @@ Eleven Multilingual v2로 생성한 원본 MP3 세 개는 `W5/`와 `docs/audio/w
 
 Week 5의 13개 말풍선에 38개 구간으로 나눠 연습을 제공한다. PC에서는 더블클릭, 모바일에서는 길게 눌러 연다. 한 말풍선에 문장이 여러 개면 첫 문장부터 재생하고 문장별로 누적 연습을 다시 시작한다. 원본의 의미 단위와 발화 사이의 소리 변화를 확인해 6개 말풍선의 구간을 더 짧게 나눴다. 3개 원본에서 연습 구간을 연속으로 추출하며 여성은 일반 재생과 같은 +9.10dB를 적용한다. 초기 경계는 `tools/week-05-practice-boundaries.json`, 최신 경계와 이전 구간 참조는 `tools/week-05-practice-rhythm-v2.json`에 있다. 재현은 `python tools/build-practice-audio.py tools/week-05-practice-boundaries.json`을 실행한 뒤 같은 명령에 `tools/week-05-practice-rhythm-v2.json`을 지정한다.
 
-전체 학습 페이지의 Week 6은 Google Docs Day 2의 *Addressing Patient Concerns* 12개 발화를 21개 한영 말풍선으로 표시한다. 영어 말풍선에서 핵심 표현 8개를 굵게 표시한다. 확인한 원문과 역할별 녹음 대본은 `W6/`에 있다. 피지오 여성 Rachel·남성 Australian Neutral과 환자 John C를 Eleven Multilingual v2로 생성해 21개 말풍선의 개별 재생과 전체 듣기에 연결했다. 원본과 33개 일반 재생 클립의 경계는 `W6/audio-source-manifest.json`에 있다. 여성 음성은 남성 대사의 대표 음량에 맞춰 +10.45dB 보정했다. 원본에 안정적인 쉼이 있는 2개 말풍선은 `tools/week-06-practice-boundaries.json`을 사용해 나눠 연습을 제공한다.
+전체 학습 페이지의 Week 6은 Google Docs Day 2의 *Addressing Patient Concerns* 12개 발화를 문장별 한영 말풍선 28개로 표시한다. 영어 말풍선에서 핵심 표현 8개를 굵게 표시한다. 확인한 원문과 역할별 녹음 대본은 `W6/`에 있다. Eleven Multilingual v2로 생성한 기존 피지오 여성 Rachel·남성 Australian Neutral과 환자 John C의 녹음에서 문장별 재생 파일을 추출했다. 원본과 기존 33개 일반 재생 클립의 경계는 `W6/audio-source-manifest.json`, 새 문장별 재생 클립 18개의 경계와 현재 말풍선 번호는 `W6/audio-sentence-manifest.json`에 있다. 여성 음성은 남성 대사의 대표 음량에 맞춰 +10.45dB 보정했다.
+
+Week 6의 긴 문장 10개에 21개 의미 구간으로 나눠 연습을 제공한다. 말풍선별로 구간을 따라 말한 다음 해당 문장 전체를 연습한다. 이전에 검증한 2개 말풍선의 구간 음성은 재사용한다. 현재 나눠 연습의 재현은 `python tools/build-practice-audio.py tools/week-06-practice-sentences-v2.json`을 사용한다.
 
 ## 매주 자료 추가
 

@@ -121,11 +121,20 @@ test('the 27-bubble Week 4 study dialogue plays all sentences in order for both 
  }
 });
 
-test('Week 6 full listening reaches all 21 bubbles with a fixed patient voice',async()=>{
+test('Week 6 full listening reaches all 28 sentence bubbles with a fixed patient voice',async()=>{
   const index=content.findIndex(week=>week.id==='week-06');
   const week=content[index];
   const patientUrls=[];
-  assert.equal(week.lines.length,21);
+  assert.equal(week.lines.length,28);
+  assert(week.lines.every(line=>!/[.!?]\s+/.test(line.en)));
+  const source=fs.readFileSync(new URL('../W6/W6_script.md',import.meta.url),'utf8');
+  const sourceTurns=source.split('## Dialogue\n')[1].trim().split('\n\n');
+  const turns=Map.groupBy(week.lines,line=>line.turn);
+  assert.deepEqual([...turns.values()].map(lines=>{
+    const role=lines[0].speaker==='Patient'?'John':'Physio';
+    return role+': '+lines.map(line=>line.en).join(' ');
+  }),sourceTurns);
+  assert.equal(week.lines.reduce((count,line)=>count+(line.patternRanges?.length??0),0),8);
   for(const voice of ['female','male']){
     const a=app(index,voice);
     await a.play(0,true);

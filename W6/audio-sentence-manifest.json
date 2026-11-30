@@ -1,0 +1,248 @@
+{
+  "week": "week-06",
+  "scriptRevision": "2026-11-30-google-docs-week-06-day-02-sentences-v2",
+  "sourceManifest": "W6/audio-source-manifest.json",
+  "baseScriptRevision": "2026-11-30-google-docs-week-06-day-02",
+  "lineMapping": {
+    "1": [
+      1
+    ],
+    "2": [
+      2,
+      3
+    ],
+    "3": [
+      4
+    ],
+    "4": [
+      5
+    ],
+    "5": [
+      6
+    ],
+    "6": [
+      7
+    ],
+    "7": [
+      8
+    ],
+    "8": [
+      9
+    ],
+    "9": [
+      10,
+      11
+    ],
+    "10": [
+      12
+    ],
+    "11": [
+      13
+    ],
+    "12": [
+      14
+    ],
+    "13": [
+      15
+    ],
+    "14": [
+      16,
+      17
+    ],
+    "15": [
+      18
+    ],
+    "16": [
+      19
+    ],
+    "17": [
+      20,
+      21
+    ],
+    "18": [
+      22
+    ],
+    "19": [
+      23,
+      24
+    ],
+    "20": [
+      25,
+      26
+    ],
+    "21": [
+      27,
+      28
+    ]
+  },
+  "updatedClips": [
+    {
+      "sourceLine": 2,
+      "line": 2,
+      "voice": "patient",
+      "start": 3.75,
+      "end": 6.29,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/02.m4a",
+      "text": "My back hasn't really improved over the past few weeks."
+    },
+    {
+      "sourceLine": 2,
+      "line": 3,
+      "voice": "patient",
+      "start": 6.62,
+      "end": 7.97,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/03.m4a",
+      "text": "Do you think it will get better?"
+    },
+    {
+      "sourceLine": 9,
+      "line": 10,
+      "voice": "patient",
+      "start": 14.97,
+      "end": 15.72,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/10.m4a",
+      "text": "Definitely."
+    },
+    {
+      "sourceLine": 9,
+      "line": 11,
+      "voice": "patient",
+      "start": 16.39,
+      "end": 19.55,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/11.m4a",
+      "text": "I'm also worried that this might turn into a long-term problem."
+    },
+    {
+      "sourceLine": 14,
+      "line": 16,
+      "voice": "patient",
+      "start": 22.68,
+      "end": 23.86,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/16.m4a",
+      "text": "That's reassuring."
+    },
+    {
+      "sourceLine": 14,
+      "line": 17,
+      "voice": "patient",
+      "start": 24.17,
+      "end": 26.42,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/17.m4a",
+      "text": "Do you think I should avoid running completely for now?"
+    },
+    {
+      "sourceLine": 17,
+      "line": 20,
+      "voice": "patient",
+      "start": 27.26,
+      "end": 27.96,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/20.m4a",
+      "text": "Okay."
+    },
+    {
+      "sourceLine": 17,
+      "line": 21,
+      "voice": "patient",
+      "start": 28.17,
+      "end": 29.9,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/21.m4a",
+      "text": "I just don't want to make things worse."
+    },
+    {
+      "sourceLine": 19,
+      "line": 23,
+      "voice": "female",
+      "start": 32.63,
+      "end": 35.69,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/female/23.m4a",
+      "text": "We'll take it gradually and adjust things as we go."
+    },
+    {
+      "sourceLine": 19,
+      "line": 23,
+      "voice": "male",
+      "start": 33.03,
+      "end": 35.68,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/male/23.m4a",
+      "text": "We'll take it gradually and adjust things as we go."
+    },
+    {
+      "sourceLine": 19,
+      "line": 24,
+      "voice": "female",
+      "start": 36.36,
+      "end": 37.9,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/female/24.m4a",
+      "text": "There's no need to rush."
+    },
+    {
+      "sourceLine": 19,
+      "line": 24,
+      "voice": "male",
+      "start": 35.92,
+      "end": 37.25,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/male/24.m4a",
+      "text": "There's no need to rush."
+    },
+    {
+      "sourceLine": 20,
+      "line": 25,
+      "voice": "patient",
+      "start": 30.39,
+      "end": 31.345,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/25.m4a",
+      "text": "Yeah, that sounds good."
+    },
+    {
+      "sourceLine": 20,
+      "line": 26,
+      "voice": "patient",
+      "start": 31.345,
+      "end": 33.0188,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/patient/26.m4a",
+      "text": "I'll let you know if anything worries me."
+    },
+    {
+      "sourceLine": 21,
+      "line": 27,
+      "voice": "female",
+      "start": 38.81,
+      "end": 39.9,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/female/27.m4a",
+      "text": "Absolutely."
+    },
+    {
+      "sourceLine": 21,
+      "line": 27,
+      "voice": "male",
+      "start": 37.48,
+      "end": 38.43,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/male/27.m4a",
+      "text": "Absolutely."
+    },
+    {
+      "sourceLine": 21,
+      "line": 28,
+      "voice": "female",
+      "start": 40.22,
+      "end": 42.1616,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/female/28.m4a",
+      "text": "We can work through it together."
+    },
+    {
+      "sourceLine": 21,
+      "line": 28,
+      "voice": "male",
+      "start": 38.6,
+      "end": 40.1501,
+      "audio": "audio/week-06/sentences-2026-11-30-v2/male/28.m4a",
+      "text": "We can work through it together."
+    }
+  ],
+  "verification": {
+    "method": "Whisper small.en with base.en fallback, compared with the script after normalizing case and punctuation",
+    "sentenceClipsMatched": 18,
+    "practiceClipsMatched": 52,
+    "directListeningReview": false
+  }
+}
