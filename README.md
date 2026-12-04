@@ -81,7 +81,7 @@ Week 5의 13개 말풍선에 38개 구간으로 나눠 연습을 제공한다. P
 
 Week 6의 긴 문장 10개에 21개 의미 구간으로 나눠 연습을 제공한다. 말풍선별로 구간을 따라 말한 다음 해당 문장 전체를 연습한다. 이전에 검증한 2개 말풍선의 구간 음성은 재사용한다. 현재 나눠 연습의 재현은 `python tools/build-practice-audio.py tools/week-06-practice-sentences-v2.json`을 사용한다.
 
-전체 학습 페이지의 Week 6은 ‘대화 연습’과 ‘통증 표현’ 탭을 제공한다. Sally의 자료에 나온 통증 표현 10개, 한국어 뜻, 환자 예문은 `docs/weeks.json`의 `painExpressions`에 있다.
+전체 학습 페이지의 Week 6은 ‘대화 연습’과 ‘통증 표현’ 탭을 제공한다. Sally의 자료에 나온 통증 표현 10개, 한국어 뜻, 환자 예문은 `docs/weeks.json`의 `painExpressions`에 있다. 예문에 나오는 표현은 굵게 표시하고, Eleven Multilingual v2의 John C 보이스로 각각 생성한 10개 MP3를 문장별로 재생한다. 음성은 `docs/audio/week-06/pain-examples-2026-12-04/`에 있다.
 
 ## 매주 자료 추가
 

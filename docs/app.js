@@ -1,5 +1,5 @@
 import {createBrowserVoice} from './shadow-voice.mjs?v=1';
-import {installWeekStudy,patternMarkup} from './week-study.mjs?v=3';
+import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=3';
 import {createWorkbook} from './workbook-ui.mjs?v=4';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
@@ -10,6 +10,7 @@ const playIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strok
 const pauseIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>';
 let weeks=[],week,mode='en',current=-1,sequence=false,generation=0,timer,toastTimer;
 let studyView='dialogue';
+let painButton=null;
 let singlePaused=false,loading=false,playingOverride=false,sidebarCollapsed=false;
 let physioVoice='female';try{const saved=localStorage.getItem('igp-physio-voice');if(['male','female'].includes(saved))physioVoice=saved}catch{}
 const bubbleLanguages=new Map();
@@ -27,7 +28,25 @@ const audio=new Audio();audio.preload='metadata';
 function applyPlaybackRate(){const rate=Number(playbackRate);audio.defaultPlaybackRate=rate;audio.playbackRate=rate;}
 let done=[];try{done=JSON.parse(localStorage.getItem('igp-completed')||'[]');if(!Array.isArray(done))done=[]}catch{}
 const toast=t=>{$('#toast').textContent=t;$('#toast').style.display='block';clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').style.display='none',4000)};
-function stop(){practice?.syncPlayback(false);generation++;sequence=false;clearTimeout(timer);audio.pause();audio.onended=null;audio.ontimeupdate=null;current=-1;singlePaused=false;loading=false;playingOverride=false;document.querySelectorAll('.line.active').forEach(e=>e.classList.remove('active'));updateTransport();}
+function stop(){
+  practice?.syncPlayback(false);
+  generation++;
+  sequence=false;
+  clearTimeout(timer);
+  audio.pause();
+  audio.onended=null;
+  audio.ontimeupdate=null;
+  if(painButton){
+    setPainButton(painButton,'재생');
+    painButton=null;
+  }
+  current=-1;
+  singlePaused=false;
+  loading=false;
+  playingOverride=false;
+  document.querySelectorAll('.line.active').forEach(e=>e.classList.remove('active'));
+  updateTransport();
+}
 function source(line){return resolveAudio(line,week,physioVoice)}
 function available(){return week.lines.some(l=>source(l))}
 function nav(){ $('#currentWeek').textContent=week?.label||'주차별 학습';$('#weeks').innerHTML=weeks.map(w=>`<button class="week ${week?.id===w.id?'active':''}" data-week="${esc(w.id)}" ${week?.id===w.id?'aria-current="page"':''}><strong>${esc(w.label)} ${done.includes(w.id)?'· 완료':''}</strong><span>${esc(w.shortTitle||w.title)}</span></button>`).join('');}
@@ -55,18 +74,49 @@ function studyTabs(views){
   return `<div class="study-tabs" role="tablist" aria-label="${esc(week.label)} 학습">${tabs}</div>`;
 }
 function painExpressionsPanel(rows){
-  const entries=rows.map(({term,meaning,example})=>`
+  const entries=rows.map(({term,meaning,example,emphasis=term,audio:clip},index)=>`
     <div class="pain-entry">
       <dt lang="en">${esc(term)}</dt>
       <dd class="pain-meaning">${esc(meaning)}</dd>
-      <dd><q lang="en">${esc(example)}</q></dd>
+      <dd class="pain-example">
+        <q lang="en">${patternMarkup(example,phraseRanges(example,[emphasis]))}</q>
+        ${clip?`<button type="button" class="pain-play" data-pain-play="${index}" aria-label="${esc(term)} 예문 재생">${playIcon}</button>`:''}
+      </dd>
     </div>`).join('');
   return `<section id="painView" class="pain-view" role="tabpanel" aria-labelledby="painTab" tabindex="0" ${studyView!=='pain'?'hidden':''}>
     <h2 lang="en">How would you describe the pain?</h2>
     <p>Week 3에서 배운 <span lang="en">sharp pain</span>과 <span lang="en">dull ache</span>를 복습해요. 환자가 자기 말로 통증의 느낌을 설명할 때 자주 쓰는 표현을 예문과 함께 살펴보세요.</p>
     <dl class="pain-list">${entries}</dl>
-    <p class="pain-source">자료 제공 · Sally</p>
+    <p class="pain-source">자료 제공 · Sally<br><span lang="en">Audio by <a href="https://elevenlabs.io/">elevenlabs.io</a></span></p>
   </section>`;
+}
+function setPainButton(button,action){
+  const {term}=week.painExpressions[Number(button.dataset.painPlay)];
+  button.innerHTML=action==='일시정지'?pauseIcon:playIcon;
+  button.setAttribute('aria-label',`${term} 예문 ${action}`);
+}
+async function togglePainExample(button){
+  if(button===painButton&&!audio.paused){
+    audio.pause();
+    setPainButton(button,'이어서 재생');
+    return;
+  }
+  if(button!==painButton){
+    stop();
+    painButton=button;
+    audio.src=week.painExpressions[Number(button.dataset.painPlay)].audio;
+    audio.onended=stop;
+  }
+  const token=generation;
+  setPainButton(button,'일시정지');
+  try{
+    applyPlaybackRate();
+    await audio.play();
+  }catch(error){
+    if(token!==generation||error.name==='AbortError')return;
+    stop();
+    toast('예문 음성을 불러오지 못했어요. 연결을 확인한 뒤 다시 눌러 주세요.');
+  }
 }
 function showStudyView(view){
   if(view!=='workbook')workbook.stop();practice.close();stop();studyView=view;
@@ -106,7 +156,7 @@ function refreshBubble(button,index){
   button.setAttribute('aria-label',next.getAttribute('aria-label'));
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)button.querySelector('span').animate([{opacity:.45},{opacity:1}],{duration:150,easing:'ease-out'});
 }
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(workbook.handleClick(b)||practice.handleClick(b))return;if(b.dataset.studyView){showStudyView(b.dataset.studyView);return;}if(b.dataset.voice){stop();physioVoice=b.dataset.voice;try{localStorage.setItem('igp-physio-voice',physioVoice)}catch{}render()}else if(b.dataset.week){workbook.stop();studyView='dialogue';practice.close();stop();bubbleLanguages.clear();week=weeks.find(w=>w.id===b.dataset.week);history.replaceState(null,'','#'+encodeURIComponent(week.id));render()}else if(b.dataset.mode){practice.close();stop();mode=b.dataset.mode;bubbleLanguages.clear();render()}else if(b.dataset.play!==undefined){toggleLine(Number(b.dataset.play))}else if(b.dataset.bubble!==undefined){if(!practice.handleBubbleClick(b,e))toggleBubble(b)}else if(b.id==='playAll'){if(current>=0||sequence)stop();else play(0,true)}else if(b.id==='complete'){const id=week.id;done=done.includes(id)?done.filter(x=>x!==id):[...done,id];try{localStorage.setItem('igp-completed',JSON.stringify(done))}catch{toast('이 브라우저에서 기록 저장을 허용하지 않았어요.')}b.textContent=done.includes(id)?'복습 완료됨':'오늘의 복습 완료';b.setAttribute('aria-pressed',String(done.includes(id)));nav()}else if(b.id==='sidebarToggle'){setSidebar(!sidebarCollapsed)}else if(b.id==='guideToggle'){$('#guide').hidden=!$('#guide').hidden;b.setAttribute('aria-expanded',String(!$('#guide').hidden))}});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(workbook.handleClick(b)||practice.handleClick(b))return;if(b.dataset.painPlay!==undefined){togglePainExample(b);return;}if(b.dataset.studyView){showStudyView(b.dataset.studyView);return;}if(b.dataset.voice){stop();physioVoice=b.dataset.voice;try{localStorage.setItem('igp-physio-voice',physioVoice)}catch{}render()}else if(b.dataset.week){workbook.stop();studyView='dialogue';practice.close();stop();bubbleLanguages.clear();week=weeks.find(w=>w.id===b.dataset.week);history.replaceState(null,'','#'+encodeURIComponent(week.id));render()}else if(b.dataset.mode){practice.close();stop();mode=b.dataset.mode;bubbleLanguages.clear();render()}else if(b.dataset.play!==undefined){toggleLine(Number(b.dataset.play))}else if(b.dataset.bubble!==undefined){if(!practice.handleBubbleClick(b,e))toggleBubble(b)}else if(b.id==='playAll'){if(current>=0||sequence)stop();else play(0,true)}else if(b.id==='complete'){const id=week.id;done=done.includes(id)?done.filter(x=>x!==id):[...done,id];try{localStorage.setItem('igp-completed',JSON.stringify(done))}catch{toast('이 브라우저에서 기록 저장을 허용하지 않았어요.')}b.textContent=done.includes(id)?'복습 완료됨':'오늘의 복습 완료';b.setAttribute('aria-pressed',String(done.includes(id)));nav()}else if(b.id==='sidebarToggle'){setSidebar(!sidebarCollapsed)}else if(b.id==='guideToggle'){$('#guide').hidden=!$('#guide').hidden;b.setAttribute('aria-expanded',String(!$('#guide').hidden))}});
 document.addEventListener('change',e=>{if(e.target.id==='speed'){playbackRate=e.target.value;applyPlaybackRate()}else if(e.target.id==='gap')shadowGap=e.target.checked});
 function toggleBubble(button){const i=Number(button.dataset.bubble);bubbleLanguages.set(i,bubbleLanguage(i)==='ko'?'en':'ko');refreshBubble(button,i);}
 function captureBubble(button){const i=Number(button.dataset.bubble),had=bubbleLanguages.has(i),saved=bubbleLanguages.get(i);return()=>{if(had)bubbleLanguages.set(i,saved);else bubbleLanguages.delete(i);refreshBubble(button,i);};}
@@ -124,7 +174,7 @@ document.addEventListener('keydown',event=>{
   showStudyView(next.dataset.studyView);
   next.focus();
 });
-document.addEventListener('visibilitychange',()=>{if(document.hidden)workbook.stop();});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;workbook.stop();if(painButton)stop();});
 window.addEventListener('pagehide',()=>{workbook.stop();practice.close();stop();});
 fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(async data=>{
   const releaseFile=document.documentElement.dataset.releaseConfig;

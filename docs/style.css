@@ -129,9 +129,12 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .pain-entry dd{margin:0}
 .pain-entry .pain-meaning{color:var(--muted);word-break:keep-all;overflow-wrap:break-word}
 .pain-entry q{quotes:"“" "”"}
+.pain-example{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:10px}
+.pain-play{display:grid;place-items:center;width:44px;height:44px;padding:0}
+.pain-play svg{width:20px;height:20px}
 .pain-view .pain-source{font-size:13px;margin:12px 0 0}
 @media(max-width:760px){
  .pain-entry{grid-template-columns:1fr;gap:3px}
- .pain-entry q{display:block;margin-top:4px}
+ .pain-example{margin-top:5px}
  .pain-view h2{font-size:22px}
 }
