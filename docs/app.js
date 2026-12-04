@@ -46,15 +46,48 @@ function modeHint(){
   }
   return mode==='ko'?'한국어를 보고 외운 영어 대사를 떠올려 말해 보세요. 말풍선을 누르면 영어로 바뀝니다.':'대본 없이 말해 보세요. 말풍선을 누르면 한국어, 한 번 더 누르면 영어가 보여요.';
 }
-function studyTabs(){return week.study?`<div class="study-tabs" role="tablist" aria-label="${esc(week.label)} 학습"><button type="button" id="dialogueTab" class="study-tab" role="tab" data-study-view="dialogue" aria-selected="${studyView==='dialogue'}" tabindex="${studyView==='dialogue'?0:-1}" aria-controls="dialogueView">대화 연습</button><button type="button" id="workbookTab" class="study-tab" role="tab" data-study-view="workbook" aria-selected="${studyView==='workbook'}" tabindex="${studyView==='workbook'?0:-1}" aria-controls="workbookView">패턴 쉐도잉</button></div>`:''}
+function studyTabs(views){
+  if(views.length<2)return '';
+  const tabs=views.map(([id,label])=>{
+    const selected=studyView===id;
+    return `<button type="button" id="${id}Tab" class="study-tab" role="tab" data-study-view="${id}" aria-selected="${selected}" tabindex="${selected?0:-1}" aria-controls="${id}View">${label}</button>`;
+  }).join('');
+  return `<div class="study-tabs" role="tablist" aria-label="${esc(week.label)} 학습">${tabs}</div>`;
+}
+function painExpressionsPanel(rows){
+  const entries=rows.map(({term,meaning,example})=>`
+    <div class="pain-entry">
+      <dt lang="en">${esc(term)}</dt>
+      <dd class="pain-meaning">${esc(meaning)}</dd>
+      <dd><q lang="en">${esc(example)}</q></dd>
+    </div>`).join('');
+  return `<section id="painView" class="pain-view" role="tabpanel" aria-labelledby="painTab" tabindex="0" ${studyView!=='pain'?'hidden':''}>
+    <h2 lang="en">How would you describe the pain?</h2>
+    <p>Week 3에서 배운 <span lang="en">sharp pain</span>과 <span lang="en">dull ache</span>를 복습해요. 환자가 자기 말로 통증의 느낌을 설명할 때 자주 쓰는 표현을 예문과 함께 살펴보세요.</p>
+    <dl class="pain-list">${entries}</dl>
+    <p class="pain-source">자료 제공 · Sally</p>
+  </section>`;
+}
 function showStudyView(view){
   if(view!=='workbook')workbook.stop();practice.close();stop();studyView=view;
-  $('#dialogueView').hidden=view!=='dialogue';$('#workbookView').hidden=view!=='workbook';
-  transport.hidden=view==='workbook';
-  document.querySelectorAll('[data-study-view]').forEach(button=>{const selected=button.dataset.studyView===view;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;});
+  transport.hidden=view!=='dialogue';
+  document.querySelectorAll('[data-study-view]').forEach(button=>{
+    const selected=button.dataset.studyView===view;
+    button.setAttribute('aria-selected',String(selected));
+    button.tabIndex=selected?0:-1;
+    document.getElementById(button.getAttribute('aria-controls')).hidden=!selected;
+  });
 }
-function render(){ $('#mobileTransport').append(transport);if(!week.study)studyView='dialogue';transport.hidden=!week.lines.length||studyView==='workbook';nav();updateTransport();if(!week.lines.length){$('#content').innerHTML=`<div class="empty"><h1>${esc(week.title)}</h1><p>새 대화가 준비되면 이곳에서 연습할 수 있어요.</p></div>`;return}
-$('#content').innerHTML=`<h1>${esc(week.title)}</h1><details class="study-info"><summary>학습 안내 · 오늘의 상황</summary><p class="intro">${esc(week.description)}</p><p>${esc(week.scenario)}</p></details>${studyTabs()}${week.studyUnavailable?'<p class="study-load-note" role="status">패턴 쉐도잉을 불러오지 못했어요. 대화는 그대로 연습할 수 있어요. 새로고침하면 다시 확인합니다.</p>':''}<section id="dialogueView" ${week.study?`role="tabpanel" aria-labelledby="dialogueTab" ${studyView!=='dialogue'?'hidden':''}`:''}><div class="study-controls"><div class="modes" role="group" aria-label="대본 표시"><button data-mode="en" aria-pressed="${mode==='en'}">Eng</button><button data-mode="ko" aria-pressed="${mode==='ko'}">Kor</button><button data-mode="hidden" aria-pressed="${mode==='hidden'}">Blind</button></div><div class="voice-choice"><span id="voiceLabel" class="control-label">피지오</span><div role="group" aria-labelledby="voiceLabel" class="voice-switch"><button data-voice="female" aria-pressed="${physioVoice==='female'}">여성</button><button data-voice="male" aria-pressed="${physioVoice==='male'}">남성</button></div></div><div id="desktopTransport"></div><label class="speed"><span class="speed-label">속도</span> <select id="speed" aria-label="재생 속도"><option value="0.75" ${playbackRate==='0.75'?'selected':''}>0.75×</option><option value="0.9" ${playbackRate==='0.9'?'selected':''}>0.9×</option><option value="1" ${playbackRate==='1'?'selected':''}>1×</option><option value="1.1" ${playbackRate==='1.1'?'selected':''}>1.1×</option><option value="1.25" ${playbackRate==='1.25'?'selected':''}>1.25×</option></select></label></div><p class="mode-hint" role="status">${modeHint()}</p><div class="dialogue-title"><h2>${esc(week.shortTitle || '대화 연습')}</h2><span>Physio / Patient</span></div><section id="dialogue" aria-label="연습 대화">${week.lines.map((l,i)=>`<article class="line ${l.speaker==='Patient'?'patient':''}" id="line-${i}"><div class="speaker">${esc(l.speaker)}</div>${bubbleMarkup(l,i)}<button data-play="${i}" aria-label="${i+1}번째 ${esc(l.speaker)} 대사 재생" ${!source(l)?'disabled':''}>${playIcon}</button></article>`).join('')}</section><div class="playbar"><button class="complete" id="complete" aria-pressed="${done.includes(week.id)}">${done.includes(week.id)?'복습 완료됨':'오늘의 복습 완료'}</button></div><section class="summary"><h2>이번 주, 이것만 기억해요</h2><ul>${week.expressions.map(t=>`<li lang="en">${esc(t)}</li>`).join('')}</ul><p>처음에는 함께 읽고, 익숙해지면 대본을 가린 채 Physio 역할을 말해 보세요. 정확한 암기보다 따뜻하고 분명한 전달에 집중해요.</p></section><footer>IGP Patient Communication<br>복습 기록은 이 기기에 저장되며 다른 참여자와 공유되지 않습니다.</footer></section>${week.study?`<section id="workbookView" class="workbook-view" role="tabpanel" aria-labelledby="workbookTab" ${studyView!=='workbook'?'hidden':''}></section>`:''}`;placeTransport();updateTransport();practice.decorate();workbook.mount(week.study);}
+function render(){
+  const views=[['dialogue','대화 연습']];
+  if(week.study)views.push(['workbook','패턴 쉐도잉']);
+  if(week.painExpressions)views.push(['pain','통증 표현']);
+  $('#mobileTransport').append(transport);
+  if(!views.some(([id])=>id===studyView))studyView='dialogue';
+  transport.hidden=!week.lines.length||studyView!=='dialogue';
+  nav();updateTransport();
+  if(!week.lines.length){$('#content').innerHTML=`<div class="empty"><h1>${esc(week.title)}</h1><p>새 대화가 준비되면 이곳에서 연습할 수 있어요.</p></div>`;return}
+$('#content').innerHTML=`<h1>${esc(week.title)}</h1><details class="study-info"><summary>학습 안내 · 오늘의 상황</summary><p class="intro">${esc(week.description)}</p><p>${esc(week.scenario)}</p></details>${studyTabs(views)}${week.studyUnavailable?'<p class="study-load-note" role="status">패턴 쉐도잉을 불러오지 못했어요. 대화는 그대로 연습할 수 있어요. 새로고침하면 다시 확인합니다.</p>':''}<section id="dialogueView" ${views.length>1?`role="tabpanel" aria-labelledby="dialogueTab" ${studyView!=='dialogue'?'hidden':''}`:''}><div class="study-controls"><div class="modes" role="group" aria-label="대본 표시"><button data-mode="en" aria-pressed="${mode==='en'}">Eng</button><button data-mode="ko" aria-pressed="${mode==='ko'}">Kor</button><button data-mode="hidden" aria-pressed="${mode==='hidden'}">Blind</button></div><div class="voice-choice"><span id="voiceLabel" class="control-label">피지오</span><div role="group" aria-labelledby="voiceLabel" class="voice-switch"><button data-voice="female" aria-pressed="${physioVoice==='female'}">여성</button><button data-voice="male" aria-pressed="${physioVoice==='male'}">남성</button></div></div><div id="desktopTransport"></div><label class="speed"><span class="speed-label">속도</span> <select id="speed" aria-label="재생 속도"><option value="0.75" ${playbackRate==='0.75'?'selected':''}>0.75×</option><option value="0.9" ${playbackRate==='0.9'?'selected':''}>0.9×</option><option value="1" ${playbackRate==='1'?'selected':''}>1×</option><option value="1.1" ${playbackRate==='1.1'?'selected':''}>1.1×</option><option value="1.25" ${playbackRate==='1.25'?'selected':''}>1.25×</option></select></label></div><p class="mode-hint" role="status">${modeHint()}</p><div class="dialogue-title"><h2>${esc(week.shortTitle || '대화 연습')}</h2><span>Physio / Patient</span></div><section id="dialogue" aria-label="연습 대화">${week.lines.map((l,i)=>`<article class="line ${l.speaker==='Patient'?'patient':''}" id="line-${i}"><div class="speaker">${esc(l.speaker)}</div>${bubbleMarkup(l,i)}<button data-play="${i}" aria-label="${i+1}번째 ${esc(l.speaker)} 대사 재생" ${!source(l)?'disabled':''}>${playIcon}</button></article>`).join('')}</section><div class="playbar"><button class="complete" id="complete" aria-pressed="${done.includes(week.id)}">${done.includes(week.id)?'복습 완료됨':'오늘의 복습 완료'}</button></div><section class="summary"><h2>이번 주, 이것만 기억해요</h2><ul>${week.expressions.map(t=>`<li lang="en">${esc(t)}</li>`).join('')}</ul><p>처음에는 함께 읽고, 익숙해지면 대본을 가린 채 Physio 역할을 말해 보세요. 정확한 암기보다 따뜻하고 분명한 전달에 집중해요.</p></section><footer>IGP Patient Communication<br>복습 기록은 이 기기에 저장되며 다른 참여자와 공유되지 않습니다.</footer></section>${week.study?`<section id="workbookView" class="workbook-view" role="tabpanel" aria-labelledby="workbookTab" ${studyView!=='workbook'?'hidden':''}></section>`:''}${week.painExpressions?painExpressionsPanel(week.painExpressions):''}`;placeTransport();updateTransport();practice.decorate();workbook.mount(week.study);}
 async function play(i,all=false,override=null){if(!override)practice?.close();stop();const token=generation;sequence=all;playingOverride=Boolean(override);async function run(n){if(token!==generation)return;const l=week.lines[n],src=override||source(l);if(!src){if(all&&n+1<week.lines.length)return run(n+1);stop();return}current=n;loading=true;document.querySelectorAll('.line.active').forEach(e=>e.classList.remove('active'));const row=$(`#line-${n}`);row.classList.add('active');row.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'nearest'});updateTransport();practice?.syncPlayback(Boolean(override));audio.src=src.url;applyPlaybackRate();let finished=false;function finish(){if(finished||token!==generation)return;finished=true;audio.pause();audio.onended=null;audio.ontimeupdate=null;if(!all||n+1>=week.lines.length){stop();return}const delay=shadowGap?Math.max(1800,(l.en.split(' ').length/2.7)*1000):300;timer=setTimeout(()=>run(n+1),delay)}audio.onended=finish;audio.ontimeupdate=()=>{if(src.end!==null&&audio.currentTime>=src.end)finish()};try{await new Promise((resolve,reject)=>{audio.onloadedmetadata=()=>resolve();audio.onerror=()=>reject(new Error('load'));audio.load()});if(token!==generation)return;audio.currentTime=src.start;loading=false;applyPlaybackRate();if(!singlePaused)await audio.play()}catch(error){if(token===generation&&singlePaused&&error.name==='AbortError')return;if(token===generation){stop();toast('음성을 불러오지 못했어요. 연결을 확인한 뒤 다시 눌러 주세요.')}}}await run(i)}
 async function toggleLine(i){
   if(current!==i||sequence||playingOverride)return play(i);
@@ -79,7 +112,18 @@ function toggleBubble(button){const i=Number(button.dataset.bubble);bubbleLangua
 function captureBubble(button){const i=Number(button.dataset.bubble),had=bubbleLanguages.has(i),saved=bubbleLanguages.get(i);return()=>{if(had)bubbleLanguages.set(i,saved);else bubbleLanguages.delete(i);refreshBubble(button,i);};}
 const workbook=createWorkbook({onStart:()=>{practice.close();stop();},getRate:()=>Number(playbackRate),createVoice:createBrowserVoice});
 const practice=createPractice({getWeek:()=>week,getVoice:()=>physioVoice,stop,play,toggleBubble,captureBubble});
-document.addEventListener('keydown',event=>{const button=event.target.closest?.('[data-study-view]');if(!button||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const view=event.key==='Home'?'dialogue':event.key==='End'?'workbook':button.dataset.studyView==='dialogue'?'workbook':'dialogue';showStudyView(view);$(`[data-study-view="${view}"]`).focus();});
+document.addEventListener('keydown',event=>{
+  const button=event.target.closest?.('[data-study-view]');
+  const {key}=event;
+  if(!button||!['ArrowLeft','ArrowRight','Home','End'].includes(key))return;
+  event.preventDefault();
+  const tabs=[...button.parentElement.querySelectorAll('[data-study-view]')];
+  const index=tabs.indexOf(button);
+  const step=key==='ArrowLeft'?-1:1;
+  const next=key==='Home'?tabs[0]:key==='End'?tabs.at(-1):tabs[(index+step+tabs.length)%tabs.length];
+  showStudyView(next.dataset.studyView);
+  next.focus();
+});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)workbook.stop();});
 window.addEventListener('pagehide',()=>{workbook.stop();practice.close();stop();});
 fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(async data=>{

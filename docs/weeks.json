@@ -3273,6 +3273,58 @@
         "There's no need to rush.",
         "We can work through it together."
       ],
+      "painExpressions": [
+        {
+          "term": "a dull ache",
+          "meaning": "둔하고 묵직하게 아픈 느낌",
+          "example": "It’s a dull ache across my lower back."
+        },
+        {
+          "term": "a twinge",
+          "meaning": "순간적으로 콕 하고 느껴지는 짧은 통증",
+          "example": "I get a little twinge in my knee when I stand up."
+        },
+        {
+          "term": "a sharp pain",
+          "meaning": "날카롭게 느껴지는 통증",
+          "example": "I get a sharp pain when I turn my neck to the right."
+        },
+        {
+          "term": "a stabbing pain",
+          "meaning": "뾰족한 것으로 깊이 찌르는 듯한 통증",
+          "example": "It feels like a stabbing pain under my shoulder blade."
+        },
+        {
+          "term": "a burning sensation",
+          "meaning": "화끈거리거나 타는 듯한 느낌",
+          "example": "I get a burning sensation on the outside of my thigh."
+        },
+        {
+          "term": "a throbbing pain",
+          "meaning": "맥박이 뛰듯 욱신거리는 통증",
+          "example": "My ankle starts throbbing after I’ve been on my feet all day."
+        },
+        {
+          "term": "a shooting pain",
+          "meaning": "한쪽 방향으로 빠르게 쏘듯 뻗치는 통증",
+          "example": "I get a shooting pain down the back of my leg."
+        },
+        {
+          "term": "a pulling sensation",
+          "meaning": "잡아당기는 듯한 느낌",
+          "example": "I feel a pulling sensation behind my knee when I straighten it."
+        },
+        {
+          "term": "a cramping pain",
+          "meaning": "근육이 꽉 조이거나 쥐가 나는 듯한 통증",
+          "example": "It feels like my calf is cramping up."
+        },
+        {
+          "term": "tender to touch",
+          "meaning": "만지거나 누르면 아픈 느낌",
+          "example": "It’s tender when I press right here."
+        }
+      ],
       "lines": [
         {
           "speaker": "Patient",
