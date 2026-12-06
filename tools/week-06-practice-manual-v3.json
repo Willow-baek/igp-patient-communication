@@ -1,0 +1,628 @@
+{
+  "week": "week-06",
+  "scriptRevision": "2026-11-30-google-docs-week-06-day-02-sentences-v2",
+  "assetVersion": "practice-2026-12-06-v3",
+  "units": [
+    {
+      "id": "w6-line-01",
+      "lines": [
+        0
+      ],
+      "speaker": "Patient",
+      "text": "I understand what you explained earlier, but I'm still a bit worried.",
+      "chunks": [
+        "I understand what you explained earlier,",
+        "but I'm still a bit worried."
+      ],
+      "audio": {
+        "patient": {
+          "chunks": [
+            "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/chunk-1.m4a",
+            "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/full.m4a"
+          ],
+          "full": "audio/week-06/practice-2026-11-30-v1/w6-line-01/patient/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w6-line-02",
+      "lines": [
+        1
+      ],
+      "speaker": "Patient",
+      "text": "My back hasn't really improved over the past few weeks.",
+      "chunks": [
+        "My back hasn't really improved",
+        "over the past few weeks."
+      ],
+      "audio": {
+        "patient": {
+          "chunks": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/chunk-1.m4a",
+            "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/full.m4a"
+          ],
+          "full": "audio/week-06/practice-2026-11-30-v2/w6-line-02/patient/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w6-line-03",
+      "lines": [
+        2
+      ],
+      "speaker": "Patient",
+      "text": "Do you think it will get better?",
+      "chunks": [
+        "Do you think",
+        "it will get better?"
+      ]
+    },
+    {
+      "id": "w6-line-04",
+      "lines": [
+        3
+      ],
+      "speaker": "Physio",
+      "text": "I can understand why you're concerned, John.",
+      "chunks": [
+        "I can understand",
+        "why you're concerned,",
+        "John."
+      ]
+    },
+    {
+      "id": "w6-line-05",
+      "lines": [
+        4
+      ],
+      "speaker": "Physio",
+      "text": "It can be frustrating when things aren't improving as quickly as you'd hoped.",
+      "chunks": [
+        "It can be frustrating",
+        "when things aren't improving",
+        "as quickly as you'd hoped."
+      ]
+    },
+    {
+      "id": "w6-line-06",
+      "lines": [
+        5
+      ],
+      "speaker": "Patient",
+      "text": "Yeah, especially because I haven't been able to run at all.",
+      "chunks": [
+        "Yeah, especially because",
+        "I haven't been able to run at all."
+      ]
+    },
+    {
+      "id": "w6-line-07",
+      "lines": [
+        6
+      ],
+      "speaker": "Patient",
+      "text": "I'm worried I won't be able to run like I used to.",
+      "chunks": [
+        "I'm worried",
+        "I won't be able to run",
+        "like I used to."
+      ]
+    },
+    {
+      "id": "w6-line-08",
+      "lines": [
+        7
+      ],
+      "speaker": "Physio",
+      "text": "I remember you mentioned that you enjoy running.",
+      "chunks": [
+        "I remember",
+        "you mentioned that",
+        "you enjoy running."
+      ]
+    },
+    {
+      "id": "w6-line-09",
+      "lines": [
+        8
+      ],
+      "speaker": "Physio",
+      "text": "Is that something you're hoping to get back to?",
+      "chunks": [
+        "Is that something",
+        "you're hoping to",
+        "get back to?"
+      ]
+    },
+    {
+      "id": "w6-line-11",
+      "lines": [
+        10
+      ],
+      "speaker": "Patient",
+      "text": "I'm also worried that this might turn into a long-term problem.",
+      "chunks": [
+        "I'm also worried that",
+        "this might turn into",
+        "a long-term problem."
+      ]
+    },
+    {
+      "id": "w6-line-12",
+      "lines": [
+        11
+      ],
+      "speaker": "Patient",
+      "text": "What if my back never gets back to normal?",
+      "chunks": [
+        "What if my back",
+        "never gets back to normal?"
+      ]
+    },
+    {
+      "id": "w6-line-13",
+      "lines": [
+        12
+      ],
+      "speaker": "Physio",
+      "text": "I understand why that might be worrying you.",
+      "chunks": [
+        "I understand",
+        "why that might be",
+        "worrying you."
+      ]
+    },
+    {
+      "id": "w6-line-14",
+      "lines": [
+        13
+      ],
+      "speaker": "Physio",
+      "text": "But having symptoms for a few weeks doesn't necessarily mean you're going to have ongoing problems.",
+      "chunks": [
+        "But having symptoms",
+        "for a few weeks",
+        "doesn't necessarily mean",
+        "you're going to have",
+        "ongoing problems."
+      ]
+    },
+    {
+      "id": "w6-line-15",
+      "lines": [
+        14
+      ],
+      "speaker": "Physio",
+      "text": "Many people recover well, even when symptoms take a little longer to settle.",
+      "chunks": [
+        "Many people recover well,",
+        "even when symptoms take",
+        "a little longer to settle."
+      ]
+    },
+    {
+      "id": "w6-line-17",
+      "lines": [
+        16
+      ],
+      "speaker": "Patient",
+      "text": "Do you think I should avoid running completely for now?",
+      "chunks": [
+        "Do you think",
+        "I should avoid running",
+        "completely for now?"
+      ]
+    },
+    {
+      "id": "w6-line-19",
+      "lines": [
+        18
+      ],
+      "speaker": "Physio",
+      "text": "We can look at how your back responds to different activities and gradually work towards getting you back to running.",
+      "chunks": [
+        "We can look at",
+        "how your back responds",
+        "to different activities",
+        "and gradually work towards",
+        "getting you back to running."
+      ]
+    },
+    {
+      "id": "w6-line-23",
+      "lines": [
+        22
+      ],
+      "speaker": "Physio",
+      "text": "We'll take it gradually and adjust things as we go.",
+      "chunks": [
+        "We'll take it gradually",
+        "and adjust things as we go."
+      ],
+      "audio": {
+        "female": {
+          "chunks": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/chunk-1.m4a",
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/full.m4a"
+          ],
+          "full": "audio/week-06/practice-2026-11-30-v2/w6-line-23/female/full.m4a"
+        },
+        "male": {
+          "chunks": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/chunk-1.m4a",
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/full.m4a"
+          ],
+          "full": "audio/week-06/practice-2026-11-30-v2/w6-line-23/male/full.m4a"
+        }
+      }
+    }
+  ],
+  "tracks": {
+    "patient": [
+      {
+        "unit": 2,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 6.62,
+        "cuts": [
+          7.142
+        ],
+        "end": 7.97,
+        "tailPadding": [
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 5,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 8.83,
+        "cuts": [
+          10.408
+        ],
+        "end": 11.79,
+        "tailPadding": [
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 6,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 12.29,
+        "cuts": [
+          12.71,
+          13.474
+        ],
+        "end": 14.4,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 9,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 16.39,
+        "cuts": [
+          17.343,
+          18.467
+        ],
+        "end": 19.55,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 10,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 20.07,
+        "cuts": [
+          20.884
+        ],
+        "end": 21.97,
+        "tailPadding": [
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 14,
+        "source": "audio/week-06/original/W6_pt.mp3",
+        "start": 24.17,
+        "cuts": [
+          24.635,
+          25.42
+        ],
+        "end": 26.42,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "female": [
+      {
+        "unit": 3,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 0,
+        "cuts": [
+          0.795,
+          1.651
+        ],
+        "end": 2.16,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 4,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 2.46,
+        "cuts": [
+          3.485,
+          4.585
+        ],
+        "end": 6,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 7,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 6.61,
+        "cuts": [
+          7.181,
+          7.858
+        ],
+        "end": 8.84,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 8,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 9.17,
+        "cuts": [
+          9.835,
+          10.522
+        ],
+        "end": 11.36,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 11,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 11.87,
+        "cuts": [
+          12.803,
+          13.474
+        ],
+        "end": 14.21,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 12,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 14.23,
+        "cuts": [
+          15.247,
+          16,
+          17.1,
+          17.739
+        ],
+        "end": 18.88,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 13,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 19.19,
+        "cuts": [
+          20.57,
+          21.645
+        ],
+        "end": 22.84,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 15,
+        "source": "audio/week-06/original/W6_PT_female.mp3",
+        "start": 24.36,
+        "cuts": [
+          24.996,
+          26.065,
+          27.32,
+          28.55
+        ],
+        "end": 29.85,
+        "gainDb": 10.45,
+        "tailPadding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "male": [
+      {
+        "unit": 3,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 0,
+        "cuts": [
+          0.793,
+          1.605
+        ],
+        "end": 2.08,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 4,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 2.37,
+        "cuts": [
+          3.39,
+          4.59
+        ],
+        "end": 5.95,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 7,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 6.79,
+        "cuts": [
+          7.439,
+          8.153
+        ],
+        "end": 9.26,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 8,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 9.56,
+        "cuts": [
+          10.289,
+          11.01
+        ],
+        "end": 11.78,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 11,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 12.09,
+        "cuts": [
+          13.1,
+          13.835
+        ],
+        "end": 14.72,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 12,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 14.93,
+        "cuts": [
+          16.015,
+          16.86,
+          17.94,
+          18.585
+        ],
+        "end": 19.71,
+        "tailPadding": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 13,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 20.03,
+        "cuts": [
+          21.74,
+          22.939
+        ],
+        "end": 24.05,
+        "tailPadding": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 15,
+        "source": "audio/week-06/original/W6_PT_male.mp3",
+        "start": 25.78,
+        "cuts": [
+          26.451,
+          27.413,
+          28.72,
+          30.045
+        ],
+        "end": 31.28,
+        "tailPadding": [
+          0,
+          0,
+          0.12,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

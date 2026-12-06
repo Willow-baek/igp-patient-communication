@@ -3693,6 +3693,69 @@
             }
           },
           {
+            "id": "w6-line-03",
+            "lines": [
+              2
+            ],
+            "speaker": "Patient",
+            "text": "Do you think it will get better?",
+            "chunks": [
+              "Do you think",
+              "it will get better?"
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-03/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-03/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-03/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-03/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-04",
+            "lines": [
+              3
+            ],
+            "speaker": "Physio",
+            "text": "I can understand why you're concerned, John.",
+            "chunks": [
+              "I can understand",
+              "why you're concerned,",
+              "John."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-04/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-04/male/full.m4a"
+              }
+            }
+          },
+          {
             "id": "w6-line-05",
             "lines": [
               4
@@ -3701,28 +3764,33 @@
             "text": "It can be frustrating when things aren't improving as quickly as you'd hoped.",
             "chunks": [
               "It can be frustrating",
-              "when things aren't improving as quickly as you'd hoped."
+              "when things aren't improving",
+              "as quickly as you'd hoped."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-05/female/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-05/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-05/male/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-05/male/full.m4a"
               }
             }
           },
@@ -3734,19 +3802,46 @@
             "speaker": "Patient",
             "text": "Yeah, especially because I haven't been able to run at all.",
             "chunks": [
-              "Yeah,",
-              "especially because I haven't been able to run at all."
+              "Yeah, especially because",
+              "I haven't been able to run at all."
             ],
             "audio": {
               "patient": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-06/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-06/patient/chunk-2.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-06/patient/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-06/patient/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-06/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-07",
+            "lines": [
+              6
+            ],
+            "speaker": "Patient",
+            "text": "I'm worried I won't be able to run like I used to.",
+            "chunks": [
+              "I'm worried",
+              "I won't be able to run",
+              "like I used to."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-07/patient/full.m4a"
               }
             }
           },
@@ -3758,29 +3853,73 @@
             "speaker": "Physio",
             "text": "I remember you mentioned that you enjoy running.",
             "chunks": [
-              "I remember you mentioned",
-              "that you enjoy running."
+              "I remember",
+              "you mentioned that",
+              "you enjoy running."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-08/female/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-08/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-08/male/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-08/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-09",
+            "lines": [
+              8
+            ],
+            "speaker": "Physio",
+            "text": "Is that something you're hoping to get back to?",
+            "chunks": [
+              "Is that something",
+              "you're hoping to",
+              "get back to?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-09/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-09/male/full.m4a"
               }
             }
           },
@@ -3792,19 +3931,85 @@
             "speaker": "Patient",
             "text": "I'm also worried that this might turn into a long-term problem.",
             "chunks": [
-              "I'm also worried",
-              "that this might turn into a long-term problem."
+              "I'm also worried that",
+              "this might turn into",
+              "a long-term problem."
             ],
             "audio": {
               "patient": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-11/patient/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-11/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-12",
+            "lines": [
+              11
+            ],
+            "speaker": "Patient",
+            "text": "What if my back never gets back to normal?",
+            "chunks": [
+              "What if my back",
+              "never gets back to normal?"
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-12/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-12/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-12/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-12/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-13",
+            "lines": [
+              12
+            ],
+            "speaker": "Physio",
+            "text": "I understand why that might be worrying you.",
+            "chunks": [
+              "I understand",
+              "why that might be",
+              "worrying you."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-13/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-13/male/full.m4a"
               }
             }
           },
@@ -3816,39 +4021,49 @@
             "speaker": "Physio",
             "text": "But having symptoms for a few weeks doesn't necessarily mean you're going to have ongoing problems.",
             "chunks": [
-              "But having symptoms for a few weeks",
+              "But having symptoms",
+              "for a few weeks",
               "doesn't necessarily mean",
-              "you're going to have ongoing problems."
+              "you're going to have",
+              "ongoing problems."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-2.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/chunk-3.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/chunk-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/chunk-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/chunk-5.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/build-2.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/build-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/build-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-14/female/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-14/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-2.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/chunk-3.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/chunk-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/chunk-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/chunk-5.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/build-2.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/build-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/build-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-14/male/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-14/male/full.m4a"
               }
             }
           },
           {
-            "id": "w6-line-13",
+            "id": "w6-line-15",
             "lines": [
               14
             ],
@@ -3856,28 +4071,60 @@
             "text": "Many people recover well, even when symptoms take a little longer to settle.",
             "chunks": [
               "Many people recover well,",
-              "even when symptoms take a little longer to settle."
+              "even when symptoms take",
+              "a little longer to settle."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v1/w6-line-13/female/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-15/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v1/w6-line-13/male/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-15/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w6-line-17",
+            "lines": [
+              16
+            ],
+            "speaker": "Patient",
+            "text": "Do you think I should avoid running completely for now?",
+            "chunks": [
+              "Do you think",
+              "I should avoid running",
+              "completely for now?"
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/full.m4a"
+                ],
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-17/patient/full.m4a"
               }
             }
           },
@@ -3889,29 +4136,44 @@
             "speaker": "Physio",
             "text": "We can look at how your back responds to different activities and gradually work towards getting you back to running.",
             "chunks": [
-              "We can look at how your back responds to different activities",
-              "and gradually work towards getting you back to running."
+              "We can look at",
+              "how your back responds",
+              "to different activities",
+              "and gradually work towards",
+              "getting you back to running."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/chunk-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/chunk-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/chunk-5.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/build-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/build-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-19/female/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-19/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/chunk-1.m4a",
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/chunk-2.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/chunk-1.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/chunk-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/chunk-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/chunk-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/chunk-5.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/full.m4a"
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/build-2.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/build-3.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/build-4.m4a",
+                  "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/full.m4a"
                 ],
-                "full": "audio/week-06/practice-2026-11-30-v2/w6-line-19/male/full.m4a"
+                "full": "audio/week-06/practice-2026-12-06-v3/w6-line-19/male/full.m4a"
               }
             }
           },
