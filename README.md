@@ -85,6 +85,8 @@ Week 6은 문장 17개에서 총 49개 구간으로 나눠 연습을 제공한�
 
 전체 학습 페이지의 Week 7은 사용자가 확정한 Day 2 *Guiding a Bodyweight Squat*의 14개 발화를 문장별 한영 말풍선 20개로 표시한다. 확정 원문과 역할별 생성 대본은 `W7/`에 있다. Eleven Multilingual v2의 기존 보이스 Rachel·Australian Neutral·John C로 역할별 원본을 생성했다. 역할별 원본 MP3와 Rachel의 첫 문장에 사용한 재생성 원본은 `docs/audio/week-07/original/`에 있다. 일반 재생 경계와 음량은 `W7/audio-source-manifest.json`에 있다. 여성 보이스는 피지오 남성 대사의 대표 음량에 맞춰 일반 재생·나눠 연습·전체 참조에 동일하게 +8.19dB를 적용했다.
 
+Week 7의 피지오 영어 대사에서는 운동 순서 안내, 동작 시범과 자세 설명, 환자의 이해도와 편안함 확인에 쓰는 표현을 굵게 표시한다. 나눠 연습 중에는 현재 구간을 강조하고, 닫으면 원래 볼드를 복원한다.
+
 Week 7의 긴 7문장은 24구간으로 나눠 연습한다. 예를 들어 `as if you're going to / sit on a chair.`를 따로 따라 말한 뒤 같은 문장 안에서 연결한다. 짧은 응답은 일반 재생을 사용한다. 연습 구간과 연결 음성은 기존 녹음의 연속 구간에서 추출했다. 연습 음성을 처음부터 재현할 때는 `python tools/build-practice-audio.py tools/week-07-practice-boundaries.json`을 실행한 뒤, 같은 명령에 `tools/week-07-practice-beginners-v2.json`을 지정한다.
 
 ## 매주 자료 추가

@@ -4249,7 +4249,13 @@
           "audioVoices": {
             "female": "audio/week-07/sentences-2026-12-07-v1/female/01.m4a",
             "male": "audio/week-07/sentences-2026-12-07-v1/male/01.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 31
+            }
+          ]
         },
         {
           "speaker": "Physio",
@@ -4259,7 +4265,13 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 27
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4286,7 +4298,17 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 20
+            },
+            {
+              "start": 46,
+              "end": 82
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4303,7 +4325,17 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 18
+            },
+            {
+              "start": 23,
+              "end": 46
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4320,7 +4352,13 @@
           "audioVoices": {
             "female": "audio/week-07/sentences-2026-12-07-v1/female/09.m4a",
             "male": "audio/week-07/sentences-2026-12-07-v1/male/09.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 5,
+              "end": 35
+            }
+          ]
         },
         {
           "speaker": "Physio",
@@ -4330,7 +4368,13 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 27
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4347,7 +4391,13 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 4,
+              "end": 41
+            }
+          ]
         },
         {
           "speaker": "Physio",
@@ -4357,7 +4407,13 @@
           "audioVoices": {
             "female": "audio/week-07/sentences-2026-12-07-v1/female/13.m4a",
             "male": "audio/week-07/sentences-2026-12-07-v1/male/13.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 29
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4374,7 +4430,13 @@
           "audioVoices": {
             "female": "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a",
             "male": "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 5,
+              "end": 51
+            }
+          ]
         },
         {
           "speaker": "Patient",
@@ -4408,7 +4470,13 @@
           "audioVoices": {
             "female": "audio/week-07/sentences-2026-12-07-v1/female/19.m4a",
             "male": "audio/week-07/sentences-2026-12-07-v1/male/19.m4a"
-          }
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 19
+            }
+          ]
         },
         {
           "speaker": "Patient",
