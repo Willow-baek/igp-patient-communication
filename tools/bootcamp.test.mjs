@@ -56,7 +56,7 @@ test('page ticks from actual current time and waits at zero until the link is su
   a.advance(1000);a.tick();assert.equal(a.element('#countdown-seconds').textContent,'04');
   a.advance(60000);a.tick();assert.equal(a.element('#countdown-seconds').textContent,'04');assert.equal(a.element('#countdown-minutes').textContent,'00');
   a.advance(9000);a.tick();assert.equal(a.element('#countdown-seconds').textContent,'00');assert(a.element('#session-status').textContent.includes('시작 시간이'));
-  assert.deepEqual(a.practice.map(link=>link.href),['free.html#week-04','free.html#week-04']);
+  assert.deepEqual(a.practice.map(link=>link.href),['free.html#week-05','free.html#week-05']);
 });
 test('an open page toggles live Zoom without hiding the countdown',async()=>{
   const a=await app();assert.equal(a.element('#session-countdown').hidden,false);assert.equal(a.element('#zoom-link').hidden,true);

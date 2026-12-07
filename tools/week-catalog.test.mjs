@@ -13,13 +13,14 @@ const week5Study=JSON.parse(fs.readFileSync(new URL('../docs/week-05-study.json'
 const release=JSON.parse(fs.readFileSync(new URL('../docs/free-weeks.json',import.meta.url),'utf8'));
 const appSource=fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/gm,'');
 
-test('free release reuses Week 1 and relabels canonical Weeks 3 and 4',()=>{
-  assert.deepEqual(release.publishedWeekIds,['week-01','week-03','week-04']);
+test('free release reuses Week 1 and relabels canonical Weeks 3 through 5',()=>{
+  assert.deepEqual(release.publishedWeekIds,['week-01','week-03','week-04','week-05']);
   const initial=selectPublishedWeeks(content.weeks,release.publishedWeekIds,release.displayLabels);
   assert.equal(initial[0],content.weeks[0]);
   assert.deepEqual(initial[1],{...content.weeks[2],label:'Week 2'});
   assert.equal(initial[1].lines,content.weeks[2].lines);
   assert.deepEqual(initial[2],{...content.weeks[3],label:'Week 3'});
+  assert.deepEqual(initial[3],{...content.weeks[4],label:'Week 4'});
   assert.equal(content.weeks[2].label,'Week 3');
   assert.deepEqual(selectPublishedWeeks(content.weeks,['week-03','week-01','week-02']).map(w=>w.id),['week-01','week-02','week-03']);
   assert.deepEqual(selectPublishedWeeks(content.weeks,[]),[]);
@@ -78,12 +79,13 @@ test('Week 5 falls back to its playable dialogue if the workbook is unavailable'
 
 test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
   const result=await load({free:true,hash:'#week-02'});
-  assert.deepEqual(result.requests,['weeks.json','free-weeks.json','week-04-study.json']);
+  assert.deepEqual(result.requests,['weeks.json','free-weeks.json','week-04-study.json','week-05-study.json']);
   const nav=result.elements.get('#weeks').innerHTML;
   assert(nav.includes('data-week="week-01"'));
   assert(nav.includes('data-week="week-03"'));
   assert(nav.includes('data-week="week-04"'));
-  for(const id of ['week-02','week-05','week-06'])assert(!nav.includes(`data-week="${id}"`));
+  assert(nav.includes('data-week="week-05"'));
+  for(const id of ['week-02','week-06'])assert(!nav.includes(`data-week="${id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[0].title));
   assert.deepEqual(result.replaced,['#week-01']);
 });
