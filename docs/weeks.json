@@ -4434,29 +4434,34 @@
             "speaker": "Physio",
             "text": "First, stand with your feet about shoulder-width apart.",
             "chunks": [
-              "First, stand with your feet",
+              "First,",
+              "stand with your feet",
               "about shoulder-width apart."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-02/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-02/male/full.m4a"
               }
             }
           },
@@ -4470,32 +4475,37 @@
             "chunks": [
               "Then bend your knees",
               "and push your hips back,",
-              "as if you're going to sit on a chair."
+              "as if you're going to",
+              "sit on a chair."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-3.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/chunk-4.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/build-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-05/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-3.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/chunk-4.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/build-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-05/male/full.m4a"
               }
             }
           },
@@ -4508,33 +4518,38 @@
             "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
             "chunks": [
               "Keep your chest up",
-              "and your heels on the floor",
+              "and your heels",
+              "on the floor",
               "as you lower yourself down."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-3.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/chunk-4.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/build-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-07/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-3.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/chunk-4.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/build-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-07/male/full.m4a"
               }
             }
           },
@@ -4580,29 +4595,34 @@
             "speaker": "Physio",
             "text": "No, keep the movement slow and controlled for now.",
             "chunks": [
-              "No, keep the movement",
+              "No,",
+              "keep the movement",
               "slow and controlled for now."
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-12/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-12/male/full.m4a"
               }
             }
           },
@@ -4615,28 +4635,33 @@
             "text": "Now, could you show me how you'd do it on your own?",
             "chunks": [
               "Now, could you show me",
-              "how you'd do it on your own?"
+              "how you'd do it",
+              "on your own?"
             ],
             "audio": {
               "female": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-15/female/full.m4a"
               },
               "male": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/chunk-2.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/chunk-3.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-15/male/full.m4a"
               }
             }
           },
@@ -4651,22 +4676,25 @@
               "I stand with my feet apart,",
               "bend my knees,",
               "push my hips back",
-              "and then slowly stand up again."
+              "and then",
+              "slowly stand up again."
             ],
             "audio": {
               "patient": {
                 "chunks": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-1.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-3.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-4.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/chunk-4.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/chunk-5.m4a"
                 ],
                 "buildUp": [
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/build-2.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/build-3.m4a",
-                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/build-4.m4a",
+                  "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/full.m4a"
                 ],
-                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+                "full": "audio/week-07/practice-2026-12-07-v2/w7-line-17/patient/full.m4a"
               }
             }
           }

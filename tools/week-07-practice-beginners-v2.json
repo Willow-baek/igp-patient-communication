@@ -1,0 +1,286 @@
+{
+  "week": "week-07",
+  "scriptRevision": "2026-12-07-confirmed-week-07-day-02",
+  "assetVersion": "practice-2026-12-07-v2",
+  "units": [
+    {
+      "id": "w7-line-02",
+      "lines": [
+        1
+      ],
+      "speaker": "Physio",
+      "text": "First, stand with your feet about shoulder-width apart.",
+      "chunks": [
+        "First,",
+        "stand with your feet",
+        "about shoulder-width apart."
+      ]
+    },
+    {
+      "id": "w7-line-05",
+      "lines": [
+        4
+      ],
+      "speaker": "Physio",
+      "text": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+      "chunks": [
+        "Then bend your knees",
+        "and push your hips back,",
+        "as if you're going to",
+        "sit on a chair."
+      ]
+    },
+    {
+      "id": "w7-line-07",
+      "lines": [
+        6
+      ],
+      "speaker": "Physio",
+      "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
+      "chunks": [
+        "Keep your chest up",
+        "and your heels",
+        "on the floor",
+        "as you lower yourself down."
+      ]
+    },
+    {
+      "id": "w7-line-10",
+      "lines": [
+        9
+      ],
+      "speaker": "Physio",
+      "text": "Then push through your feet and slowly return to standing.",
+      "chunks": [
+        "Then push through your feet",
+        "and slowly return to standing."
+      ],
+      "audio": {
+        "female": {
+          "chunks": [
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/chunk-1.m4a",
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a"
+          ],
+          "full": "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a"
+        },
+        "male": {
+          "chunks": [
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/chunk-1.m4a",
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+          ],
+          "full": "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w7-line-12",
+      "lines": [
+        11
+      ],
+      "speaker": "Physio",
+      "text": "No, keep the movement slow and controlled for now.",
+      "chunks": [
+        "No,",
+        "keep the movement",
+        "slow and controlled for now."
+      ]
+    },
+    {
+      "id": "w7-line-15",
+      "lines": [
+        14
+      ],
+      "speaker": "Physio",
+      "text": "Now, could you show me how you'd do it on your own?",
+      "chunks": [
+        "Now, could you show me",
+        "how you'd do it",
+        "on your own?"
+      ]
+    },
+    {
+      "id": "w7-line-17",
+      "lines": [
+        16
+      ],
+      "speaker": "Patient",
+      "text": "I stand with my feet apart, bend my knees, push my hips back and then slowly stand up again.",
+      "chunks": [
+        "I stand with my feet apart,",
+        "bend my knees,",
+        "push my hips back",
+        "and then",
+        "slowly stand up again."
+      ]
+    }
+  ],
+  "tracks": {
+    "female": [
+      {
+        "unit": 0,
+        "source": "audio/week-07/original/W7_PT_female.mp3",
+        "start": 2.23,
+        "end": 5.04,
+        "cuts": [
+          2.724,
+          3.515
+        ],
+        "gainDb": 8.19
+      },
+      {
+        "unit": 1,
+        "source": "audio/week-07/original/W7_PT_female.mp3",
+        "start": 7.06,
+        "end": 11.65,
+        "cuts": [
+          8.155,
+          9.72,
+          10.563
+        ],
+        "tailPadding": [
+          0,
+          0.06,
+          0,
+          0
+        ],
+        "gainDb": 8.19
+      },
+      {
+        "unit": 2,
+        "source": "audio/week-07/original/W7_PT_female.mp3",
+        "start": 11.94,
+        "end": 15.54,
+        "cuts": [
+          12.845,
+          13.416,
+          14.035
+        ],
+        "gainDb": 8.19
+      },
+      {
+        "unit": 4,
+        "source": "audio/week-07/original/W7_PT_female.mp3",
+        "start": 22.21,
+        "end": 25.45,
+        "cuts": [
+          22.88,
+          23.756
+        ],
+        "gainDb": 8.19,
+        "tailPadding": [
+          0.015,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 5,
+        "source": "audio/week-07/original/W7_PT_female.mp3",
+        "start": 27.67,
+        "end": 30.59,
+        "cuts": [
+          29.16,
+          29.706
+        ],
+        "gainDb": 8.19
+      }
+    ],
+    "male": [
+      {
+        "unit": 0,
+        "source": "audio/week-07/original/W7_PT_male.mp3",
+        "start": 2.32,
+        "end": 5.69,
+        "cuts": [
+          3.04,
+          4.015
+        ],
+        "tailPadding": [
+          0.055,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 1,
+        "source": "audio/week-07/original/W7_PT_male.mp3",
+        "start": 7.86,
+        "end": 12.55,
+        "cuts": [
+          8.87,
+          10.59,
+          11.454
+        ],
+        "tailPadding": [
+          0,
+          0.09,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 2,
+        "source": "audio/week-07/original/W7_PT_male.mp3",
+        "start": 12.84,
+        "end": 16.96,
+        "cuts": [
+          13.88,
+          14.38,
+          15.018
+        ]
+      },
+      {
+        "unit": 4,
+        "source": "audio/week-07/original/W7_PT_male.mp3",
+        "start": 23.23,
+        "end": 26.25,
+        "cuts": [
+          23.82,
+          24.755
+        ],
+        "tailPadding": [
+          0.065,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 5,
+        "source": "audio/week-07/original/W7_PT_male.mp3",
+        "start": 28.61,
+        "end": 31.2,
+        "cuts": [
+          29.83,
+          30.333
+        ]
+      }
+    ],
+    "patient": [
+      {
+        "unit": 6,
+        "source": "audio/week-07/original/W7_pt.mp3",
+        "start": 6.42,
+        "end": 11.65,
+        "cuts": [
+          7.75,
+          8.77,
+          9.65,
+          10.286
+        ],
+        "tailPadding": [
+          0.04,
+          0.07,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}
