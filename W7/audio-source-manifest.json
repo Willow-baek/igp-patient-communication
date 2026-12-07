@@ -1,0 +1,276 @@
+{
+  "week": "week-07",
+  "scriptRevision": "2026-12-07-confirmed-week-07-day-02",
+  "generation": {
+    "service": "ElevenLabs",
+    "model": "Eleven Multilingual v2",
+    "voices": {
+      "female": "Rachel - Fun, Casual, Australian Woman, English speaker",
+      "male": "Australian Neutral - Calm / Professional",
+      "patient": "John C"
+    }
+  },
+  "tracks": {
+    "female": {
+      "original": "audio/week-07/original/W7_PT_female.mp3",
+      "sha256": "745f802995516bf9ab7bc5de289cd63db4dae46a1e5af7f07edfd99d00f451fb",
+      "sourceLufs": -33.15,
+      "sourceTruePeakDbfs": -15.23,
+      "sentenceMedianLufs": -32.745,
+      "clips": [
+        {
+          "line": 1,
+          "start": 0,
+          "end": 2.07,
+          "text": "Let's practise a squat together, John.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/01.m4a",
+          "source": "audio/week-07/original/W7_PT_female_revised.mp3"
+        },
+        {
+          "line": 2,
+          "start": 2.23,
+          "end": 5.04,
+          "text": "First, stand with your feet about shoulder-width apart.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a"
+        },
+        {
+          "line": 4,
+          "start": 5.29,
+          "end": 6.6,
+          "text": "Yes, that's it.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/04.m4a"
+        },
+        {
+          "line": 5,
+          "start": 7.06,
+          "end": 11.65,
+          "text": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a"
+        },
+        {
+          "line": 7,
+          "start": 11.94,
+          "end": 15.54,
+          "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a"
+        },
+        {
+          "line": 9,
+          "start": 15.6,
+          "end": 17.64,
+          "text": "Just go as low as feels comfortable.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/09.m4a"
+        },
+        {
+          "line": 10,
+          "start": 17.78,
+          "end": 21.5,
+          "text": "Then push through your feet and slowly return to standing.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a"
+        },
+        {
+          "line": 12,
+          "start": 22.21,
+          "end": 25.45,
+          "text": "No, keep the movement slow and controlled for now.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a"
+        },
+        {
+          "line": 13,
+          "start": 25.62,
+          "end": 27.58,
+          "text": "Let's try one together first.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/13.m4a"
+        },
+        {
+          "line": 15,
+          "start": 27.67,
+          "end": 30.59,
+          "text": "Now, could you show me how you'd do it on your own?",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a"
+        },
+        {
+          "line": 18,
+          "start": 30.68,
+          "end": 31.53,
+          "text": "Exactly.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/18.m4a"
+        },
+        {
+          "line": 19,
+          "start": 31.53,
+          "end": 32.51,
+          "text": "How does that feel?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/female/19.m4a"
+        }
+      ],
+      "gainDb": 8.19,
+      "playbackReference": "audio/week-07/sentences-2026-12-07-v1/female/full.m4a",
+      "playbackReferenceEnd": 32.51,
+      "additionalOriginals": [
+        {
+          "path": "audio/week-07/original/W7_PT_female_revised.mp3",
+          "sha256": "cacf63eaa1b8045d852cfbffb14be86d02e98e401f1a673bc0ed4e701be8c58e"
+        }
+      ]
+    },
+    "male": {
+      "original": "audio/week-07/original/W7_PT_male.mp3",
+      "sha256": "0983efb409b9c33fdcf2b007d728fc4f71afbc068d454a76703f96405c4f35b8",
+      "sourceLufs": -24.71,
+      "sourceTruePeakDbfs": -1.58,
+      "sentenceMedianLufs": -24.555,
+      "clips": [
+        {
+          "line": 1,
+          "start": 0,
+          "end": 2.06,
+          "text": "Let's practise a squat together, John.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/01.m4a"
+        },
+        {
+          "line": 2,
+          "start": 2.32,
+          "end": 5.69,
+          "text": "First, stand with your feet about shoulder-width apart.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+        },
+        {
+          "line": 4,
+          "start": 6.03,
+          "end": 7.53,
+          "text": "Yes, that's it.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/04.m4a"
+        },
+        {
+          "line": 5,
+          "start": 7.86,
+          "end": 12.55,
+          "text": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+        },
+        {
+          "line": 7,
+          "start": 12.84,
+          "end": 16.96,
+          "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+        },
+        {
+          "line": 9,
+          "start": 17.1,
+          "end": 19.18,
+          "text": "Just go as low as feels comfortable.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/09.m4a"
+        },
+        {
+          "line": 10,
+          "start": 19.38,
+          "end": 22.98,
+          "text": "Then push through your feet and slowly return to standing.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+        },
+        {
+          "line": 12,
+          "start": 23.23,
+          "end": 26.25,
+          "text": "No, keep the movement slow and controlled for now.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+        },
+        {
+          "line": 13,
+          "start": 26.56,
+          "end": 28.46,
+          "text": "Let's try one together first.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/13.m4a"
+        },
+        {
+          "line": 15,
+          "start": 28.61,
+          "end": 31.2,
+          "text": "Now, could you show me how you'd do it on your own?",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+        },
+        {
+          "line": 18,
+          "start": 31.43,
+          "end": 32.18,
+          "text": "Exactly.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/18.m4a"
+        },
+        {
+          "line": 19,
+          "start": 32.2,
+          "end": 33.14,
+          "text": "How does that feel?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/male/19.m4a"
+        }
+      ]
+    },
+    "patient": {
+      "original": "audio/week-07/original/W7_pt.mp3",
+      "sha256": "74a8b93b953a915cb6209ffb0c28d17b743c083a64195f1e98ee3cc0361284fa",
+      "sourceLufs": -18.73,
+      "sourceTruePeakDbfs": -1.2,
+      "sentenceMedianLufs": -18.215,
+      "clips": [
+        {
+          "line": 3,
+          "start": 0,
+          "end": 0.89,
+          "text": "Like this?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/03.m4a"
+        },
+        {
+          "line": 6,
+          "start": 0.99,
+          "end": 1.7,
+          "text": "Okay.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/06.m4a"
+        },
+        {
+          "line": 8,
+          "start": 2.16,
+          "end": 3.24,
+          "text": "How far should I go?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/08.m4a"
+        },
+        {
+          "line": 11,
+          "start": 3.32,
+          "end": 4.43,
+          "text": "Should I do it quickly?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/11.m4a"
+        },
+        {
+          "line": 14,
+          "start": 4.53,
+          "end": 5.28,
+          "text": "All right.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/14.m4a"
+        },
+        {
+          "line": 16,
+          "start": 5.47,
+          "end": 6.24,
+          "text": "Sure.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/16.m4a"
+        },
+        {
+          "line": 17,
+          "start": 6.42,
+          "end": 11.65,
+          "text": "I stand with my feet apart, bend my knees, push my hips back and then slowly stand up again.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+        },
+        {
+          "line": 20,
+          "start": 12.01,
+          "end": 13.63,
+          "text": "That feels okay so far.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/20.m4a"
+        }
+      ]
+    }
+  }
+}

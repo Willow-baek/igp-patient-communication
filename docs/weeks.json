@@ -4213,6 +4213,465 @@
           }
         ]
       }
+    },
+    {
+      "id": "week-07",
+      "label": "Week 7",
+      "title": "Guiding a Bodyweight Squat",
+      "shortTitle": "맨몸 스쿼트 지도하기",
+      "description": "스쿼트 자세를 단계별로 안내하고, 환자가 혼자 동작을 할 수 있는지 확인해요.",
+      "scenario": "John은 피지오가 처방한 맨몸 스쿼트를 해 볼 준비가 됐습니다. 피지오는 동작을 안내하고 John이 올바른 자세로 하는지 확인합니다. 음성은 ElevenLabs에서 제작했습니다.",
+      "audio": null,
+      "expressions": [
+        "stand with your feet about shoulder-width apart",
+        "push your hips back",
+        "Keep your chest up and your heels on the floor",
+        "go as low as feels comfortable",
+        "push through your feet",
+        "keep the movement slow and controlled",
+        "could you show me how you'd do it on your own?"
+      ],
+      "patient": {
+        "id": "john-thompson",
+        "name": "John Thompson"
+      },
+      "physioAudio": {
+        "female": "audio/week-07/sentences-2026-12-07-v1/female/full.m4a",
+        "male": "audio/week-07/original/W7_PT_male.mp3"
+      },
+      "patientAudio": "audio/week-07/original/W7_pt.mp3",
+      "lines": [
+        {
+          "speaker": "Physio",
+          "turn": 1,
+          "en": "Let's practise a squat together, John.",
+          "ko": "John, 같이 스쿼트를 연습해 볼게요.",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/01.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/01.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 1,
+          "en": "First, stand with your feet about shoulder-width apart.",
+          "ko": "먼저 두 발을 어깨너비 정도로 벌리고 서세요.",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 2,
+          "en": "Like this?",
+          "ko": "이렇게요?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/03.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 3,
+          "en": "Yes, that's it.",
+          "ko": "네, 맞아요.",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/04.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/04.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 3,
+          "en": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+          "ko": "그다음 의자에 앉으려는 것처럼 무릎을 굽히고 엉덩이를 뒤로 빼세요.",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 4,
+          "en": "Okay.",
+          "ko": "네.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/06.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 5,
+          "en": "Keep your chest up and your heels on the floor as you lower yourself down.",
+          "ko": "몸을 낮추는 동안 가슴을 펴고 발뒤꿈치는 바닥에 붙여 두세요.",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 6,
+          "en": "How far should I go?",
+          "ko": "어디까지 내려가면 되나요?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/08.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 7,
+          "en": "Just go as low as feels comfortable.",
+          "ko": "편하게 내려갈 수 있는 만큼만 내려가세요.",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/09.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/09.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 7,
+          "en": "Then push through your feet and slowly return to standing.",
+          "ko": "그다음 발로 바닥을 밀면서 천천히 다시 일어서세요.",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 8,
+          "en": "Should I do it quickly?",
+          "ko": "빠르게 해야 하나요?",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/11.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 9,
+          "en": "No, keep the movement slow and controlled for now.",
+          "ko": "아니요, 지금은 동작을 천천히, 안정적으로 해 주세요.",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 9,
+          "en": "Let's try one together first.",
+          "ko": "먼저 같이 한 번 해 볼게요.",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/13.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/13.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 10,
+          "en": "All right.",
+          "ko": "네, 알겠어요.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/14.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 11,
+          "en": "Now, could you show me how you'd do it on your own?",
+          "ko": "이제 혼자 어떻게 하시는지 보여주시겠어요?",
+          "audioVoices": {
+            "female": "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a",
+            "male": "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 12,
+          "en": "Sure.",
+          "ko": "네.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/16.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 12,
+          "en": "I stand with my feet apart, bend my knees, push my hips back and then slowly stand up again.",
+          "ko": "두 발을 벌리고 서서 무릎을 굽히고, 엉덩이를 뒤로 뺀 다음 천천히 다시 일어서요.",
+          "audio": "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 13,
+          "en": "Exactly.",
+          "ko": "맞아요.",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/18.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/18.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 13,
+          "en": "How does that feel?",
+          "ko": "해 보니까 어떠세요?",
+          "audioVoices": {
+            "female": "audio/week-07/sentences-2026-12-07-v1/female/19.m4a",
+            "male": "audio/week-07/sentences-2026-12-07-v1/male/19.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 14,
+          "en": "That feels okay so far.",
+          "ko": "지금까지는 괜찮아요.",
+          "audio": "audio/week-07/sentences-2026-12-07-v1/patient/20.m4a"
+        }
+      ],
+      "scriptRevision": "2026-12-07-confirmed-week-07-day-02",
+      "source": {
+        "type": "user-confirmed",
+        "date": "2026-12-07"
+      },
+      "practice": {
+        "scriptRevision": "2026-12-07-confirmed-week-07-day-02",
+        "units": [
+          {
+            "id": "w7-line-02",
+            "lines": [
+              1
+            ],
+            "speaker": "Physio",
+            "text": "First, stand with your feet about shoulder-width apart.",
+            "chunks": [
+              "First, stand with your feet",
+              "about shoulder-width apart."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-02/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-05",
+            "lines": [
+              4
+            ],
+            "speaker": "Physio",
+            "text": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+            "chunks": [
+              "Then bend your knees",
+              "and push your hips back,",
+              "as if you're going to sit on a chair."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-05/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-07",
+            "lines": [
+              6
+            ],
+            "speaker": "Physio",
+            "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
+            "chunks": [
+              "Keep your chest up",
+              "and your heels on the floor",
+              "as you lower yourself down."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-07/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-10",
+            "lines": [
+              9
+            ],
+            "speaker": "Physio",
+            "text": "Then push through your feet and slowly return to standing.",
+            "chunks": [
+              "Then push through your feet",
+              "and slowly return to standing."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-10/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-10/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-12",
+            "lines": [
+              11
+            ],
+            "speaker": "Physio",
+            "text": "No, keep the movement slow and controlled for now.",
+            "chunks": [
+              "No, keep the movement",
+              "slow and controlled for now."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-12/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-12/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-15",
+            "lines": [
+              14
+            ],
+            "speaker": "Physio",
+            "text": "Now, could you show me how you'd do it on your own?",
+            "chunks": [
+              "Now, could you show me",
+              "how you'd do it on your own?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-15/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w7-line-17",
+            "lines": [
+              16
+            ],
+            "speaker": "Patient",
+            "text": "I stand with my feet apart, bend my knees, push my hips back and then slowly stand up again.",
+            "chunks": [
+              "I stand with my feet apart,",
+              "bend my knees,",
+              "push my hips back",
+              "and then slowly stand up again."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-1.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/build-2.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/build-3.m4a",
+                  "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+                ],
+                "full": "audio/week-07/practice-2026-12-07-v1/w7-line-17/patient/full.m4a"
+              }
+            }
+          }
+        ]
+      }
     }
   ]
 }

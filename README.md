@@ -83,6 +83,10 @@ Week 6은 문장 17개에서 총 49개 구간으로 나눠 연습을 제공한�
 
 전체 학습 페이지의 Week 6은 ‘대화 연습’과 ‘통증 표현’ 탭을 제공한다. Sally의 자료에 나온 통증 표현 10개, 한국어 뜻, 환자 예문은 `docs/weeks.json`의 `painExpressions`에 있다. 예문에 나오는 표현은 굵게 표시하고, Eleven Multilingual v2의 John C 보이스로 각각 생성한 10개 MP3를 문장별로 재생한다. 음성은 `docs/audio/week-06/pain-examples-2026-12-04/`에 있다.
 
+전체 학습 페이지의 Week 7은 사용자가 확정한 Day 2 *Guiding a Bodyweight Squat*의 14개 발화를 문장별 한영 말풍선 20개로 표시한다. 확정 원문과 역할별 생성 대본은 `W7/`에 있다. Eleven Multilingual v2의 기존 보이스 Rachel·Australian Neutral·John C로 역할별 원본을 생성했다. 역할별 원본 MP3와 Rachel의 첫 문장에 사용한 재생성 원본은 `docs/audio/week-07/original/`에 있다. 일반 재생 경계와 음량은 `W7/audio-source-manifest.json`에 있다. 여성 보이스는 피지오 남성 대사의 대표 음량에 맞춰 일반 재생·나눠 연습·전체 참조에 동일하게 +8.19dB를 적용했다.
+
+Week 7의 긴 7문장은 18구간으로 나눠 연습한다. 각 문장에서 짧은 구간부터 문장 전체까지 연결하며 짧은 응답은 일반 재생을 사용한다. 일반 재생에서 같은 문장의 전체 연습 파일을 공유하며 모든 컷은 원본의 연속 구간에 대응한다. 연습 음성은 `python tools/build-practice-audio.py tools/week-07-practice-boundaries.json`으로 재현한다.
+
 ## 매주 자료 추가
 
 1. `STUDY_PRINCIPLES.md`의 절차를 읽고, 최신 대본과 환자 인물 정보, 피지오 남녀·환자 고정 음성을 확인한다.
