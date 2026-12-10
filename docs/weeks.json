@@ -3637,6 +3637,7 @@
       },
       "patientAudio": "audio/week-06/original/W6_pt.mp3",
       "scriptRevision": "2026-11-30-google-docs-week-06-day-02-sentences-v2",
+      "patternStudy": true,
       "source": {
         "type": "google-docs",
         "url": "https://docs.google.com/document/d/12ICQDlhwW27aswKXWDUX8OxQ6GnuPGyWQXOxxTHngME"

@@ -1,4 +1,4 @@
-import {installWeekStudy,patternMarkup} from '../docs/week-study.mjs';
+import {installWeekStudy,patternMarkup,phraseRanges} from '../docs/week-study.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -38,7 +38,7 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
     if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',disabled:false,hidden:false,style:{},append(){},setAttribute(){},classList:{add(){},remove(){}}});
     return elements.get(id);
   }
-  const sandbox={createBrowserVoice:()=>({}),selectPublishedWeeks,resolveAudio,installWeekStudy,patternMarkup,createWorkbook:()=>({mount(){},stop(){},handleClick(){return false;}}),
+  const sandbox={createBrowserVoice:()=>({}),selectPublishedWeeks,resolveAudio,installWeekStudy,patternMarkup,phraseRanges,createWorkbook:()=>({mount(){},stop(){},handleClick(){return false;}}),
     exerciseSpeakingPanel,bindExerciseSpeaking(){},
     createPractice:()=>({decorate(){},close(){},syncPlayback(){}}),Audio:class {},
     localStorage:{getItem(){return null;}},
@@ -65,13 +65,15 @@ test('main entry retains all weeks and never loads the free release list',async(
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[3].shortTitle));
 });
 
-test('Week 7 adds the two pattern tabs and preserves the exercise speaking tab and dialogue',async()=>{
-  const result=await load({hash:'#week-07'});
-  const html=result.elements.get('#content').innerHTML;
-  const tabs=[...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(match=>match[1]);
-  assert.deepEqual(tabs,['dialogue','workbook','memo','exercise']);
-  assert.equal((html.match(/data-play=/g)||[]).length,20);
-  assert.equal(result.elements.get('#playAll').disabled,false);
+test('Weeks 6 and 7 add pattern tabs and preserve their original practice and dialogue',async()=>{
+  for(const [id,practice,lineCount] of [['week-06','pain',28],['week-07','exercise',20]]){
+    const result=await load({hash:`#${id}`});
+    const html=result.elements.get('#content').innerHTML;
+    const tabs=[...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(match=>match[1]);
+    assert.deepEqual(tabs,['dialogue','workbook','memo',practice],id);
+    assert.equal((html.match(/data-play=/g)||[]).length,lineCount,id);
+    assert.equal(result.elements.get('#playAll').disabled,false,id);
+  }
 });
 
 test('Week 5 offers pattern recall as the third tab alongside its dialogue and shadowing',async()=>{
