@@ -6,10 +6,15 @@ import vm from 'node:vm';
 import {setImmediate as tick} from 'node:timers/promises';
 import {selectPublishedWeeks} from '../docs/week-catalog.mjs';
 import {resolveAudio} from '../docs/audio-source.mjs';
+import {exerciseSpeakingPanel} from '../docs/exercise-speaking.mjs';
 
 const content=JSON.parse(fs.readFileSync(new URL('../docs/weeks.json',import.meta.url),'utf8'));
 const study=JSON.parse(fs.readFileSync(new URL('../docs/week-04-study.json',import.meta.url),'utf8'));
 const week5Study=JSON.parse(fs.readFileSync(new URL('../docs/week-05-study.json',import.meta.url),'utf8'));
+const recordedStudies=Object.fromEntries(content.weeks.filter(w=>w.patternStudy).map(w=>{
+  const file=`${w.id}-study.json`;
+  return [file,JSON.parse(fs.readFileSync(new URL(`../docs/${file}`,import.meta.url),'utf8'))];
+}));
 const release=JSON.parse(fs.readFileSync(new URL('../docs/free-weeks.json',import.meta.url),'utf8'));
 const appSource=fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/gm,'');
 
@@ -34,6 +39,7 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
     return elements.get(id);
   }
   const sandbox={createBrowserVoice:()=>({}),selectPublishedWeeks,resolveAudio,installWeekStudy,patternMarkup,createWorkbook:()=>({mount(){},stop(){},handleClick(){return false;}}),
+    exerciseSpeakingPanel,bindExerciseSpeaking(){},
     createPractice:()=>({decorate(){},close(){},syncPlayback(){}}),Audio:class {},
     localStorage:{getItem(){return null;}},
     document:{documentElement:{dataset:free?{releaseConfig:'free-weeks.json'}:{}},querySelector:element,querySelectorAll(){return [];},addEventListener(){}},
@@ -41,7 +47,7 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
     matchMedia:()=>({matches:false,addEventListener(){}}),setTimeout,clearTimeout,
     fetch:async url=>{
       requests.push(url);
-      const files={'weeks.json':content,'free-weeks.json':failedRelease?null:release,'week-04-study.json':failedStudy?null:staleStudy?{...study,baseScriptRevision:'stale'}:study,'week-05-study.json':failedWeek5?null:week5Study};
+      const files={'weeks.json':content,'free-weeks.json':failedRelease?null:release,'week-04-study.json':failedStudy?null:staleStudy?{...study,baseScriptRevision:'stale'}:study,'week-05-study.json':failedWeek5?null:week5Study,...recordedStudies};
       return {ok:Boolean(files[url]),json:async()=>files[url]};
     },
   };
@@ -51,12 +57,21 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
 
 test('main entry retains all weeks and never loads the free release list',async()=>{
   const result=await load({hash:'#week-04'});
-  assert.deepEqual(result.requests,['weeks.json','week-04-study.json','week-05-study.json']);
+  assert.deepEqual(result.requests,['weeks.json','week-04-study.json','week-05-study.json',...Object.keys(recordedStudies)]);
   assert(result.elements.get('#content').innerHTML.includes('패턴 쉐도잉'));
   assert.equal((result.elements.get('#content').innerHTML.match(/data-play=/g)||[]).length,27);
   const nav=result.elements.get('#weeks').innerHTML;
   for(const week of content.weeks)assert(nav.includes(`data-week="${week.id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[3].shortTitle));
+});
+
+test('Week 7 adds the two pattern tabs and preserves the exercise speaking tab and dialogue',async()=>{
+  const result=await load({hash:'#week-07'});
+  const html=result.elements.get('#content').innerHTML;
+  const tabs=[...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(match=>match[1]);
+  assert.deepEqual(tabs,['dialogue','workbook','memo','exercise']);
+  assert.equal((html.match(/data-play=/g)||[]).length,20);
+  assert.equal(result.elements.get('#playAll').disabled,false);
 });
 
 test('Week 5 offers pattern recall as the third tab alongside its dialogue and shadowing',async()=>{
