@@ -67,6 +67,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
   const guideKey=`igp-${fieldPrefix}-guide-seen`;
   const guideSteps=recall?memoGuideSteps:shadowGuideSteps;
   const guideTitle=recall?'패턴 암기 사용법':'패턴 쉐도잉 사용법';
+  const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
   const field=name=>$(`#${fieldPrefix}${name}`);
   const enhanced=()=>!recall&&Boolean(session.state.item?.recording);
   const manual=()=>recall||enhanced();
@@ -88,7 +89,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     words.forEach((word,index)=>{
       const selected=!selection||(index>=selection.first&&index<=selection.last);
       const fill=time!==null&&selected?wordFill(timings[index],time):0;
-      word.style.setProperty('--spoken',`${fill*100}%`);
+      const progress=recall&&reducedMotion.matches?Math.floor(fill):fill;
+      word.style.setProperty('--spoken',`${progress*100}%`);
     });
   }
 
@@ -104,7 +106,21 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     }
     const ranges=phraseRanges(item.en,item.pattern.emphasis);
     words=[];
-    if(!enhanced()&&mode==='hint'){
+    if(item.recording){
+      const tokens=Array.from(item.en.matchAll(/\S+/g));
+      let hintWord=0;
+      const markup=(first,last)=>tokens.slice(first,last+1).map(([token],offset)=>{
+        const index=tokens[first+offset].index;
+        const bold=ranges.some(({start,end})=>index>=start&&index<end);
+        const masked=recall&&mode==='hint'&&bold&&hintWord++%2===1;
+        const text=masked?'____':esc(token);
+        const appearance=masked?' shadow-mask':bold?' pattern-frame':'';
+        return `<span class="shadow-word${appearance}" data-word="${text}"${masked?' aria-label="가려진 표현"':''}>${text}</span>`;
+      }).join(' ');
+      if(recall)english.innerHTML=english.hidden?'':markup(0,tokens.length-1);
+      else english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):`<button class="shadow-whole" data-shadow="repeat-text">${markup(0,tokens.length-1)}</button>`;
+      words=Array.from(english.querySelectorAll('.shadow-word'));
+    }else if(mode==='hint'){
       let cursor=0,word=0,html='';
       for(const {start,end} of ranges){
         html+=esc(item.en.slice(cursor,start));
@@ -112,15 +128,6 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         cursor=end;
       }
       english.innerHTML=html+esc(item.en.slice(cursor));
-    }else if(enhanced()){
-      const tokens=Array.from(item.en.matchAll(/\S+/g));
-      const markup=(first,last)=>tokens.slice(first,last+1).map(([token],offset)=>{
-        const index=tokens[first+offset].index;
-        const bold=ranges.some(({start,end})=>index>=start&&index<end);
-        return `<span class="shadow-word${bold?' pattern-frame':''}" data-word="${esc(token)}">${esc(token)}</span>`;
-      }).join(' ');
-      english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):`<button class="shadow-whole" data-shadow="repeat-text">${markup(0,tokens.length-1)}</button>`;
-      words=Array.from(english.querySelectorAll('.shadow-word'));
     }else english.innerHTML=patternMarkup(item.en,ranges);
     host.querySelectorAll('[data-shadow-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.shadowMode===mode)));
     host.querySelectorAll('[data-shadow-level]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.shadowLevel===visibleLevel())));
@@ -281,7 +288,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         lastId=null;
         level='whole';
         clock=null;
-        const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl,{paceSpeech:!recall}):createVoice?.();
+        const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl,{paceSpeech:true}):createVoice?.();
         session=patterns?createShadowSession({patterns,speak:(text,callbacks)=>{
           if(voice)voice.speak(text,callbacks);
           else callbacks.onError();

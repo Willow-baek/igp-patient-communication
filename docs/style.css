@@ -232,13 +232,13 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .workbook-sheet .shadow-chunk{display:inline-block;min-height:44px;max-width:100%;margin:0 4px 7px 0;padding:4px 9px;background:transparent;color:var(--ink);font:inherit;text-align:left;white-space:normal}
 .workbook-sheet .shadow-chunk[aria-pressed=true]{background:#e0ebe3;border-color:#749987}
 .shadow-status:empty{margin:12px 0 0;min-height:0}
-@media(forced-colors:active){.shadow-word::after{color:LinkText}}
 
 .shadow-focused .shadow-prompt{min-height:0;padding:22px 0}
 .shadow-focused .shadow-english{margin:0}
 :is(.shadow-focused,.shadow-recall) .shadow-status{min-height:0;margin:14px 0 10px}
 :is(.shadow-focused,.shadow-recall) .shadow-status:not(.shadow-error){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.shadow-focused[data-shadow-phase="speak"] .shadow-word::after{color:#8e4e1b}
+:where(.shadow-focused,.shadow-recall)[data-shadow-phase="speak"] .shadow-word::after{color:#8e4e1b}
+@media(forced-colors:active){[data-shadow-phase] .shadow-word::after{color:LinkText}}
 .workbook-sheet .shadow-whole{display:inline-block;max-width:100%;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;white-space:normal}
 .shadow-navigation{display:flex;align-items:center;gap:8px;margin-top:14px}
 .workbook-sheet .shadow-navigation button{display:grid;place-items:center;width:44px;min-height:44px;padding:0;border-radius:50%}
