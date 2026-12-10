@@ -27,19 +27,25 @@ function displayModes(items,selected,lang){
   </div>`;
 }
 
-const guideKey='igp-shadow-guide-seen';
-const guideSteps=[
+const shadowGuideSteps=[
   {image:'split',alt:'막대 2개가 선택되어 영어 문장이 두 구절로 나뉜 화면',title:'막대로 문장 나누기',text:'막대 1개는 문장 전체, 2개와 3개는 더 짧은 구절로 나눠요.'},
   {image:'listen',alt:'눌러서 들은 영어 구절에 색이 들어간 화면',title:'영어 구절 눌러 듣기',text:'어려운 구절을 누르면 그 부분만 들려요. 입 모양이 나오면 글자색을 따라 말해요.'},
   {image:'join',alt:'아래의 + 버튼으로 두 영어 구절을 이어 선택한 화면',title:'앞뒤 구절 붙여 말하기',text:'가운데 버튼 왼쪽 +는 앞 구절, 오른쪽 +는 뒤 구절을 붙여요. 익숙해지면 문장 전체를 말해보세요.'}
 ];
-const shadowGuide=`<dialog id="shadowGuide" class="shadow-guide" aria-labelledby="shadowGuideTitle">
+const memoGuideSteps=[
+  {image:'memo-english',alt:'English를 선택해 영어 예문을 모두 표시한 화면',title:'English · 문장 전체 보기',text:'예문을 읽고 굵게 표시된 표현을 소리 내어 말해요. 가운데 버튼으로 예문을 들을 수 있어요.'},
+  {image:'memo-blanks',alt:'Blanks를 선택해 패턴 표현에 빈칸이 생긴 화면',title:'Blanks · 빈칸 채워 말하기',text:'보이는 단어를 힌트로 삼아 빈칸에 들어갈 표현을 소리 내어 말해요.'},
+  {image:'memo-korean',alt:'Korean을 선택해 한국어 뜻만 표시한 화면',title:'Korean · 영어 떠올리기',text:'한국어 뜻을 보고 같은 문장을 영어로 말해요.'},
+  {image:'memo-hidden',alt:'Hidden을 선택해 예문의 영어와 한국어를 가린 화면',title:'Hidden · 문장 가리고 말하기',text:'영어와 뜻을 모두 가리고 기억나는 문장을 말해요. 확인하고 싶을 때 English를 눌러요.'}
+];
+function guideMarkup(id,title,steps){
+  return `<dialog id="${id}" class="shadow-guide" aria-labelledby="${id}Title">
   <header class="shadow-guide-header">
-    <h2 id="shadowGuideTitle">패턴 쉐도잉 사용법</h2>
+    <h2 id="${id}Title">${title}</h2>
     <form method="dialog"><button class="shadow-guide-close" aria-label="사용법 닫기">${icon('close')}</button></form>
   </header>
   <div class="shadow-guide-window"><div class="shadow-guide-steps">
-    ${guideSteps.map(({image,alt,title,text})=>`<section class="shadow-guide-step">
+    ${steps.map(({image,alt,title,text})=>`<section class="shadow-guide-step">
       <img src="images/shadow-guide/${image}.webp" alt="${alt}" loading="lazy">
       <h3>${title}</h3>
       <p>${text}</p>
@@ -51,11 +57,16 @@ const shadowGuide=`<dialog id="shadowGuide" class="shadow-guide" aria-labelledby
     <button class="primary" data-guide-next autofocus>다음</button>
   </nav>
 </dialog>`;
+}
 
 export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=false}={}){
   let patterns=null,session=null,host=null,mode='reading',level='whole',lastId,lastComplete,clock=null,words=[],guideSeen=false;
   const $=selector=>host?.querySelector(selector);
   const fieldPrefix=recall?'memo':'shadow';
+  const guideId=`${fieldPrefix}Guide`;
+  const guideKey=`igp-${fieldPrefix}-guide-seen`;
+  const guideSteps=recall?memoGuideSteps:shadowGuideSteps;
+  const guideTitle=recall?'패턴 암기 사용법':'패턴 쉐도잉 사용법';
   const field=name=>$(`#${fieldPrefix}${name}`);
   const enhanced=()=>!recall&&Boolean(session.state.item?.recording);
   const manual=()=>recall||enhanced();
@@ -123,13 +134,13 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}" aria-label="${label}" title="${label}">${segmentIcon(count)}</button>`).join('')}
     </div>`:'';
     return `<div class="workbook-sheet${recording?' shadow-focused':recall?' shadow-recall':''}">
-      ${recording?`<div class="shadow-toolbar">
+      ${manual()?`<div class="shadow-toolbar">
         ${listeningUnits}
-        <button class="shadow-help" data-shadow="help" aria-label="쉐도잉 사용법" aria-haspopup="dialog" aria-controls="shadowGuide"><span aria-hidden="true">?</span></button>
-        ${shadowGuide}
+        <button class="shadow-help" data-shadow="help" aria-label="${recall?guideTitle:'쉐도잉 사용법'}" aria-haspopup="dialog" aria-controls="${guideId}"><span aria-hidden="true">?</span></button>
+        ${guideMarkup(guideId,guideTitle,guideSteps)}
       </div>`:`
-        ${recall?'':'<h2>듣고, 그대로 말해보세요</h2><p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>'}
-        ${recall?'':displayModes(modes,mode,'ko')}`}
+        <h2>듣고, 그대로 말해보세요</h2><p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>
+        ${displayModes(modes,mode,'ko')}`}
       <div class="shadow-prompt">
         <div id="${fieldPrefix}English" class="shadow-english" lang="en"></div>
         ${recording?'':translation+`<p id="${fieldPrefix}Concealed" class="shadow-concealed" hidden>화면의 도움 없이 영어로 말해보세요.</p>`}
@@ -197,7 +208,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
   }
 
   function openGuide(trigger){
-    const dialog=$('#shadowGuide');
+    const dialog=$(`#${guideId}`);
     if(!dialog||dialog.open)return;
     session.stop();
     paint(null);
