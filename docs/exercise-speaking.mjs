@@ -32,10 +32,11 @@ const exercises = [
   },
   {
     id: 'heel-raise',
+    image: 'heel-raise-supported',
     name: 'Heel Raise',
     korean: '뒤꿈치 들기',
     pose: ['뒤꿈치를 든 자세', '뒤꿈치를 내린 자세'],
-    alt: '무릎을 편 채 두 뒤꿈치를 든 자세에서 뒤꿈치를 바닥으로 내립니다.',
+    alt: '벽에 손끝을 가볍게 댄 채 무릎을 펴고, 들었던 뒤꿈치를 바닥으로 내립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your knees ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['뒤꿈치 들기', '무릎을 편 채 / 뒤꿈치를 천천히 내리기', '종아리 근육'],
     answers: ['Let’s try a heel raise together.', 'Keep <strong>your knees straight</strong> as you <strong>slowly lower your heels</strong>.', 'Can you feel your calf muscles working?']
@@ -67,7 +68,7 @@ function exerciseMarkup(exercise, index) {
     <h3 id="title-${exercise.id}" tabindex="-1"><span lang="en">${exercise.name}</span> <span>${exercise.korean}</span></h3>
     <div class="exercise-layout">
       <figure class="exercise-figure">
-        <img src="images/week-07/${exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
+        <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
         <figcaption><span>${exercise.pose[0]}</span><span class="exercise-arrow" aria-hidden="true">→</span><span>${exercise.pose[1]}</span></figcaption>
       </figure>
       <div class="exercise-speaking">
