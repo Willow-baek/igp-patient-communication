@@ -69,7 +69,7 @@ test('each visible level subdivides the previous one and the reported sentence h
   const items=data.patterns.flatMap(pattern=>pattern.exercises);
   for(const item of items){
     const options=shadowLevelOptions(item);
-    const oneBreath=['1-3','3-2'].includes(item.id);
+    const oneBreath=item.id==='3-2';
     assert.deepEqual(options.map(option=>option.count),oneBreath?[1]:[1,2,3],item.id);
     let previousEnds=[];
     for(const option of options.slice(1)){
@@ -84,6 +84,13 @@ test('each visible level subdivides the previous one and the reported sentence h
   assert.deepEqual(shadowLevelOptions(example).map(option=>option.count),[1,2,3]);
   assert.deepEqual(practiceChunks(example,'fine').map(chunk=>chunk.text),[
     'We can start by practising','for five minutes a day','and gradually increase the duration.'
+  ]);
+  const embeddedClause=items.find(item=>item.id==='1-3');
+  assert.deepEqual(practiceChunks(embeddedClause,'basic').map(chunk=>chunk.text),[
+    "I'd like to explain",'how this app works.'
+  ]);
+  assert.deepEqual(practiceChunks(embeddedClause,'fine').map(chunk=>chunk.text),[
+    "I'd like",'to explain','how this app works.'
   ]);
   assert.deepEqual(shadowLevelOptions(items.find(item=>item.id==='3-2')).map(option=>option.count),[1]);
 });

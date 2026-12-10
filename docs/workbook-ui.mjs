@@ -97,7 +97,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         <details class="shadow-help">
           <summary aria-label="쉐도잉 사용법"><span aria-hidden="true">?</span></summary>
           <div class="shadow-help-text">
-            <p>막대가 많을수록 문장을 짧게 나눠요. 한 호흡 문장은 통째로 들어요.</p>
+            <p>막대가 많을수록 문장을 짧게 나눠요. 한 구절 문장은 통째로 들어요.</p>
             <p>귀는 듣는 중, 입과 갈색 글자는 따라 말할 차례예요. 가운데 버튼이나 문장을 누르면 다시 들을 수 있어요.</p>
             <p>구절은 눌러서 듣고, + 아이콘으로 앞뒤를 붙여요. 양옆 화살표로 예문을 넘겨요.</p>
           </div>

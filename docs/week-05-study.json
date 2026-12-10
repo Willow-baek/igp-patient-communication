@@ -155,10 +155,13 @@
           "after": ".",
           "chunks": {
             "basic": [
-              "I'd like to explain how this app works."
+              "I'd like to explain",
+              "how this app works."
             ],
             "fine": [
-              "I'd like to explain how this app works."
+              "I'd like",
+              "to explain",
+              "how this app works."
             ]
           },
           "recording": {
@@ -175,7 +178,18 @@
               [7.62, 7.88],
               [7.88, 8.26]
             ],
-            "cuts": []
+            "cuts": [
+              {
+                "word": 2,
+                "leftEnd": 6.774,
+                "rightStart": 6.757
+              },
+              {
+                "word": 4,
+                "leftEnd": 7.275,
+                "rightStart": 7.24
+              }
+            ]
           }
         }
       ]
