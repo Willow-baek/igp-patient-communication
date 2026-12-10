@@ -107,7 +107,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .shadow-prompt{min-height:180px;padding:26px 0;border-block:1px solid var(--line)}
 .shadow-english{font-size:25px;line-height:1.8;word-break:normal;margin:0 0 16px}
 .shadow-korean{font-size:17px;line-height:1.8;color:var(--muted);margin:0}
-#shadowConcealed{font-size:18px;line-height:1.8;color:var(--muted);margin:0}
+.shadow-concealed{font-size:18px;line-height:1.8;color:var(--muted);margin:0}
 .shadow-mask{color:var(--accent);white-space:nowrap}
 .shadow-status{font-size:16px;font-weight:650;color:var(--accent);min-height:30px;margin:24px 0 18px;font-variant-numeric:tabular-nums}
 .shadow-actions{display:flex;gap:10px;flex-wrap:wrap}
@@ -232,3 +232,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .shadow-focused .shadow-english{font-size:clamp(17px,2.25cqi,25px)}
  .workbook-sheet.shadow-focused .shadow-chunk{margin-inline-end:1px;padding-inline:6px}
 }
+
+#memoView .shadow-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,360px);margin-bottom:14px}
+#memoView .shadow-status:empty{display:none}
+#memoView .shadow-actions{margin-top:14px}

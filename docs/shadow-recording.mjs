@@ -32,7 +32,7 @@ export function wordFill([start,end],time){
   return Math.max(0,Math.min(1,(time-start)/Math.max(.001,end-start)));
 }
 
-export function createRecordingVoice(url){
+export function createRecordingVoice(url,{paceSpeech=false}={}){
   let context,buffer,active,frame;
   function cancel(){
     if(frame!==undefined)cancelAnimationFrame(frame);
@@ -70,9 +70,29 @@ export function createRecordingVoice(url){
         if(active!==request)return;
         cancelAnimationFrame(frame);
         frame=undefined;
-        active=null;
-        onProgress(Infinity);
+        request.source=null;
+        if(!paceSpeech){
+          active=null;
+          onProgress(Infinity);
+          onEnd();
+          return;
+        }
+        onProgress(null);
         onEnd();
+        const speakingStart=performance.now();
+        function pace(now){
+          if(active!==request)return;
+          const position=start+(now-speakingStart)/1000*rate;
+          if(position>=end){
+            frame=undefined;
+            active=null;
+            onProgress(Infinity);
+          }else{
+            onProgress(position);
+            frame=requestAnimationFrame(pace);
+          }
+        }
+        frame=requestAnimationFrame(pace);
       };
       function tick(){
         if(active!==request)return;

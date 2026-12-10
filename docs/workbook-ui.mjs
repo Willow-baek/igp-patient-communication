@@ -1,6 +1,6 @@
 import {patternMarkup,phraseRanges} from './week-study.mjs?v=5';
 import {createShadowSession} from './shadow-session.mjs?v=3';
-import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=3';
+import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=4';
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
@@ -21,10 +21,13 @@ function segmentIcon(count){
 }
 const options=(items,key,selected)=>items.map(([id,label])=>`<button data-shadow-${key}="${id}" aria-pressed="${id===selected}">${label}</button>`).join('');
 
-export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
+export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=false}={}){
   let patterns=null,session=null,host=null,mode='reading',level='whole',lastId,lastComplete,clock=null,words=[];
   const $=selector=>host?.querySelector(selector);
-  const enhanced=()=>Boolean(session.state.item?.recording);
+  const fieldPrefix=recall?'memo':'shadow';
+  const field=name=>$(`#${fieldPrefix}${name}`);
+  const enhanced=()=>!recall&&Boolean(session.state.item?.recording);
+  const manual=()=>recall||enhanced();
   const levels=()=>shadowLevelOptions(session.state.item);
   const visibleLevel=()=>{
     const available=levels();
@@ -50,11 +53,11 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
   function prompt(){
     const item=session.state.item;
     if(!item)return;
-    const english=$('#shadowEnglish');
+    const english=field('English');
     if(!enhanced()){
       english.hidden=mode==='ko'||mode==='hidden';
-      $('#shadowKorean').hidden=mode==='hidden';
-      $('#shadowConcealed').hidden=mode!=='hidden';
+      field('Korean').hidden=mode==='hidden';
+      field('Concealed').hidden=mode!=='hidden';
     }
     const ranges=phraseRanges(item.en,item.pattern.emphasis);
     words=[];
@@ -83,7 +86,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
 
   function sheet(state){
     const recording=enhanced();
-    const translation=`<p id="shadowKorean" class="shadow-korean">${esc(state.item.ko)}</p>`;
+    const translation=`<p id="${fieldPrefix}Korean" class="shadow-korean">${esc(state.item.ko)}</p>`;
     const available=recording?levels():[];
     const listeningUnits=available.length>1?`<div class="shadow-levels" role="group" aria-label="듣기 단위">
       ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}" aria-label="${label}" title="${label}">${segmentIcon(count)}</button>`).join('')}
@@ -95,19 +98,18 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
           <summary aria-label="쉐도잉 사용법"><span aria-hidden="true">?</span></summary>
           <div class="shadow-help-text">
             <p>막대가 많을수록 문장을 짧게 나눠요. 한 호흡 문장은 통째로 들어요.</p>
-            <p>귀는 듣는 중, 입은 따라 말할 차례예요. 가운데 버튼이나 문장을 누르면 다시 들을 수 있어요.</p>
+            <p>귀는 듣는 중, 입과 갈색 글자는 따라 말할 차례예요. 가운데 버튼이나 문장을 누르면 다시 들을 수 있어요.</p>
             <p>구절은 눌러서 듣고, + 아이콘으로 앞뒤를 붙여요. 양옆 화살표로 예문을 넘겨요.</p>
           </div>
         </details>
       </div>`:`
-        <h2>듣고, 그대로 말해보세요</h2>
-        <p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>
+        ${recall?'':'<h2>듣고, 그대로 말해보세요</h2><p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>'}
         <div class="shadow-modes" role="group" aria-label="문장 표시 방식">${options(modes,'mode',mode)}</div>`}
       <div class="shadow-prompt">
-        <div id="shadowEnglish" class="shadow-english" lang="en"></div>
-        ${recording?'':translation+'<p id="shadowConcealed" hidden>화면의 도움 없이 방금 들은 문장을 말해보세요.</p>'}
+        <div id="${fieldPrefix}English" class="shadow-english" lang="en"></div>
+        ${recording?'':translation+`<p id="${fieldPrefix}Concealed" class="shadow-concealed" hidden>화면의 도움 없이 영어로 말해보세요.</p>`}
       </div>
-      <p id="shadowStatus" class="shadow-status" role="status"></p>
+      <p id="${fieldPrefix}Status" class="shadow-status" role="status"></p>
       ${recording?`<div class="shadow-actions shadow-navigation" role="group" aria-label="예문 재생">
         <button class="shadow-arrow" data-shadow="previous" aria-label="이전 문장" title="이전 문장">${icon('previous')}</button>
         <button data-shadow="join-left" aria-label="앞 구절 붙이기" title="앞 구절 붙이기" disabled>${icon('join-left')}</button>
@@ -115,10 +117,11 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
         <button data-shadow="join-right" aria-label="뒤 구절 붙이기" title="뒤 구절 붙이기" disabled>${icon('join-right')}</button>
         <button class="shadow-arrow" data-shadow="next" aria-label="다음 문장" title="다음 문장">${icon('next')}</button>
       </div>`:`<div class="shadow-actions">
+        ${recall?'<button data-shadow="previous">이전 문장</button>':''}
         <button class="primary" data-shadow="toggle"></button>
-        <button data-shadow="replay">이 문장 다시</button>
+        ${recall?'':'<button data-shadow="replay">이 문장 다시</button>'}
         <button data-shadow="next">다음 문장</button>
-      </div><p class="shadow-voice-note">패턴 예문은 기기의 영어 음성으로 읽습니다.</p>`}
+      </div>${recall?'':'<p class="shadow-voice-note">패턴 예문은 기기의 영어 음성으로 읽습니다.</p>'}`}
       <details class="shadow-explanation"><summary>${recording?'뜻과 패턴':'이 패턴 살펴보기'}</summary>
         ${recording?translation:''}<h3 lang="en">${esc(state.item.pattern.title)}</h3><p>${esc(state.item.pattern.meaning)}</p><p>${esc(state.item.pattern.explanation)}</p>
       </details>
@@ -133,14 +136,14 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
       lastId=state.item?.id;
       lastComplete=complete;
       host.innerHTML=complete?`<div class="workbook-sheet"><h2>이번 쉐도잉을 마쳤어요</h2><p class="workbook-instruction">${state.total}개 예문을 모두 돌아봤어요.</p>
-        <div class="shadow-actions"><button class="primary" data-shadow="restart">다시 섞어 연습하기</button>${enhanced()?'<button data-shadow="last">마지막 예문</button>':''}</div></div>`:sheet(state);
+        <div class="shadow-actions"><button class="primary" data-shadow="restart">다시 섞어 연습하기</button>${manual()?'<button data-shadow="last">마지막 예문</button>':''}</div></div>`:sheet(state);
       if(!complete)prompt();
       if(action)($(`[data-shadow="${action}"]:not(:disabled)`)??$('[data-shadow="toggle"],[data-shadow="restart"]'))?.focus({preventScroll:true});
     }
     if(complete)return;
     const running=active(state),part=state.selection;
-    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?'이제 따라 말해보세요.':enhanced()?'':'시작을 누르면 이 예문부터 들려드려요.');
-    if($('#shadowStatus').textContent!==status)$('#shadowStatus').textContent=status;
+    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?(recall?'':'이제 따라 말해보세요.'):manual()?'':'시작을 누르면 이 예문부터 들려드려요.');
+    if(field('Status').textContent!==status)field('Status').textContent=status;
     const toggle=$('[data-shadow="toggle"]');
     if(enhanced()){
       const phase=running?'listen':state.phase==='focus'?'speak':'idle';
@@ -152,13 +155,14 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
         toggle.setAttribute('aria-label',label);
         toggle.title=label;
       }
-      $('#shadowStatus').classList.toggle('shadow-error',Boolean(state.error));
+      field('Status').classList.toggle('shadow-error',Boolean(state.error));
       $('[data-shadow="previous"]').disabled=state.index===0;
       const canJoin=split()&&Boolean(part);
       setJoinDisabled('join-left',!canJoin||part.first===0);
       setJoinDisabled('join-right',!canJoin||part.last===state.item.recording.words.length-1);
     }else{
-      toggle.textContent=running?'멈추기':'쉐도잉 시작';
+      toggle.textContent=running?'멈추기':recall?'듣기':'쉐도잉 시작';
+      if(recall)$('[data-shadow="previous"]').disabled=state.index===0;
       toggle.setAttribute('aria-pressed',String(running));
     }
     const visibleChunks=split()?chunks():[];
@@ -193,13 +197,13 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
         lastId=null;
         level='whole';
         clock=null;
-        const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl):createVoice?.();
+        const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl,{paceSpeech:!recall}):createVoice?.();
         session=patterns?createShadowSession({patterns,speak:(text,callbacks)=>{
           if(voice)voice.speak(text,callbacks);
           else callbacks.onError();
         },cancel:()=>voice?.cancel(),getRate,onChange:draw,onProgress:paint}):null;
       }
-      host=document.querySelector('#workbookView');
+      host=document.querySelector(recall?'#memoView':'#workbookView');
       if(host&&session)draw();
     },
     stop(){if(session){session.stop();paint(null);}},
@@ -221,15 +225,16 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
       else if(action==='repeat-text')session.focus();
       else if(action==='toggle'){
         if(enhanced())session.focus(session.state.selection);
+        else if(recall&&!active(session.state))session.focus();
         else session.toggle();
       }else if(action==='replay')session.replay();
       else if(action==='next'){
-        if(enhanced())session.moveFocus(1);
+        if(manual())session.moveFocus(1);
         else session.next();
       }else if(action==='previous')session.previous(true);
       else if(action==='last')session.moveFocus(0);
       else if(action==='join-left'||action==='join-right')join(action.slice(5));
-      else if(action==='restart'){level='whole';session.restart(enhanced());}
+      else if(action==='restart'){level='whole';session.restart(manual());}
       return true;
     },
   };

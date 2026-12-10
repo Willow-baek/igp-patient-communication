@@ -59,11 +59,14 @@ test('main entry retains all weeks and never loads the free release list',async(
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[3].shortTitle));
 });
 
-test('Week 5 renders the same tabs and all its existing dialogue playback buttons',async()=>{
+test('Week 5 offers pattern recall as the third tab alongside its dialogue and shadowing',async()=>{
   const result=await load({hash:'#week-05',failedStudy:true});
   const html=result.elements.get('#content').innerHTML;
   assert(html.includes('aria-label="Week 5 학습"'));
-  assert(html.includes('패턴 쉐도잉'));
+  const tabs=[...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(match=>match[1]);
+  assert.deepEqual(tabs,['dialogue','workbook','memo']);
+  assert(html.includes('패턴 암기'));
+  assert(html.includes('id="memoView" class="workbook-view" role="tabpanel" aria-labelledby="memoTab" hidden'));
   assert(html.includes('<strong class="pattern-frame">Based on</strong>'));
   assert.equal((html.match(/data-play=/g)||[]).length,24);
   assert.equal(result.elements.get('#playAll').disabled,false);
@@ -96,6 +99,7 @@ test('free Week 3 reuses the full Week 4 dialogue and workbook under its free la
   const html=result.elements.get('#content').innerHTML;
   assert(html.includes('aria-label="Week 3 학습"'));
   assert(html.includes('패턴 쉐도잉'));
+  assert(!html.includes('패턴 암기'));
   assert.equal((html.match(/data-play=/g)||[]).length,27);
   assert.equal(result.elements.get('#playAll').disabled,false);
   assert.deepEqual(result.replaced,[]);
