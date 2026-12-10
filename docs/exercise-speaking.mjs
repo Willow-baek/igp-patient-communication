@@ -23,7 +23,6 @@ const exercises = [
   {
     id: 'glute-bridge',
     name: 'Glute Bridge',
-    korean: '브릿지',
     alt: '무릎을 굽혀 누운 자세에서 두 발바닥을 바닥에 붙인 채 엉덩이를 들어 올립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your feet ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['브릿지', '발바닥을 바닥에 붙인 채 / 엉덩이를 들어 올리기', '엉덩이 근육'],
@@ -33,7 +32,6 @@ const exercises = [
     id: 'heel-raise',
     image: 'heel-raise-supported',
     name: 'Heel Raise',
-    korean: '뒤꿈치 들기',
     alt: '벽에 손끝을 가볍게 댄 채 무릎을 펴고, 들었던 뒤꿈치를 바닥으로 내립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your knees ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['뒤꿈치 들기', '무릎을 편 채 / 뒤꿈치를 천천히 내리기', '종아리 근육'],
@@ -42,7 +40,6 @@ const exercises = [
   {
     id: 'forward-lunge',
     name: 'Forward Lunge',
-    korean: '앞으로 내딛는 런지',
     alt: '한 발을 앞으로 두고 선 자세에서 가슴을 세운 채 양쪽 무릎을 굽힙니다.',
     frames: ['Let’s try a ___ together.', 'Keep your chest ___ as you ___.', 'Can you feel the muscles ___ working?'],
     hints: ['앞으로 내딛는 런지', '가슴을 세운 채 / 양쪽 무릎 굽히기', '허벅지 앞쪽'],
@@ -51,7 +48,6 @@ const exercises = [
   {
     id: 'push-up',
     name: 'Push-up',
-    korean: '푸쉬업',
     alt: '손과 발끝을 바닥에 대고 몸을 일직선으로 유지하며 가슴을 바닥 쪽으로 내립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your body ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['푸쉬업', '몸을 일직선으로 유지하기 / 가슴을 바닥 쪽으로 내리기', '가슴 근육'],
@@ -61,7 +57,7 @@ const exercises = [
 
 function exerciseMarkup(exercise, index) {
   return `<article class="exercise-lesson" id="exercise-${exercise.id}" aria-labelledby="title-${exercise.id}" ${index ? 'hidden' : ''}>
-    <h3 id="title-${exercise.id}" tabindex="-1"><span lang="en">${exercise.name}</span> <span>${exercise.korean}</span></h3>
+    <h3 id="title-${exercise.id}" tabindex="-1"><span lang="en">${exercise.name}</span></h3>
     <div class="exercise-layout">
       <figure class="exercise-figure">
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
@@ -73,7 +69,6 @@ function exerciseMarkup(exercise, index) {
             <button type="button" class="exercise-fill">
               <span lang="en" class="exercise-frame">${exercise.frames[i]}</span>
               <span lang="en" class="exercise-answer" hidden>${exercise.answers[i]}</span>
-              <span class="exercise-fill-action">답 채우기</span>
             </button>
           </details>
         </li>`).join('')}</ol>
@@ -134,7 +129,6 @@ export function bindExerciseSpeaking(panel) {
 function setAnswerFilled(button, filled) {
   button.querySelector('.exercise-frame').hidden = filled;
   button.querySelector('.exercise-answer').hidden = !filled;
-  button.querySelector('.exercise-fill-action').textContent = filled ? '빈칸으로' : '답 채우기';
 }
 
 function resetLesson(lesson, pictureOnly = false) {

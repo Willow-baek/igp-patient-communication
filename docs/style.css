@@ -154,7 +154,6 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-picker input:focus-visible + span,.exercise-disclosure summary:focus-visible,.exercise-cue summary:focus-visible{outline:3px solid #b47131;outline-offset:3px}
 .exercise-lesson{border-top:1px solid var(--line);padding-top:15px}
 .exercise-lesson h3{margin-bottom:12px;font-size:20px;scroll-margin-top:32px}
-.exercise-lesson h3 span + span{margin-left:5px;font-size:14px;font-weight:500;color:var(--muted)}
 .exercise-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
 .exercise-figure{margin:0;background:var(--surface);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
 .exercise-figure img{display:block;width:100%;height:auto;aspect-ratio:800/420;object-fit:contain;background:#ecf2eb}
@@ -167,8 +166,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-cue[open] summary::after{transform:rotate(225deg)}
 .exercise-cue summary:hover strong{color:var(--accent)}
 .exercise-cue-hint{display:block;font-size:14px;color:var(--muted)}
-.exercise-fill{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;width:100%;margin:5px 0 6px;padding:8px 10px;text-align:left}
-.exercise-fill-action{margin-left:auto;color:var(--accent);font-size:13px;font-weight:700}
+.exercise-fill{display:flex;width:100%;margin:5px 0 6px;padding:8px 10px;text-align:left}
 .exercise-answer{color:var(--accent)}
 @media(prefers-reduced-motion:no-preference){
  .exercise-answer{animation:exercise-fill-in 220ms ease-out}
