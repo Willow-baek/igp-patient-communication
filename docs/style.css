@@ -208,8 +208,8 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 
 .shadow-focused .shadow-prompt{min-height:0;padding:22px 0}
 .shadow-focused .shadow-english{margin:0}
-.shadow-focused .shadow-status{min-height:0;margin:14px 0 10px}
-.shadow-focused .shadow-status:not(.shadow-error){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:is(.shadow-focused,.shadow-recall) .shadow-status{min-height:0;margin:14px 0 10px}
+:is(.shadow-focused,.shadow-recall) .shadow-status:not(.shadow-error){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .shadow-focused[data-shadow-phase="speak"] .shadow-word::after{color:#8e4e1b}
 .workbook-sheet .shadow-whole{display:inline-block;max-width:100%;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;white-space:normal}
 .shadow-navigation{display:flex;align-items:center;gap:8px;margin-top:14px}
@@ -233,6 +233,8 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .workbook-sheet.shadow-focused .shadow-chunk{margin-inline-end:1px;padding-inline:6px}
 }
 
-#memoView .shadow-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(100%,360px);margin-bottom:14px}
-#memoView .shadow-status:empty{display:none}
-#memoView .shadow-actions{margin-top:14px}
+#memoView .workbook-sheet{text-align:center}
+#memoView .shadow-navigation{justify-content:center}
+#memoView .shadow-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,360px);margin:16px auto 0}
+#memoView .shadow-modes button{padding-inline:4px;white-space:nowrap}
+#memoView .shadow-explanation{margin-top:16px}

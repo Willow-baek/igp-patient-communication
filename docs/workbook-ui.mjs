@@ -4,6 +4,7 @@ import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from '.
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
+const recallModes=[['reading','English'],['hint','Blanks'],['ko','Korean'],['hidden','Hidden']];
 const iconPaths={
   previous:'M14 6l-6 6 6 6',
   next:'M10 6l6 6-6 6',
@@ -19,7 +20,11 @@ function segmentIcon(count){
   const bars=Array.from({length:count},(_,index)=>`<rect x="${index*(width+3)}" y="6" width="${width}" height="6" rx="1.5"/>`).join('');
   return `<svg viewBox="0 0 24 18" width="24" height="18" fill="currentColor" aria-hidden="true">${bars}</svg>`;
 }
-const options=(items,key,selected)=>items.map(([id,label])=>`<button data-shadow-${key}="${id}" aria-pressed="${id===selected}">${label}</button>`).join('');
+function displayModes(items,selected,lang){
+  return `<div class="shadow-modes" role="group" aria-label="문장 표시 방식">
+    ${items.map(([id,label])=>`<button lang="${lang}" data-shadow-mode="${id}" aria-pressed="${id===selected}">${label}</button>`).join('')}
+  </div>`;
+}
 
 export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=false}={}){
   let patterns=null,session=null,host=null,mode='reading',level='whole',lastId,lastComplete,clock=null,words=[];
@@ -91,7 +96,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const listeningUnits=available.length>1?`<div class="shadow-levels" role="group" aria-label="듣기 단위">
       ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}" aria-label="${label}" title="${label}">${segmentIcon(count)}</button>`).join('')}
     </div>`:'';
-    return `<div class="workbook-sheet${recording?' shadow-focused':''}">
+    return `<div class="workbook-sheet${recording?' shadow-focused':recall?' shadow-recall':''}">
       ${recording?`<div class="shadow-toolbar">
         ${listeningUnits}
         <details class="shadow-help">
@@ -104,27 +109,27 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         </details>
       </div>`:`
         ${recall?'':'<h2>듣고, 그대로 말해보세요</h2><p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>'}
-        <div class="shadow-modes" role="group" aria-label="문장 표시 방식">${options(modes,'mode',mode)}</div>`}
+        ${recall?'':displayModes(modes,mode,'ko')}`}
       <div class="shadow-prompt">
         <div id="${fieldPrefix}English" class="shadow-english" lang="en"></div>
         ${recording?'':translation+`<p id="${fieldPrefix}Concealed" class="shadow-concealed" hidden>화면의 도움 없이 영어로 말해보세요.</p>`}
       </div>
       <p id="${fieldPrefix}Status" class="shadow-status" role="status"></p>
-      ${recording?`<div class="shadow-actions shadow-navigation" role="group" aria-label="예문 재생">
+      ${manual()?`<div class="shadow-actions shadow-navigation" role="group" aria-label="예문 재생">
         <button class="shadow-arrow" data-shadow="previous" aria-label="이전 문장" title="이전 문장">${icon('previous')}</button>
         <button data-shadow="join-left" aria-label="앞 구절 붙이기" title="앞 구절 붙이기" disabled>${icon('join-left')}</button>
         <button class="primary" data-shadow="toggle"></button>
         <button data-shadow="join-right" aria-label="뒤 구절 붙이기" title="뒤 구절 붙이기" disabled>${icon('join-right')}</button>
         <button class="shadow-arrow" data-shadow="next" aria-label="다음 문장" title="다음 문장">${icon('next')}</button>
       </div>`:`<div class="shadow-actions">
-        ${recall?'<button data-shadow="previous">이전 문장</button>':''}
         <button class="primary" data-shadow="toggle"></button>
-        ${recall?'':'<button data-shadow="replay">이 문장 다시</button>'}
+        <button data-shadow="replay">이 문장 다시</button>
         <button data-shadow="next">다음 문장</button>
-      </div>${recall?'':'<p class="shadow-voice-note">패턴 예문은 기기의 영어 음성으로 읽습니다.</p>'}`}
+      </div><p class="shadow-voice-note">패턴 예문은 기기의 영어 음성으로 읽습니다.</p>`}
       <details class="shadow-explanation"><summary>${recording?'뜻과 패턴':'이 패턴 살펴보기'}</summary>
         ${recording?translation:''}<h3 lang="en">${esc(state.item.pattern.title)}</h3><p>${esc(state.item.pattern.meaning)}</p><p>${esc(state.item.pattern.explanation)}</p>
       </details>
+      ${recall?displayModes(recallModes,mode,'en'):''}
     </div>`;
   }
 
@@ -142,13 +147,13 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     }
     if(complete)return;
     const running=active(state),part=state.selection;
-    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?(recall?'':'이제 따라 말해보세요.'):manual()?'':'시작을 누르면 이 예문부터 들려드려요.');
+    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?'이제 따라 말해보세요.':manual()?'':'시작을 누르면 이 예문부터 들려드려요.');
     if(field('Status').textContent!==status)field('Status').textContent=status;
     const toggle=$('[data-shadow="toggle"]');
-    if(enhanced()){
+    if(manual()){
       const phase=running?'listen':state.phase==='focus'?'speak':'idle';
       const label=phase==='listen'?'듣는 중. 처음부터 다시 듣기':phase==='speak'?'따라 말할 차례. 다시 듣기':'다시 듣기';
-      const sheet=$('.shadow-focused');
+      const sheet=$('.workbook-sheet');
       if(sheet.dataset.shadowPhase!==phase){
         sheet.dataset.shadowPhase=phase;
         toggle.innerHTML=icon(phase==='idle'?'repeat':phase);
@@ -161,8 +166,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       setJoinDisabled('join-left',!canJoin||part.first===0);
       setJoinDisabled('join-right',!canJoin||part.last===state.item.recording.words.length-1);
     }else{
-      toggle.textContent=running?'멈추기':recall?'듣기':'쉐도잉 시작';
-      if(recall)$('[data-shadow="previous"]').disabled=state.index===0;
+      toggle.textContent=running?'멈추기':'쉐도잉 시작';
       toggle.setAttribute('aria-pressed',String(running));
     }
     const visibleChunks=split()?chunks():[];
@@ -209,6 +213,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     stop(){if(session){session.stop();paint(null);}},
     handleClick(button){
       if(!host?.contains(button)||!session)return false;
+      if(button.disabled)return true;
       if(button.dataset.shadowMode||button.dataset.shadowLevel){
         const previousLevel=level;
         if(button.dataset.shadowMode)mode=button.dataset.shadowMode;
@@ -224,8 +229,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       if(chunk!==undefined)session.focus(chunks()[Number(chunk)]);
       else if(action==='repeat-text')session.focus();
       else if(action==='toggle'){
-        if(enhanced())session.focus(session.state.selection);
-        else if(recall&&!active(session.state))session.focus();
+        if(manual())session.focus(session.state.selection);
         else session.toggle();
       }else if(action==='replay')session.replay();
       else if(action==='next'){

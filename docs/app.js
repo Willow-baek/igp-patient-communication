@@ -1,6 +1,6 @@
 import {createBrowserVoice} from './shadow-voice.mjs?v=1';
 import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=5';
-import {createWorkbook} from './workbook-ui.mjs?v=12';
+import {createWorkbook} from './workbook-ui.mjs?v=13';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
 import {selectPublishedWeeks} from './week-catalog.mjs?v=2';
