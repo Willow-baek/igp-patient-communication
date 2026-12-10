@@ -1,0 +1,137 @@
+const patterns = [
+  {
+    cue: '운동 시작하기',
+    template: 'Let’s try a ___ together.',
+    explanation: '환자와 첫 동작을 함께 할 때 써요. 빈칸에 운동 이름을 넣어요.',
+    example: 'Let’s try a squat together.'
+  },
+  {
+    cue: '움직이는 동안 자세 잡아주기',
+    template: 'Keep ___ as you ___.',
+    explanation: '첫 빈칸에는 유지할 자세를, 두 번째 빈칸에는 환자가 할 동작을 넣어요.',
+    example: 'Keep <strong>your heels on the floor</strong> as you <strong>lower yourself down</strong>.'
+  },
+  {
+    cue: '근육이 쓰이는지 확인하기',
+    template: 'Can you feel your ___ working?',
+    explanation: '동작 중이나 직후에 어느 부위에 힘이 들어가는지 물어요.',
+    example: 'Can you feel your thigh muscles working?'
+  }
+];
+
+const exercises = [
+  {
+    id: 'glute-bridge',
+    name: 'Glute Bridge',
+    korean: '브릿지',
+    pose: ['엉덩이를 바닥에 둔 자세', '엉덩이를 들어 올린 자세'],
+    alt: '무릎을 굽혀 누운 자세에서 두 발바닥을 바닥에 붙인 채 엉덩이를 들어 올립니다.',
+    frames: ['Let’s try a ___ together.', 'Keep your feet ___ as you ___.', 'Can you feel your ___ working?'],
+    hints: ['브릿지', '발바닥을 바닥에 붙인 채 / 엉덩이를 들어 올리기', '엉덩이 근육'],
+    answers: ['Let’s try a glute bridge together.', 'Keep <strong>your feet flat on the floor</strong> as you <strong>lift your hips</strong>.', 'Can you feel your glutes working?']
+  },
+  {
+    id: 'heel-raise',
+    name: 'Heel Raise',
+    korean: '뒤꿈치 들기',
+    pose: ['뒤꿈치를 든 자세', '뒤꿈치를 내린 자세'],
+    alt: '무릎을 편 채 두 뒤꿈치를 든 자세에서 뒤꿈치를 바닥으로 내립니다.',
+    frames: ['Let’s try a ___ together.', 'Keep your knees ___ as you ___.', 'Can you feel your ___ working?'],
+    hints: ['뒤꿈치 들기', '무릎을 편 채 / 뒤꿈치를 천천히 내리기', '종아리 근육'],
+    answers: ['Let’s try a heel raise together.', 'Keep <strong>your knees straight</strong> as you <strong>slowly lower your heels</strong>.', 'Can you feel your calf muscles working?']
+  },
+  {
+    id: 'forward-lunge',
+    name: 'Forward Lunge',
+    korean: '앞으로 내딛는 런지',
+    pose: ['한 발을 내디딘 자세', '양쪽 무릎을 굽힌 자세'],
+    alt: '한 발을 앞으로 두고 선 자세에서 가슴을 세운 채 양쪽 무릎을 굽힙니다.',
+    frames: ['Let’s try a ___ together.', 'Keep your chest ___ as you ___.', 'Can you feel the muscles ___ working?'],
+    hints: ['앞으로 내딛는 런지', '가슴을 세운 채 / 양쪽 무릎 굽히기', '허벅지 앞쪽'],
+    answers: ['Let’s try a forward lunge together.', 'Keep <strong>your chest up</strong> as you <strong>bend both knees</strong>.', 'Can you feel the muscles at the front of your thigh working?']
+  },
+  {
+    id: 'push-up',
+    name: 'Push-up',
+    korean: '푸쉬업',
+    pose: ['팔을 편 자세', '가슴을 내린 자세'],
+    alt: '손과 발끝을 바닥에 대고 몸을 일직선으로 유지하며 가슴을 바닥 쪽으로 내립니다.',
+    frames: ['Let’s try a ___ together.', 'Keep your body ___ as you ___.', 'Can you feel your ___ working?'],
+    hints: ['푸쉬업', '몸을 일직선으로 유지하기 / 가슴을 바닥 쪽으로 내리기', '가슴 근육'],
+    answers: ['Let’s try a push-up together.', 'Keep <strong>your body in a straight line</strong> as you <strong>lower your chest towards the floor</strong>.', 'Can you feel your chest muscles working?']
+  }
+];
+
+function exerciseMarkup(exercise, index) {
+  return `<article class="exercise-lesson" id="exercise-${exercise.id}" aria-labelledby="title-${exercise.id}" ${index ? 'hidden' : ''}>
+    <h3 id="title-${exercise.id}" tabindex="-1"><span lang="en">${exercise.name}</span> <span>${exercise.korean}</span></h3>
+    <div class="exercise-layout">
+      <figure class="exercise-figure">
+        <img src="images/week-07/${exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
+        <figcaption><span>${exercise.pose[0]}</span><span class="exercise-arrow" aria-hidden="true">→</span><span>${exercise.pose[1]}</span></figcaption>
+      </figure>
+      <div class="exercise-speaking">
+        <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li><strong>${cue}</strong><span>${exercise.hints[i]}</span></li>`).join('')}</ol>
+        <button type="button" class="exercise-restore" hidden>말하기 힌트 다시 보기</button>
+        <details class="exercise-disclosure">
+          <summary>영어 틀 보기</summary>
+          <ol lang="en">${exercise.frames.map(frame => `<li>${frame}</li>`).join('')}</ol>
+        </details>
+        <details class="exercise-disclosure">
+          <summary>예시 답안 보기</summary>
+          <ol lang="en">${exercise.answers.map(answer => `<li>${answer}</li>`).join('')}</ol>
+          <button type="button" class="exercise-retry">그림만 보고 다시 말하기</button>
+        </details>
+      </div>
+    </div>
+  </article>`;
+}
+
+export function exerciseSpeakingPanel(selected) {
+  return `<section id="exerciseView" class="exercise-view" role="tabpanel" aria-labelledby="exerciseTab" tabindex="0" ${selected ? '' : 'hidden'}>
+    <h2>그림을 보고 환자에게 말해 보세요</h2>
+    <p class="exercise-intro">운동을 소개하고, 자세를 안내하고, 어느 근육이 쓰이는지 물어보세요.</p>
+    <details class="exercise-disclosure exercise-patterns">
+      <summary>핵심 표현 3개</summary>
+      <dl>${patterns.map(({cue, template, explanation, example}) => `<div>
+        <dt><span lang="en">${template}</span></dt>
+        <dd><strong>${cue}</strong> · ${explanation}</dd>
+        <dd lang="en">${example}</dd>
+      </div>`).join('')}</dl>
+    </details>
+    <fieldset class="exercise-picker">
+      <legend>연습할 운동</legend>
+      <div>${exercises.map(({id, name}, index) => `<label lang="en">
+        <input type="radio" name="speaking-exercise" value="${id}" ${index ? '' : 'checked'}>
+        <span>${name}</span>
+      </label>`).join('')}</div>
+    </fieldset>
+    ${exercises.map(exerciseMarkup).join('')}
+    <p class="exercise-source">자료 제공 · Sally</p>
+  </section>`;
+}
+
+export function bindExerciseSpeaking(panel) {
+  panel.addEventListener('change', ({target}) => {
+    if (target.name !== 'speaking-exercise') return;
+    for (const lesson of panel.querySelectorAll('.exercise-lesson')) {
+      lesson.hidden = lesson.id !== `exercise-${target.value}`;
+      if (lesson.hidden) resetLesson(lesson);
+    }
+  });
+  panel.addEventListener('click', ({target}) => {
+    const button = target.closest('.exercise-retry, .exercise-restore');
+    if (!button) return;
+    const lesson = button.closest('.exercise-lesson');
+    resetLesson(lesson, button.classList.contains('exercise-retry'));
+    const heading = lesson.querySelector('h3');
+    heading.focus({preventScroll: true});
+    heading.scrollIntoView({block: 'nearest'});
+  });
+}
+
+function resetLesson(lesson, pictureOnly = false) {
+  for (const disclosure of lesson.querySelectorAll('details[open]')) disclosure.open = false;
+  lesson.querySelector('.exercise-cues').hidden = pictureOnly;
+  lesson.querySelector('.exercise-restore').hidden = !pictureOnly;
+}

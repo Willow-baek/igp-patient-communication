@@ -138,3 +138,48 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .pain-example{margin-top:5px}
  .pain-view h2{font-size:22px}
 }
+
+.exercise-view{max-width:880px;padding-bottom:24px;word-break:keep-all;overflow-wrap:anywhere}
+.exercise-view h2{font-size:23px;margin-bottom:6px}
+.exercise-intro,.exercise-source{color:var(--muted)}
+.exercise-intro{margin-bottom:14px}
+.exercise-picker{border:0;margin:16px 0 18px;padding:0;min-width:0}
+.exercise-picker legend{font-size:14px;font-weight:700;margin-bottom:8px;padding:0}
+.exercise-picker > div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.exercise-picker label{position:relative;display:grid}
+.exercise-picker input{position:absolute;width:1px;height:1px;opacity:0}
+.exercise-picker label span{display:grid;place-items:center;min-height:44px;text-align:center;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:14px;cursor:pointer}
+.exercise-picker label:hover span{border-color:var(--accent)}
+.exercise-picker input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.exercise-picker input:focus-visible + span,.exercise-disclosure summary:focus-visible{outline:3px solid #b47131;outline-offset:3px}
+.exercise-lesson{border-top:1px solid var(--line);padding-top:15px}
+.exercise-lesson h3{margin-bottom:12px;font-size:20px;scroll-margin-top:32px}
+.exercise-lesson h3 span + span{margin-left:5px;font-size:14px;font-weight:500;color:var(--muted)}
+.exercise-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.exercise-figure{margin:0;background:var(--surface);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.exercise-figure img{display:block;width:100%;height:auto;aspect-ratio:800/420;object-fit:contain;background:#ecf2eb}
+.exercise-figure figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;text-align:center;font-size:13px;padding:7px 5px;gap:6px;color:var(--muted)}
+.exercise-arrow{color:var(--accent);font-weight:700}
+.exercise-cues{margin:0 0 10px;padding-left:24px}
+.exercise-cues li{padding-left:4px;padding-bottom:7px}
+.exercise-cues li::marker{font-weight:700;color:var(--accent)}
+.exercise-cues span{display:block;font-size:14px;color:var(--muted)}
+.exercise-disclosure{border-block-start:1px solid var(--line)}
+.exercise-disclosure summary{min-height:44px;padding:9px 3px;font-weight:700;cursor:pointer;color:var(--accent)}
+.exercise-disclosure ol{padding-left:24px;margin:0 0 12px}
+.exercise-disclosure li + li{margin-top:5px}
+.exercise-patterns{border-block-end:1px solid var(--line)}
+.exercise-patterns dl{margin:0 0 12px}
+.exercise-patterns dl div + div{margin-top:12px}
+.exercise-patterns dt{font-weight:750}
+.exercise-patterns dd{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.exercise-retry,.exercise-restore{margin-bottom:12px}
+.exercise-source{font-size:13px;margin:20px 0 0}
+@media(max-width:840px){
+ .exercise-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+ .exercise-figure{max-width:520px}
+}
+@media(max-width:440px){
+ .exercise-view h2{font-size:20px}
+ .exercise-picker > div{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
