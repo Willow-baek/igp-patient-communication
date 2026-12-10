@@ -33,7 +33,27 @@ function hasShadowRecording(data){
     if(!recording||recording.text!==text||!Number.isFinite(recording.start)||!Number.isFinite(recording.end)||recording.start<0||recording.start>=recording.end)return false;
     if(!Array.isArray(recording.words)||recording.words.length!==text.split(/\s+/).length)return false;
     const validWords=recording.words.every((pair,index)=>Array.isArray(pair)&&pair.length===2&&pair.every(Number.isFinite)&&pair[0]>=recording.start&&pair[1]<=recording.end&&pair[0]<pair[1]&&(index===0||pair[0]>=recording.words[index-1][1]));
-    return validWords&&['basic','fine'].every(level=>Array.isArray(item.chunks?.[level])&&item.chunks[level].length>1&&item.chunks[level].join(' ')===text);
+    if(!validWords||!Array.isArray(recording.cuts))return false;
+    const cuts=new Set();
+    let previousWord=0,previousEnd=recording.start,previousStart=recording.start;
+    for(const cut of recording.cuts){
+      if(!cut||!Number.isInteger(cut.word)||cut.word<=previousWord||cut.word>=recording.words.length)return false;
+      if(!Number.isFinite(cut.leftEnd)||!Number.isFinite(cut.rightStart)||cut.leftEnd<=previousEnd||cut.rightStart<=previousStart||
+        cut.leftEnd<=previousStart||cut.leftEnd>=recording.end||cut.rightStart>=recording.end)return false;
+      cuts.add(cut.word);
+      previousWord=cut.word;
+      previousEnd=cut.leftEnd;
+      previousStart=cut.rightStart;
+    }
+    return ['basic','fine'].every(level=>{
+      const parts=item.chunks?.[level];
+      if(!Array.isArray(parts)||!parts.every(part=>typeof part==='string'&&part.trim())||parts.join(' ')!==text)return false;
+      let words=0;
+      return parts.slice(0,-1).every(part=>{
+        words+=part.split(/\s+/).length;
+        return cuts.has(words);
+      });
+    });
   });
 }
 export function installWeekStudy(weeks,data){

@@ -23,8 +23,11 @@ test('Rachel audio covers all twelve examples and each selection is a continuous
       chunks.forEach((part,first)=>{
         for(const last of chunks.slice(first)){
           const [start,end]=recordingRange(recording,{first:part.first,last:last.last});
-          assert.ok(start>=recording.start&&start<=recording.words[part.first][0]);
-          assert.ok(end<=recording.end&&end>=recording.words[last.last][1]);
+          const firstCut=recording.cuts.find(cut=>cut.word===part.first);
+          const lastCut=recording.cuts.find(cut=>cut.word===last.last+1);
+          assert.equal(start,firstCut?.rightStart??recording.start);
+          assert.equal(end,lastCut?.leftEnd??recording.end);
+          assert.ok(start>=recording.start&&end<=recording.end&&start<end);
         }
       });
     }
@@ -35,4 +38,29 @@ test('karaoke progress clamps before and after a word and follows the audio cloc
   assert.equal(wordFill([2,4],1),0);
   assert.equal(wordFill([2,4],3),.5);
   assert.equal(wordFill([2,4],5),1);
+});
+
+test('one-breath practice stays whole and cut playback keeps the reviewed final sound',()=>{
+  const items=data.patterns.flatMap(pattern=>pattern.exercises);
+  const stiffness=items.find(item=>item.id==='3-2');
+  for(const level of ['basic','fine']){
+    const [chunk,...extra]=practiceChunks(stiffness,level);
+    assert.equal(chunk.text,"Stiffness doesn't always mean damage.");
+    assert.equal(extra.length,0);
+    assert.deepEqual(recordingRange(stiffness.recording,chunk),recordingRange(stiffness.recording));
+  }
+  const exercise=items.find(item=>item.id==='4-2');
+  const [first,second]=practiceChunks(exercise,'basic');
+  const {recording}=exercise;
+  const [,end]=recordingRange(recording,first);
+  assert.ok(end-recording.words[first.last][1]>.3);
+  assert.ok(recordingRange(recording,second)[0]<end);
+  assert.deepEqual(recordingRange(recording,{first:first.first,last:second.last}),recordingRange(recording));
+});
+
+test('a missing reviewed cut does not silently use a word timestamp for playback',()=>{
+  const missing=structuredClone(data);
+  missing.patterns[1].exercises[0].recording.cuts=[];
+  const study=installWeekStudy(weeks,missing).find(w=>w.id==='week-05').study;
+  assert.equal(study.recordingUrl,undefined);
 });

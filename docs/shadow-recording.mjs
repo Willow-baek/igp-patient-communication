@@ -12,13 +12,11 @@ export function practiceChunks(item,level){
 export function recordingRange(recording,selection){
   if(!selection)return [recording.start,recording.end];
   const {first,last}=selection;
-  const words=recording.words;
-  const [start]=words[first];
-  const [,end]=words[last];
-  return [
-    first===0?recording.start:Math.max(start-.065,words[first-1][1]),
-    last===words.length-1?recording.end:Math.min(end+.10,words[last+1][0])
-  ];
+  // Karaoke word estimates are separate from these waveform-checked playback edges.
+  // Each side of a cut can keep a different amount of the original quiet audio.
+  const atStart=recording.cuts.find(cut=>cut.word===first);
+  const atEnd=recording.cuts.find(cut=>cut.word===last+1);
+  return [atStart?.rightStart??recording.start,atEnd?.leftEnd??recording.end];
 }
 
 export function wordFill([start,end],time){
@@ -64,7 +62,7 @@ export function createRecordingVoice(url){
         cancelAnimationFrame(frame);
         frame=undefined;
         active=null;
-        onProgress(end);
+        onProgress(Infinity);
         onEnd();
       };
       function tick(){

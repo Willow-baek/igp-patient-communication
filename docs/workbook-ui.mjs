@@ -1,6 +1,6 @@
-import {patternMarkup,phraseRanges} from './week-study.mjs?v=3';
+import {patternMarkup,phraseRanges} from './week-study.mjs?v=5';
 import {createShadowSession} from './shadow-session.mjs?v=2';
-import {createRecordingVoice,practiceChunks,wordFill} from './shadow-recording.mjs?v=1';
+import {createRecordingVoice,practiceChunks,wordFill} from './shadow-recording.mjs?v=2';
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
@@ -14,6 +14,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
   const enhanced=()=>Boolean(session.state.item?.recording);
   const split=()=>enhanced()&&mode==='reading'&&level!=='whole';
   const chunks=()=>practiceChunks(session.state.item,level);
+  const hasChunks=()=>split()&&chunks().length>1;
+  const firstChunk=()=>hasChunks()?chunks()[0]:null;
   const active=state=>state.phase==='listen'||state.phase==='repeat';
 
   function paint(time){
@@ -54,7 +56,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
         const bold=ranges.some(({start,end})=>index>=start&&index<end);
         return `<span class="shadow-word${bold?' pattern-frame':''}" data-word="${esc(token)}">${esc(token)}</span>`;
       }).join(' ');
-      english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):markup(0,tokens.length-1);
+      english.innerHTML=hasChunks()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):markup(0,tokens.length-1);
       words=Array.from(english.querySelectorAll('.shadow-word'));
     }else english.innerHTML=patternMarkup(item.en,ranges);
     host.querySelectorAll('[data-shadow-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.shadowMode===mode)));
@@ -102,23 +104,23 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
     }
     if(complete)return;
     const running=active(state),part=state.selection;
-    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?(enhanced()?`따라 말해보세요 · ${state.remaining}초`:`이제 따라 말해보세요. ${state.remaining}초`):state.phase==='focus'?'이제 따라 말해보세요.':split()?'듣고 싶은 구간을 눌러보세요.':enhanced()?'':'시작을 누르면 이 예문부터 들려드려요.');
+    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?(enhanced()?`따라 말해보세요 · ${state.remaining}초`:`이제 따라 말해보세요. ${state.remaining}초`):state.phase==='focus'?'이제 따라 말해보세요.':split()?(hasChunks()?'듣고 싶은 구간을 눌러보세요.':'한 호흡으로 연습해요.'):enhanced()?'':'시작을 누르면 이 예문부터 들려드려요.');
     if($('#shadowStatus').textContent!==status)$('#shadowStatus').textContent=status;
     const toggle=$('[data-shadow="toggle"]');
-    toggle.textContent=running?'멈추기':split()?(part?'다시 듣기':'듣기'):'쉐도잉 시작';
+    toggle.textContent=running?'멈추기':split()?(state.phase==='focus'?'다시 듣기':'듣기'):'쉐도잉 시작';
     $('[data-shadow="replay"]').hidden=split();
     toggle.setAttribute('aria-pressed',String(running));
     const previous=$('[data-shadow="previous"]');
     if(previous)previous.disabled=state.index===0;
     const joins=$('.shadow-joins');
     if(joins){
-      joins.hidden=!split()||!part;
+      joins.hidden=!hasChunks()||!part;
       if(!joins.hidden){
         setJoinDisabled('join-left',part.first===0);
         setJoinDisabled('join-right',part.last===state.item.recording.words.length-1);
       }
     }
-    const visibleChunks=split()?chunks():[];
+    const visibleChunks=hasChunks()?chunks():[];
     host.querySelectorAll('[data-shadow-chunk]').forEach((button,index)=>{
       const chunk=visibleChunks[index];
       button.setAttribute('aria-pressed',String(Boolean(part&&chunk&&chunk.first>=part.first&&chunk.last<=part.last)));
@@ -178,11 +180,11 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
       onStart();
       if(chunk!==undefined)session.focus(chunks()[Number(chunk)]);
       else if(action==='toggle'){
-        if(split()&&!active(session.state))session.focus(session.state.selection??chunks()[0]);
+        if(split()&&!active(session.state))session.focus(session.state.selection??firstChunk());
         else if(active(session.state)){session.stop();paint(null);}
         else session.toggle();
       }else if(action==='replay'){
-        if(split())session.focus(session.state.selection??chunks()[0]);
+        if(split())session.focus(session.state.selection??firstChunk());
         else if(enhanced())session.focus();
         else session.replay();
       }else if(action==='next'){
