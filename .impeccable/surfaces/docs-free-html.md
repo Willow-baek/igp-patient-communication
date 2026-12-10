@@ -1,13 +1,13 @@
 ---
 version: 1
 slug: "docs-free-html"
-primary_target: "docs/free.html"
-related_targets: ["docs/free-access.mjs", "docs/free-access.css", "docs/free-entry.mjs", "docs/free-access.json", "tools/build-free-page.mjs"]
+primary_target: "docs/free-speaking-session.html"
+related_targets: ["docs/free.html", "docs/free-access.mjs", "docs/free-access.css", "docs/free-entry.mjs", "docs/free-access.json", "tools/build-free-page.mjs"]
 ---
 
 # Free practice entry
 
-A bounded extension of the existing IGP identity: shared-password convenience entry on `free.html` only. The generated page preserves the shared app version in `data-study-app`; the original full study route and public static assets remain accessible. This is not server authentication.
+A bounded extension of the existing IGP identity: shared-password convenience entry on `free-speaking-session.html` only. The generated page preserves the shared app version in `data-study-app`; the original full study route and public static assets remain accessible. This is not server authentication.
 
 Before entry, hide study UI and defer study data loading. A correct password opens the unchanged shared app and published-week selection. Store only a version:digest marker in localStorage; configuration rotation or site-data clearing asks again. Blocked storage still permits the current visit, with a new prompt on revisit. The configuration contains salt, SHA-256 digest and version; never document the plaintext password or invent expiry.
 

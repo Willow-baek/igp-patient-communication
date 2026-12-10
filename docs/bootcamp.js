@@ -77,6 +77,6 @@ fetch('free-weeks.json', {cache:'no-cache'})
     const id = release.publishedWeekIds?.at(-1);
     if (typeof id !== 'string' || !/^week-\d+$/.test(id)) return;
     document.querySelectorAll('[data-weekly-practice]').forEach(link => {
-      link.href = `free.html#${encodeURIComponent(id)}`;
+      link.href = `free-speaking-session.html#${encodeURIComponent(id)}`;
     });
   }).catch(() => {});

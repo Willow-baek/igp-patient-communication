@@ -117,21 +117,38 @@ test('a failed free release request does not fall back to displaying the full ca
   assert(!result.elements.get('#weeks')?.innerHTML);
 });
 
-test('free entry adds only its entry check while sharing the main layout, assets and guide',()=>{
+test('Free Speaking Session adds its own name, link and entry check to the shared study app',()=>{
   const main=fs.readFileSync(new URL('../docs/index.html',import.meta.url),'utf8');
-  const free=fs.readFileSync(new URL('../docs/free.html',import.meta.url),'utf8');
+  const free=fs.readFileSync(new URL('../docs/free-speaking-session.html',import.meta.url),'utf8');
   assert(free.includes('data-free-locked'));
   assert(free.includes('id="access-password"'));
   const shared=free
     .replace(/ data-study-app="app\.js\?v=\d+"/,'')
     .replace('<html lang="ko" data-free-locked data-release-config="free-weeks.json">','<html lang="ko">')
-    .replace('href="./free.html"','href="./"')
+    .replace('href="./free-speaking-session.html"','href="./"')
+    .replace('<span>Free<br><b>Speaking Session</b></span>','<span>Patient<br><b>Communication</b></span>')
+    .replace('<title>IGP · Free Speaking Session</title>','<title>IGP · Patient Communication</title>')
+    .replace('content="IGP Free Speaking Session · 매주','content="IGP Patient Communication · 매주')
     .replace('<link rel="stylesheet" href="free-access.css?v=1">','')
     .replace(/<section id="free-access"[\s\S]*?<\/section>/,'')
     .replace('src="free-entry.mjs?v=1"',main.match(/src="app\.js\?v=\d+"/)[0]);
   assert.equal(shared,main);
 });
 
+
+test('legacy free links forward the query and selected week to Free Speaking Session',()=>{
+  const alias=fs.readFileSync(new URL('../docs/free.html',import.meta.url),'utf8');
+  assert.ok(alias.includes('href="free-speaking-session.html"'));
+  const script=alias.match(/<script>(.*?)<\/script>/s)?.[1];
+  assert.ok(script);
+  const visited=[];
+  Function('location',script)({
+    search:'?ref=invite',
+    hash:'#week-05',
+    replace:url=>visited.push(url)
+  });
+  assert.deepEqual(visited,['free-speaking-session.html?ref=invite#week-05']);
+});
 
 test('missing study module falls back to the canonical Week 4 dialogue',async()=>{
   const result=await load({hash:'#week-04',failedStudy:true});

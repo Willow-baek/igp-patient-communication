@@ -15,13 +15,13 @@
 - ASR 검증과 직접 청취 검수를 구분한다. 배포 성공을 확인하고 사용자가 검수할 링크를 제공한다.
 - 기능 변경 시 문서를 최종 동작에 맞춰 정리한다. 불필요한 승인 단계나 매주 자동 실행 일정은 추가하지 않는다.
 
-- 무료 공개 페이지는 `docs/free.html`, 공개 주차 목록은 `docs/free-weeks.json`이다. 현재 Week 1·2·3·4를 표시한다. 무료 Week 2·3·4는 각각 전체 앱의 Week 3·4·5를 사용하며 `displayLabels`에서 화면 이름을 지정한다. 이후 공개할 원본 주차 id는 `publishedWeekIds`에 추가한다. 기존 전체 페이지와 원본 자료·오디오·기능을 공유한다. `docs/index.html`을 수정한 뒤 `node tools/build-free-page.mjs`로 무료 화면을 갱신한다.
+- 무료 공개 페이지 Free Speaking Session은 `docs/free-speaking-session.html`로 제공하며, 기존 `free.html` 링크는 주차 주소를 보존해 새 주소로 이동한다. 공개 주차 목록은 `docs/free-weeks.json`이다. 현재 Week 1·2·3·4를 표시한다. 무료 Week 2·3·4는 각각 전체 앱의 Week 3·4·5를 사용하며 `displayLabels`에서 화면 이름을 지정한다. 이후 공개할 원본 주차 id는 `publishedWeekIds`에 추가한다. 기존 전체 페이지와 원본 자료·오디오·기능을 공유한다. `docs/index.html`을 수정한 뒤 `node tools/build-free-page.mjs`로 무료 화면을 갱신한다.
 
-- `free.html`에만 공통 비밀번호 편의 입장을 유지한다. 확인 전 학습 UI·학습 데이터 로딩을 보류하고 확인 후 기존 공유 앱을 실행한다. `docs/free-access.json`은 salt·SHA-256 digest·version만 보관하고 문서에 평문 비밀번호를 쓰지 않는다. localStorage의 `version:digest` 확인값으로 재방문을 기억하며 설정 교체·사이트 데이터 삭제 시 다시 입력한다. 저장 차단 시 현재 페이지 입장은 허용하되 재방문은 다시 확인한다. 생성기는 입장 HTML·CSS·`free-entry.mjs`를 삽입하고 `data-study-app`에 공유 앱의 현재 버전을 보존한다. 서버 인증·비공개 자료라고 설명하지 않는다. 기존 전체 페이지와 정적 자산은 직접 접근 가능한 공개 상태다.
+- `free-speaking-session.html`에만 공통 비밀번호 편의 입장을 유지한다. 확인 전 학습 UI·학습 데이터 로딩을 보류하고 확인 후 기존 공유 앱을 실행한다. `docs/free-access.json`은 salt·SHA-256 digest·version만 보관하고 문서에 평문 비밀번호를 쓰지 않는다. localStorage의 `version:digest` 확인값으로 재방문을 기억하며 설정 교체·사이트 데이터 삭제 시 다시 입력한다. 저장 차단 시 현재 페이지 입장은 허용하되 재방문은 다시 확인한다. 생성기는 입장 HTML·CSS·`free-entry.mjs`를 삽입하고 `data-study-app`에 공유 앱의 현재 버전을 보존한다. 서버 인증·비공개 자료라고 설명하지 않는다. 기존 전체 페이지와 정적 자산은 직접 접근 가능한 공개 상태다.
 
 - 매주 새 주차 학습 자료를 무료 페이지에 공개하는 배포에서만 공통 비밀번호를 바꾼다. 기존 주차의 콘텐츠 수정, 기능 개선, 오류 수정 배포에는 현재 비밀번호를 유지한다. 새 비밀번호는 해당 주차 라이브의 한국 날짜를 월·일 네 자리(MMDD)로 사용한다. 배포 후 새 비밀번호로 공개 페이지 입장을 확인하고 사용자에게 안내한다.
 
-- 부트캠프 안내는 `docs/bootcamp.html`, 공개 링크는 https://willow-baek.github.io/igp-patient-communication/bootcamp.html 이다. 초대 영역에는 참여 신청 안내만 두고 바로 아래 ‘온라인 스피킹 세션’, 같은 형식의 ‘이번 주 대화문 연습하기’ 행을 순서대로 둔다. 연습 버튼은 ‘지금 바로 연습하기’다. 모든 학습 링크는 `docs/free-weeks.json`의 마지막 공개 주차 id를 읽어 `free.html#주차id`로 연결한다. 기존 학습 페이지·원본 자료·오디오는 유지한다.
+- 부트캠프 안내는 `docs/bootcamp.html`, 공개 링크는 https://willow-baek.github.io/igp-patient-communication/bootcamp.html 이다. 초대 영역에는 참여 신청 안내만 두고 바로 아래 ‘온라인 스피킹 세션’, 같은 형식의 ‘이번 주 대화문 연습하기’ 행을 순서대로 둔다. 연습 버튼은 ‘지금 바로 연습하기’다. 모든 학습 링크는 `docs/free-weeks.json`의 마지막 공개 주차 id를 읽어 `free-speaking-session.html#주차id`로 연결한다. 기존 학습 페이지·원본 자료·오디오는 유지한다.
 - 부트캠프 확정 일정은 2026년 11월 18일 수요일 시작, 매주 수요일 한국 시간 저녁 8시(Asia/Seoul)다. 2인 1조로 환자·고객과 전문가 역할을 번갈아 맡으며 카메라·마이크, 역할극, 사전 미션 참여가 필수다. 신청은 공식 인스타그램 `@igpkorea` 모집 게시물의 참여 미션을 따른다.
 - 사용자가 매회 보내는 Zoom 링크를 `docs/bootcamp-session.json`의 `zoomUrl`에 교체한다. `sessionLabel`은 선택적인 회차 안내다. 암호를 포함한 전체 쿼리 매개변수를 보존하고 매번 배포 성공과 공개 페이지의 실제 입장 링크를 확인한다. 링크 등록 여부와 관계없이 `docs/bootcamp-time.mjs`로 기기 시간대와 무관하게 현재 시각부터 한국 시간 수요일 20시까지 일·시·분·초를 계산한다. 열린 페이지는 목표 도달 후 0을 유지하며 링크가 있으면 입장을 안내하고 없으면 링크를 기다린다. 또한 시작 후 새 방문은 다음 수요일을 목표로 한다. 설정은 30초마다, 탭이 다시 보일 때 갱신해 새로고침 없이 입장 버튼을 표시하며 타이머는 그 바로 아래에서 계속 갱신한다. `zoomUrl`을 비우면 입장 버튼만 비활성화하고 카운트다운은 계속 표시한다. 임의 링크·외부 자동 일정은 만들지 않는다.
 

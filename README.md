@@ -10,7 +10,7 @@
 
 ## 부트캠프 안내 페이지
 
-[공개 부트캠프 안내](https://willow-baek.github.io/igp-patient-communication/bootcamp.html)는 `docs/bootcamp.html`에서 제공한다. 상단 초대 영역에는 참여 신청 안내만 둔다. 바로 아래에 ‘온라인 스피킹 세션’, 같은 형식의 ‘이번 주 대화문 연습하기’ 행을 순서대로 배치한다. 연습 버튼 이름은 ‘지금 바로 연습하기’이며, 모든 학습 링크는 `docs/free-weeks.json`의 마지막 공개 주차 id를 사용해 `free.html#주차id`로 연결한다. 신청은 공식 인스타그램 `@igpkorea` 모집 게시물의 참여 미션을 따른다. 기존 전체·무료 학습 페이지와 대본·오디오는 유지한다.
+[공개 부트캠프 안내](https://willow-baek.github.io/igp-patient-communication/bootcamp.html)는 `docs/bootcamp.html`에서 제공한다. 상단 초대 영역에는 참여 신청 안내만 둔다. 바로 아래에 ‘온라인 스피킹 세션’, 같은 형식의 ‘이번 주 대화문 연습하기’ 행을 순서대로 배치한다. 연습 버튼 이름은 ‘지금 바로 연습하기’이며, 모든 학습 링크는 `docs/free-weeks.json`의 마지막 공개 주차 id를 사용해 `free-speaking-session.html#주차id`로 연결한다. 신청은 공식 인스타그램 `@igpkorea` 모집 게시물의 참여 미션을 따른다. 기존 전체·무료 학습 페이지와 대본·오디오는 유지한다.
 
 확정 일정은 **2026년 11월 18일 수요일 시작, 매주 수요일 한국 시간 저녁 8시(Asia/Seoul)**다. 환자·고객과 전문가 역할을 번갈아 맡는 2인 1조 역할극이며, 카메라·마이크 사용, 역할극, 사전 미션 참여가 필수다.
 
@@ -18,15 +18,15 @@
 
 ## 무료 공개 페이지
 
-[무료 공개 링크](https://willow-baek.github.io/igp-patient-communication/free.html)는 현재 Week 1·2·3·4를 표시한다. 무료 Week 2·3·4는 각각 전체 페이지의 Week 3·4·5 자료를 사용한다. 기존 전체 학습 페이지는 모든 주차를 유지한다. 두 페이지는 `docs/weeks.json`의 대본·오디오와 같은 화면·재생·나눠 연습 기능을 사용하며, 자료를 복사하지 않는다. 같은 브라우저의 설정·복습 기록과 운영자 집계 제외 설정도 공유한다.
+[무료 공개 링크](https://willow-baek.github.io/igp-patient-communication/free-speaking-session.html)는 현재 Week 1·2·3·4를 표시한다. 무료 Week 2·3·4는 각각 전체 페이지의 Week 3·4·5 자료를 사용한다. 기존 전체 학습 페이지는 모든 주차를 유지한다. 두 페이지는 `docs/weeks.json`의 대본·오디오와 같은 화면·재생·나눠 연습 기능을 사용하며, 자료를 복사하지 않는다. 같은 브라우저의 설정·복습 기록과 운영자 집계 제외 설정도 공유한다.
 
-무료 공개 주차는 `docs/free-weeks.json`의 `publishedWeekIds`에서 관리한다. 공개할 원본 주차 id를 목록에 추가한다. 무료 화면에 다른 주차 이름을 표시하려면 `displayLabels`에 원본 id와 표시 이름을 지정한다. 무료 Week 2·3·4의 링크는 각각 `free.html#week-03`, `free.html#week-04`, `free.html#week-05`다. 새 자료를 원본에 추가하는 것만으로 무료 페이지에 자동 공개되지는 않는다. 공개하지 않은 주차의 해시로 접속해도 첫 공개 주차로 이동한다. 이 설정은 공개 사이트의 표시 범위를 정한다. `free.html`에만 참여자 공통 비밀번호를 확인하는 편의용 입장 화면을 제공한다. 서버 인증은 아니며 기존 전체 페이지와 정적 자료·오디오는 계속 공개되어 직접 접근할 수 있다.
+무료 공개 주차는 `docs/free-weeks.json`의 `publishedWeekIds`에서 관리한다. 공개할 원본 주차 id를 목록에 추가한다. 무료 화면에 다른 주차 이름을 표시하려면 `displayLabels`에 원본 id와 표시 이름을 지정한다. 무료 Week 2·3·4의 링크는 각각 `free-speaking-session.html#week-03`, `free-speaking-session.html#week-04`, `free-speaking-session.html#week-05`다. 새 자료를 원본에 추가하는 것만으로 무료 페이지에 자동 공개되지는 않는다. 공개하지 않은 주차의 해시로 접속해도 첫 공개 주차로 이동한다. 이 설정은 공개 사이트의 표시 범위를 정한다. `free-speaking-session.html`에만 참여자 공통 비밀번호를 확인하는 편의용 입장 화면을 제공한다. 서버 인증은 아니며 기존 전체 페이지와 정적 자료·오디오는 계속 공개되어 직접 접근할 수 있다.
 
 입장 전에는 학습 화면을 숨기고 학습 데이터를 불러오지 않는다. 올바른 비밀번호를 입력하면 같은 공유 앱을 실행한다. `docs/free-access.json`에는 평문 비밀번호 대신 `salt`, SHA-256 `digest`, `version`을 저장한다. 브라우저는 `version:digest` 확인값을 localStorage에 기억하며 설정 교체 또는 사이트 데이터 삭제 시 다시 입력한다. 저장이 차단되어도 현재 페이지에는 입장할 수 있지만 재방문 시 다시 입력한다. 비밀번호 변경은 새 salt·digest·version으로 설정을 교체하며 문서에 평문을 기록하지 않는다.
 
 매주 새 주차 학습 자료를 무료 페이지에 공개하는 배포에서만 공통 비밀번호를 바꾼다. 기존 주차의 콘텐츠 수정, 기능 개선, 오류 수정 배포에는 현재 비밀번호를 유지한다. 새 비밀번호는 해당 주차 라이브의 한국 날짜를 월·일 네 자리(MMDD)로 사용한다. 배포 후 새 비밀번호로 공개 페이지 입장을 확인하고 사용자에게 안내한다.
 
-`docs/free.html`은 `docs/index.html`에서 생성한다. 화면을 수정한 뒤 로컬 미리보기 전 `node tools/build-free-page.mjs`를 실행한다. 배포 워크플로도 같은 명령으로 무료 페이지를 갱신하므로 두 화면을 따로 편집하지 않는다. 생성기는 입장 화면·스타일과 `free-entry.mjs`를 삽입하고 원본의 공유 앱 버전을 `data-study-app`에 보존한다.
+Free Speaking Session 페이지 `docs/free-speaking-session.html`은 `docs/index.html`에서 생성한다. 같은 생성기가 기존 `free.html`을 검색 매개변수와 주차 주소를 보존하는 이동 페이지로 만든다. 화면을 수정한 뒤 로컬 미리보기 전 `node tools/build-free-page.mjs`를 실행한다. 배포 워크플로도 같은 명령으로 무료 페이지를 갱신하므로 두 화면을 따로 편집하지 않는다. 생성기는 입장 화면·스타일과 `free-entry.mjs`를 삽입하고 원본의 공유 앱 버전을 `data-study-app`에 보존한다.
 
 ## Week 4·5 패턴 쉐도잉
 
