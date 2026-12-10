@@ -195,9 +195,9 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .exercise-picker > div{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-.shadow-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,360px);margin:0 0 12px;border:1px solid var(--line);border-radius:9px;padding:2px}
+.shadow-levels{display:flex;width:fit-content;max-width:100%;margin:0 0 12px;border:1px solid var(--line);border-radius:9px;padding:2px}
 .shadow-levels[hidden],.shadow-joins[hidden]{display:none}
-.shadow-levels button{min-height:44px;padding:4px;border-color:transparent;background:transparent;font-size:12px;white-space:nowrap}
+.shadow-levels button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:4px 11px;border-color:transparent;background:transparent;font-size:12px;white-space:nowrap}
 .shadow-levels button[aria-pressed=true]{background:#e0ebe3;color:#1a493a;font-weight:750}
 .shadow-word{position:relative;display:inline-block;white-space:nowrap}
 .shadow-word::after{content:attr(data-word) / "";position:absolute;inset:0;color:#137651;clip-path:inset(0 calc(100% - var(--spoken,0%)) 0 0);pointer-events:none}
@@ -211,7 +211,8 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .shadow-focused .shadow-prompt{min-height:0;padding:22px 0}
 .shadow-focused .shadow-english{margin:0}
 .shadow-focused .shadow-status{min-height:0;margin:14px 0 10px}
-.shadow-navigation{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,360px);gap:6px}
-.workbook-sheet .shadow-navigation button{display:flex;align-items:center;justify-content:center;gap:3px;min-height:46px;padding:6px 8px;white-space:nowrap}
-.shadow-navigation .shadow-arrow svg{flex:none}
+.shadow-navigation{display:flex;align-items:center;gap:8px}
+.workbook-sheet .shadow-navigation button,.workbook-sheet .shadow-joins button{display:grid;place-items:center;width:44px;min-height:44px;padding:0;border-radius:50%}
+.workbook-sheet .shadow-navigation .primary{width:52px;min-height:52px}
+.shadow-navigation .shadow-arrow{background:transparent}
 .shadow-focused .shadow-explanation{margin-top:20px}

@@ -104,7 +104,8 @@
               "I'd like to explain what I found during today's assessment."
             ],
             "fine": [
-              "I'd like to explain what I found during today's assessment."
+              "I'd like to explain what I found",
+              "during today's assessment."
             ]
           },
           "recording": {
@@ -123,7 +124,13 @@
               [4.99, 5.45],
               [5.45, 5.77]
             ],
-            "cuts": []
+            "cuts": [
+              {
+                "word": 7,
+                "leftEnd": 4.581,
+                "rightStart": 4.571
+              }
+            ]
           }
         },
         {
@@ -182,7 +189,8 @@
             ],
             "fine": [
               "Based on what you've told me,",
-              "it seems that your back has become more sensitive."
+              "it seems that",
+              "your back has become more sensitive."
             ]
           },
           "recording": {
@@ -211,6 +219,11 @@
                 "word": 6,
                 "leftEnd": 10.302,
                 "rightStart": 10.285
+              },
+              {
+                "word": 9,
+                "leftEnd": 10.841,
+                "rightStart": 10.831
               }
             ]
           }
@@ -228,7 +241,8 @@
             ],
             "fine": [
               "Based on today's assessment,",
-              "it seems that your shoulder movement is limited."
+              "it seems that",
+              "your shoulder movement is limited."
             ]
           },
           "recording": {
@@ -254,6 +268,11 @@
                 "word": 4,
                 "leftEnd": 14.553,
                 "rightStart": 14.505
+              },
+              {
+                "word": 7,
+                "leftEnd": 15.127,
+                "rightStart": 15.117
               }
             ]
           }
@@ -271,7 +290,8 @@
             ],
             "fine": [
               "Based on the forecast,",
-              "it seems that it will rain this afternoon."
+              "it seems that it will rain",
+              "this afternoon."
             ]
           },
           "recording": {
@@ -297,6 +317,11 @@
                 "word": 4,
                 "leftEnd": 18.456,
                 "rightStart": 18.449
+              },
+              {
+                "word": 10,
+                "leftEnd": 19.568,
+                "rightStart": 19.552
               }
             ]
           }
@@ -490,7 +515,8 @@
               "and gradually increase the intensity."
             ],
             "fine": [
-              "We can start by doing gentle exercises",
+              "We can start",
+              "by doing gentle exercises",
               "and gradually increase the intensity."
             ]
           },
@@ -514,6 +540,11 @@
             ],
             "cuts": [
               {
+                "word": 3,
+                "leftEnd": 33.313,
+                "rightStart": 33.297
+              },
+              {
                 "word": 7,
                 "leftEnd": 35.022,
                 "rightStart": 35.012
@@ -533,7 +564,8 @@
               "and gradually increase the duration."
             ],
             "fine": [
-              "We can start by practising for five minutes a day",
+              "We can start by practising",
+              "for five minutes a day",
               "and gradually increase the duration."
             ]
           },
@@ -559,6 +591,11 @@
               [40.95, 41.29]
             ],
             "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 38.589,
+                "rightStart": 38.576
+              },
               {
                 "word": 10,
                 "leftEnd": 39.775,

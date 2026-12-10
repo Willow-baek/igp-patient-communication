@@ -9,6 +9,15 @@ export function practiceChunks(item,level){
   });
 }
 
+export function shadowLevelOptions(item){
+  const options=[{id:'whole',label:'전체',count:1}];
+  for(const [id,label] of [['basic','구절'],['fine','짧게']]){
+    const count=item.chunks?.[id]?.length??0;
+    if(count>options.at(-1).count)options.push({id,label,count});
+  }
+  return options;
+}
+
 export function recordingRange(recording,selection){
   if(!selection)return [recording.start,recording.end];
   const {first,last}=selection;

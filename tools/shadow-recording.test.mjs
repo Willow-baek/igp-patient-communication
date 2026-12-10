@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync,statSync} from 'node:fs';
 import test from 'node:test';
-import {practiceChunks,recordingRange,wordFill} from '../docs/shadow-recording.mjs';
+import {practiceChunks,recordingRange,shadowLevelOptions,wordFill} from '../docs/shadow-recording.mjs';
 import {installWeekStudy} from '../docs/week-study.mjs';
 
 const data=JSON.parse(readFileSync(new URL('../docs/week-05-study.json',import.meta.url)));
@@ -63,4 +63,26 @@ test('a missing reviewed cut does not silently use a word timestamp for playback
   missing.patterns[1].exercises[0].recording.cuts=[];
   const study=installWeekStudy(weeks,missing).find(w=>w.id==='week-05').study;
   assert.equal(study.recordingUrl,undefined);
+});
+
+test('each visible level subdivides the previous one and the reported sentence has distinct levels',()=>{
+  const items=data.patterns.flatMap(pattern=>pattern.exercises);
+  for(const item of items){
+    const options=shadowLevelOptions(item);
+    assert.equal(options[0].id,'whole');
+    let previousEnds=[];
+    for(const option of options.slice(1)){
+      const ends=practiceChunks(item,option.id).slice(0,-1).map(chunk=>chunk.last);
+      assert.equal(option.count,ends.length+1);
+      assert.ok(ends.length>previousEnds.length);
+      assert.ok(previousEnds.every(end=>ends.includes(end)));
+      previousEnds=ends;
+    }
+  }
+  const example=items.find(item=>item.id==='4-3');
+  assert.deepEqual(shadowLevelOptions(example).map(option=>option.count),[1,2,3]);
+  assert.deepEqual(practiceChunks(example,'fine').map(chunk=>chunk.text),[
+    'We can start by practising','for five minutes a day','and gradually increase the duration.'
+  ]);
+  assert.deepEqual(shadowLevelOptions(items.find(item=>item.id==='3-2')).map(option=>option.count),[1]);
 });
