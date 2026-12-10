@@ -54,21 +54,108 @@
           "ko": "허리에 어떤 일이 생긴 것 같은지 설명해 드리고 싶어요.",
           "before": "I'd like to explain ",
           "answer": "what I think might be going on with your back",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "I'd like to explain",
+              "what I think might be going on with your back."
+            ],
+            "fine": [
+              "I'd like to explain",
+              "what I think",
+              "might be going on",
+              "with your back."
+            ]
+          },
+          "recording": {
+            "text": "I'd like to explain what I think might be going on with your back.",
+            "start": 0,
+            "end": 2.78,
+            "words": [
+              [0.0, 0.24],
+              [0.24, 0.36],
+              [0.36, 0.54],
+              [0.54, 0.86],
+              [0.86, 1.04],
+              [1.04, 1.16],
+              [1.16, 1.32],
+              [1.32, 1.52],
+              [1.52, 1.68],
+              [1.68, 1.86],
+              [1.86, 2.02],
+              [2.02, 2.14],
+              [2.14, 2.28],
+              [2.28, 2.54]
+            ]
+          }
         },
         {
           "id": "1-2",
           "ko": "오늘 평가에서 확인한 내용을 설명해 드리고 싶어요.",
           "before": "I'd like to explain ",
           "answer": "what I found during today's assessment",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "I'd like to explain",
+              "what I found during today's assessment."
+            ],
+            "fine": [
+              "I'd like to explain",
+              "what I found",
+              "during today's assessment."
+            ]
+          },
+          "recording": {
+            "text": "I'd like to explain what I found during today's assessment.",
+            "start": 3.17,
+            "end": 6.07,
+            "words": [
+              [3.17, 3.41],
+              [3.41, 3.51],
+              [3.51, 3.67],
+              [3.67, 3.95],
+              [3.95, 4.13],
+              [4.13, 4.27],
+              [4.27, 4.57],
+              [4.57, 4.99],
+              [4.99, 5.45],
+              [5.45, 5.77]
+            ]
+          }
         },
         {
           "id": "1-3",
           "ko": "이 앱이 어떻게 작동하는지 설명해 드리고 싶어요.",
           "before": "I'd like to explain ",
           "answer": "how this app works",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "I'd like to explain",
+              "how this app works."
+            ],
+            "fine": [
+              "I'd like to",
+              "explain",
+              "how this app works."
+            ]
+          },
+          "recording": {
+            "text": "I'd like to explain how this app works.",
+            "start": 6.4,
+            "end": 8.71,
+            "words": [
+              [6.4, 6.64],
+              [6.64, 6.74],
+              [6.74, 6.88],
+              [6.88, 7.18],
+              [7.18, 7.44],
+              [7.44, 7.62],
+              [7.62, 7.88],
+              [7.88, 8.26]
+            ]
+          }
         }
       ]
     },
@@ -87,21 +174,120 @@
           "ko": "말씀하신 내용을 보면, 허리가 더 민감해진 것 같아요.",
           "before": "Based on what you've told me, it seems that ",
           "answer": "your back has become more sensitive",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "Based on what you've told me,",
+              "it seems that your back has become more sensitive."
+            ],
+            "fine": [
+              "Based on",
+              "what you've told me,",
+              "it seems that",
+              "your back has become",
+              "more sensitive."
+            ]
+          },
+          "recording": {
+            "text": "Based on what you've told me, it seems that your back has become more sensitive.",
+            "start": 8.87,
+            "end": 12.58,
+            "words": [
+              [8.87, 9.19],
+              [9.19, 9.41],
+              [9.41, 9.55],
+              [9.55, 9.73],
+              [9.73, 9.91],
+              [9.91, 10.17],
+              [10.35, 10.43],
+              [10.43, 10.65],
+              [10.65, 10.83],
+              [10.83, 10.97],
+              [10.97, 11.19],
+              [11.19, 11.35],
+              [11.35, 11.65],
+              [11.65, 11.83],
+              [11.83, 12.23]
+            ]
+          }
         },
         {
           "id": "2-2",
           "ko": "오늘 평가를 보면, 어깨 움직임이 제한된 것 같아요.",
           "before": "Based on today's assessment, it seems that ",
           "answer": "your shoulder movement is limited",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "Based on today's assessment,",
+              "it seems that your shoulder movement is limited."
+            ],
+            "fine": [
+              "Based on",
+              "today's assessment,",
+              "it seems that",
+              "your shoulder movement",
+              "is limited."
+            ]
+          },
+          "recording": {
+            "text": "Based on today's assessment, it seems that your shoulder movement is limited.",
+            "start": 13.03,
+            "end": 16.77,
+            "words": [
+              [13.03, 13.27],
+              [13.27, 13.49],
+              [13.49, 13.87],
+              [13.87, 14.39],
+              [14.59, 14.67],
+              [14.67, 14.91],
+              [14.91, 15.11],
+              [15.11, 15.27],
+              [15.27, 15.55],
+              [15.55, 15.89],
+              [15.89, 16.15],
+              [16.15, 16.41]
+            ]
+          }
         },
         {
           "id": "2-3",
           "ko": "일기 예보를 보면, 오늘 오후에 비가 올 것 같아요.",
           "before": "Based on the forecast, it seems that ",
           "answer": "it will rain this afternoon",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "Based on the forecast,",
+              "it seems that it will rain this afternoon."
+            ],
+            "fine": [
+              "Based on",
+              "the forecast,",
+              "it seems that",
+              "it will rain",
+              "this afternoon."
+            ]
+          },
+          "recording": {
+            "text": "Based on the forecast, it seems that it will rain this afternoon.",
+            "start": 17.04,
+            "end": 20.52,
+            "words": [
+              [17.04, 17.36],
+              [17.36, 17.58],
+              [17.58, 17.7],
+              [17.7, 18.14],
+              [18.48, 18.56],
+              [18.56, 18.76],
+              [18.76, 18.96],
+              [18.96, 19.08],
+              [19.08, 19.24],
+              [19.24, 19.46],
+              [19.46, 19.72],
+              [19.72, 20.2]
+            ]
+          }
         }
       ]
     },
@@ -119,21 +305,95 @@
           "ko": "통증이 항상 무언가가 손상됐다는 뜻은 아니에요.",
           "before": "Pain doesn't always mean ",
           "answer": "something is damaged",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "Pain doesn't always mean",
+              "something is damaged."
+            ],
+            "fine": [
+              "Pain",
+              "doesn't always mean",
+              "something is damaged."
+            ]
+          },
+          "recording": {
+            "text": "Pain doesn't always mean something is damaged.",
+            "start": 20.89,
+            "end": 23.36,
+            "words": [
+              [20.89, 21.17],
+              [21.17, 21.59],
+              [21.59, 21.81],
+              [21.81, 22.09],
+              [22.09, 22.43],
+              [22.43, 22.65],
+              [22.65, 22.97]
+            ]
+          }
         },
         {
           "id": "3-2",
           "ko": "뻣뻣함이 항상 손상을 의미하지는 않아요.",
           "before": "Stiffness doesn't always mean ",
           "answer": "damage",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "Stiffness",
+              "doesn't always mean damage."
+            ],
+            "fine": [
+              "Stiffness",
+              "doesn't always",
+              "mean damage."
+            ]
+          },
+          "recording": {
+            "text": "Stiffness doesn't always mean damage.",
+            "start": 23.58,
+            "end": 25.62,
+            "words": [
+              [23.58, 24.16],
+              [24.16, 24.5],
+              [24.5, 24.7],
+              [24.7, 24.94],
+              [24.94, 25.28]
+            ]
+          }
         },
         {
           "id": "3-3",
           "ko": "비싸다고 항상 품질이 좋다는 뜻은 아니에요.",
           "before": "A high price doesn't always mean ",
           "answer": "good quality",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "A high price",
+              "doesn't always mean good quality."
+            ],
+            "fine": [
+              "A high price",
+              "doesn't always",
+              "mean good quality."
+            ]
+          },
+          "recording": {
+            "text": "A high price doesn't always mean good quality.",
+            "start": 25.72,
+            "end": 28.16,
+            "words": [
+              [25.72, 25.9],
+              [25.9, 26.12],
+              [26.12, 26.44],
+              [26.44, 26.76],
+              [26.76, 26.98],
+              [26.98, 27.2],
+              [27.2, 27.42],
+              [27.42, 27.78]
+            ]
+          }
         }
       ]
     },
@@ -152,23 +412,121 @@
           "ko": "짧게 걷는 것부터 시작해서 점차 시간을 늘릴 수 있어요.",
           "before": "We can start by walking for short periods and gradually increase ",
           "answer": "the duration",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "We can start by walking for short periods",
+              "and gradually increase the duration."
+            ],
+            "fine": [
+              "We can start by",
+              "walking for short periods",
+              "and gradually",
+              "increase the duration."
+            ]
+          },
+          "recording": {
+            "text": "We can start by walking for short periods and gradually increase the duration.",
+            "start": 28.33,
+            "end": 32.35,
+            "words": [
+              [28.33, 28.53],
+              [28.53, 28.67],
+              [28.67, 28.91],
+              [28.91, 29.11],
+              [29.11, 29.37],
+              [29.37, 29.61],
+              [29.61, 29.87],
+              [29.87, 30.27],
+              [30.27, 30.55],
+              [30.55, 30.83],
+              [30.83, 31.29],
+              [31.29, 31.51],
+              [31.51, 31.89]
+            ]
+          }
         },
         {
           "id": "4-2",
           "ko": "가벼운 운동부터 시작해서 점차 강도를 높일 수 있어요.",
           "before": "We can start by doing gentle exercises and gradually increase ",
           "answer": "the intensity",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "We can start by doing gentle exercises",
+              "and gradually increase the intensity."
+            ],
+            "fine": [
+              "We can start by",
+              "doing gentle exercises",
+              "and gradually",
+              "increase the intensity."
+            ]
+          },
+          "recording": {
+            "text": "We can start by doing gentle exercises and gradually increase the intensity.",
+            "start": 32.64,
+            "end": 36.95,
+            "words": [
+              [32.64, 32.82],
+              [32.82, 32.96],
+              [32.96, 33.2],
+              [33.2, 33.42],
+              [33.42, 33.6],
+              [33.6, 34.0],
+              [34.0, 34.64],
+              [34.64, 35.16],
+              [35.16, 35.46],
+              [35.46, 35.94],
+              [35.94, 36.14],
+              [36.14, 36.5]
+            ]
+          }
         },
         {
           "id": "4-3",
           "ko": "하루에 5분씩 연습하고 점차 시간을 늘릴 수 있어요.",
           "before": "We can start by practising for five minutes a day and gradually increase ",
           "answer": "the duration",
-          "after": "."
+          "after": ".",
+          "chunks": {
+            "basic": [
+              "We can start by practising for five minutes a day",
+              "and gradually increase the duration."
+            ],
+            "fine": [
+              "We can start by",
+              "practising for five minutes a day",
+              "and gradually",
+              "increase the duration."
+            ]
+          },
+          "recording": {
+            "text": "We can start by practising for five minutes a day and gradually increase the duration.",
+            "start": 37.23,
+            "end": 41.81,
+            "words": [
+              [37.23, 37.41],
+              [37.41, 37.55],
+              [37.55, 37.79],
+              [37.79, 38.01],
+              [38.01, 38.43],
+              [38.43, 38.67],
+              [38.67, 38.91],
+              [38.91, 39.15],
+              [39.15, 39.33],
+              [39.33, 39.59],
+              [39.59, 39.93],
+              [39.93, 40.29],
+              [40.29, 40.73],
+              [40.73, 40.95],
+              [40.95, 41.29]
+            ]
+          }
         }
       ]
     }
-  ]
+  ],
+  "recordingUrl": "./audio/week-05/shadow-rachel-v1/examples.mp3"
 }

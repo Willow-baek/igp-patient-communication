@@ -183,3 +183,21 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .exercise-view h2{font-size:20px}
  .exercise-picker > div{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.workbook-sheet:has(.shadow-levels) .shadow-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,360px);margin-bottom:12px}
+.shadow-levels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,360px);margin:0 0 12px;border:1px solid var(--line);border-radius:9px;padding:2px}
+.shadow-levels[hidden],.shadow-joins[hidden]{display:none}
+.shadow-levels button{min-height:44px;padding:4px;border-color:transparent;background:transparent;font-size:12px;white-space:nowrap}
+.shadow-levels button[aria-pressed=true]{background:#e0ebe3;color:#1a493a;font-weight:750}
+.shadow-word{position:relative;display:inline-block;white-space:nowrap}
+.shadow-word::after{content:attr(data-word) / "";position:absolute;inset:0;color:#137651;clip-path:inset(0 calc(100% - var(--spoken,0%)) 0 0);pointer-events:none}
+.workbook-sheet .shadow-chunk{display:inline-block;min-height:44px;max-width:100%;margin:0 4px 7px 0;padding:4px 9px;background:transparent;color:var(--ink);font:inherit;text-align:left;white-space:normal}
+.workbook-sheet .shadow-chunk[aria-pressed=true]{background:#e0ebe3;border-color:#749987}
+.shadow-actions .shadow-arrow{width:44px;padding:0;display:grid;place-items:center;flex:none}
+.shadow-actions:has(.shadow-arrow){gap:6px}
+.shadow-actions:has(.shadow-arrow) button{min-height:44px}
+.shadow-joins{display:flex;gap:8px;margin-top:10px}
+.shadow-joins button{min-height:44px;padding:5px 10px;font-size:12px;background:transparent}
+.shadow-status:empty{margin:12px 0 0;min-height:0}
+@media(max-width:380px){.shadow-actions:has(.shadow-arrow) button:not(.shadow-arrow){padding-inline:8px}}
+@media(forced-colors:active){.shadow-word::after{color:LinkText}}

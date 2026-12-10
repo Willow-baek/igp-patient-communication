@@ -25,6 +25,17 @@ function validPatterns(patterns,count){
   }
   return true;
 }
+function hasShadowRecording(data){
+  const exercises=data.patterns.flatMap(pattern=>pattern.exercises);
+  return typeof data.recordingUrl==='string'&&data.recordingUrl.startsWith('./audio/')&&exercises.every(item=>{
+    const text=item.before+item.answer+item.after;
+    const recording=item.recording;
+    if(!recording||recording.text!==text||!Number.isFinite(recording.start)||!Number.isFinite(recording.end)||recording.start<0||recording.start>=recording.end)return false;
+    if(!Array.isArray(recording.words)||recording.words.length!==text.split(/\s+/).length)return false;
+    const validWords=recording.words.every((pair,index)=>Array.isArray(pair)&&pair.length===2&&pair.every(Number.isFinite)&&pair[0]>=recording.start&&pair[1]<=recording.end&&pair[0]<pair[1]&&(index===0||pair[0]>=recording.words[index-1][1]));
+    return validWords&&['basic','fine'].every(level=>Array.isArray(item.chunks?.[level])&&item.chunks[level].length>1&&item.chunks[level].join(' ')===text);
+  });
+}
 export function installWeekStudy(weeks,data){
   const base=weeks.find(w=>w.id===data?.weekId);
   if(!base||data.baseScriptRevision!==base.scriptRevision)return weeks;
@@ -39,7 +50,7 @@ export function installWeekStudy(weeks,data){
       highlights.set(line,ranges);
     }
     const lines=base.lines.map((line,index)=>highlights.has(index)?{...line,patternRanges:highlights.get(index)}:line);
-    return weeks.map(w=>w===base?{...w,lines,study:{patterns:data.patterns}}:w);
+    return weeks.map(w=>w===base?{...w,lines,study:hasShadowRecording(data)?{patterns:data.patterns,recordingUrl:data.recordingUrl}:{patterns:data.patterns.map(pattern=>({...pattern,exercises:pattern.exercises.map(({recording,...exercise})=>exercise)}))}}:w);
   }
   if(base.id!=='week-04'||JSON.stringify(data.baseLines)!==JSON.stringify(base.lines))return weeks;
   if(!Array.isArray(data.lines)||data.lines.length!==27||!validPatterns(data.patterns,6)||data.practice?.scriptRevision!==data.scriptRevision)return weeks;

@@ -39,3 +39,35 @@ test('playback errors keep the current sentence available and never skip it',()=
 test('leaving a finished session keeps the completed view rather than replaying the last sentence',()=>{
  const a=setup();a.s.play();for(let i=0;i<18;i++){a.finish();a.advance(10000);}a.s.stop();assert.equal(a.s.state.phase,'complete');assert.equal(a.spoken.length,18);
 });
+test('focused playback holds its place and previous retrieves the actual shuffled example',()=>{
+  const a=setup();
+  const first=a.s.state.item.id;
+  a.s.next();
+  const second=a.s.state.item.id;
+  assert.notEqual(first,second);
+  const selection={first:2,last:4};
+  a.s.focus(selection);
+  assert.deepEqual(a.spoken.at(-1).selection,selection);
+  a.finish();
+  a.advance(20000);
+  assert.equal(a.s.state.phase,'focus');
+  assert.equal(a.s.state.item.id,second);
+  a.s.previous(true);
+  assert.equal(a.s.state.item.id,first);
+  assert.equal(a.s.state.selection,null);
+  a.finish();
+  assert.equal(a.s.state.phase,'focus');
+  a.s.moveFocus(1);
+  assert.equal(a.s.state.item.id,second);
+});
+
+test('resetting the focus cancels the selected range and ignores stale playback callbacks',()=>{
+  const a=setup();
+  a.s.focus({first:1,last:2});
+  const stale=a.spoken.at(-1).onEnd;
+  a.s.resetFocus();
+  stale();
+  assert.equal(a.s.state.phase,'idle');
+  assert.equal(a.s.state.selection,null);
+  assert.equal(a.timers.size,0);
+});
