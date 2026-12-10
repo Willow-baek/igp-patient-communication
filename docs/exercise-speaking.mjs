@@ -62,7 +62,7 @@ function exerciseMarkup(exercise, index) {
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
       </figure>
       <div class="exercise-speaking">
-        <ol class="exercise-cues" id="cues-${exercise.id}">${patterns.map(({cue}, i) => `<li>
+        <ol class="exercise-cues" id="cues-${exercise.id}" hidden>${patterns.map(({cue}, i) => `<li>
           <details class="exercise-cue">
             <summary><strong>${cue}</strong><span class="exercise-cue-hint">${exercise.hints[i]}</span></summary>
             <button type="button" class="exercise-fill">
@@ -71,7 +71,7 @@ function exerciseMarkup(exercise, index) {
             </button>
           </details>
         </li>`).join('')}</ol>
-        <button type="button" class="exercise-hints-toggle" lang="en" aria-controls="cues-${exercise.id}" aria-expanded="true">Hide Hints</button>
+        <button type="button" class="exercise-hints-toggle" lang="en" aria-controls="cues-${exercise.id}" aria-expanded="false">Show Hints</button>
       </div>
     </div>
   </article>`;
@@ -126,7 +126,7 @@ function setAnswerFilled(button, filled) {
   button.querySelector('.exercise-answer').hidden = !filled;
 }
 
-function resetLesson(lesson, pictureOnly = false) {
+function resetLesson(lesson, pictureOnly = true) {
   for (const button of lesson.querySelectorAll('.exercise-fill')) setAnswerFilled(button, false);
   for (const disclosure of lesson.querySelectorAll('details[open]')) disclosure.open = false;
   lesson.querySelector('.exercise-cues').hidden = pictureOnly;
