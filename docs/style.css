@@ -248,6 +248,9 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 }
 
 #memoView .workbook-sheet{text-align:center}
+#memoView .shadow-prompt{display:grid;align-content:center}
+#memoView [data-recall-mode="reading"] .shadow-english{margin-bottom:0}
+#memoView [data-recall-mode="ko"] .shadow-korean{color:var(--ink);font-size:clamp(22px,5vw,26px);font-weight:650;line-height:1.55}
 #memoView .shadow-navigation{justify-content:center}
 #memoView .shadow-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:min(100%,360px);margin:16px auto 0}
 #memoView .shadow-modes button{padding-inline:4px;white-space:nowrap}

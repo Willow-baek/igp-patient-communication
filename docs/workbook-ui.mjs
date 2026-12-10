@@ -33,9 +33,9 @@ const shadowGuideSteps=[
   {image:'join',alt:'아래의 + 버튼으로 두 영어 구절을 이어 선택한 화면',title:'앞뒤 구절 붙여 말하기',text:'가운데 버튼 왼쪽 +는 앞 구절, 오른쪽 +는 뒤 구절을 붙여요. 익숙해지면 문장 전체를 말해보세요.'}
 ];
 const memoGuideSteps=[
-  {image:'memo-english',alt:'English를 선택해 영어 예문을 모두 표시한 화면',title:'English · 문장 전체 보기',text:'예문을 읽고 굵게 표시된 표현을 소리 내어 말해요. 가운데 버튼으로 예문을 들을 수 있어요.'},
+  {image:'memo-english',version:2,alt:'English를 선택해 영어 예문만 표시한 화면',title:'English · 문장 전체 보기',text:'예문을 읽고 굵게 표시된 표현을 소리 내어 말해요. 가운데 버튼으로 예문을 들을 수 있어요.'},
   {image:'memo-blanks',alt:'Blanks를 선택해 패턴 표현에 빈칸이 생긴 화면',title:'Blanks · 빈칸 채워 말하기',text:'보이는 단어를 힌트로 삼아 빈칸에 들어갈 표현을 소리 내어 말해요.'},
-  {image:'memo-korean',alt:'Korean을 선택해 한국어 뜻만 표시한 화면',title:'Korean · 영어 떠올리기',text:'한국어 뜻을 보고 같은 문장을 영어로 말해요.'},
+  {image:'memo-korean',version:2,alt:'Korean을 선택해 한국어 뜻만 표시한 화면',title:'Korean · 영어 떠올리기',text:'한국어 뜻을 보고 같은 문장을 영어로 말해요.'},
   {image:'memo-hidden',alt:'Hidden을 선택해 예문의 영어와 한국어를 가린 화면',title:'Hidden · 문장 가리고 말하기',text:'영어와 뜻을 모두 가리고 기억나는 문장을 말해요. 확인하고 싶을 때 English를 눌러요.'}
 ];
 function guideMarkup(id,title,steps){
@@ -45,8 +45,8 @@ function guideMarkup(id,title,steps){
     <form method="dialog"><button class="shadow-guide-close" aria-label="사용법 닫기">${icon('close')}</button></form>
   </header>
   <div class="shadow-guide-window"><div class="shadow-guide-steps">
-    ${steps.map(({image,alt,title,text})=>`<section class="shadow-guide-step">
-      <img src="images/shadow-guide/${image}.webp" alt="${alt}" loading="lazy">
+    ${steps.map(({image,alt,title,text,version})=>`<section class="shadow-guide-step">
+      <img src="images/shadow-guide/${image}.webp${version?`?v=${version}`:''}" alt="${alt}" loading="lazy">
       <h3>${title}</h3>
       <p>${text}</p>
     </section>`).join('')}
@@ -98,7 +98,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const english=field('English');
     if(!enhanced()){
       english.hidden=mode==='ko'||mode==='hidden';
-      field('Korean').hidden=mode==='hidden';
+      field('Korean').hidden=mode==='hidden'||(recall&&mode==='reading');
+      if(recall)english.parentElement.dataset.recallMode=mode;
       field('Concealed').hidden=mode!=='hidden';
     }
     const ranges=phraseRanges(item.en,item.pattern.emphasis);
