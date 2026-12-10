@@ -57,13 +57,13 @@ const exercises = [
 
 function exerciseMarkup(exercise, index) {
   return `<article class="exercise-lesson" id="exercise-${exercise.id}" aria-labelledby="title-${exercise.id}" ${index ? 'hidden' : ''}>
-    <h3 id="title-${exercise.id}" tabindex="-1"><span lang="en">${exercise.name}</span></h3>
+    <h3 id="title-${exercise.id}"><span lang="en">${exercise.name}</span></h3>
     <div class="exercise-layout">
       <figure class="exercise-figure">
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
       </figure>
       <div class="exercise-speaking">
-        <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li>
+        <ol class="exercise-cues" id="cues-${exercise.id}">${patterns.map(({cue}, i) => `<li>
           <details class="exercise-cue">
             <summary><strong>${cue}</strong><span class="exercise-cue-hint">${exercise.hints[i]}</span></summary>
             <button type="button" class="exercise-fill">
@@ -72,8 +72,7 @@ function exerciseMarkup(exercise, index) {
             </button>
           </details>
         </li>`).join('')}</ol>
-        <button type="button" class="exercise-restore" hidden>말하기 힌트 다시 보기</button>
-        <button type="button" class="exercise-retry">그림만 보고 다시 말하기</button>
+        <button type="button" class="exercise-hints-toggle" lang="en" aria-controls="cues-${exercise.id}" aria-expanded="true">Hide Hints</button>
       </div>
     </div>
   </article>`;
@@ -112,17 +111,14 @@ export function bindExerciseSpeaking(panel) {
     }
   });
   panel.addEventListener('click', ({target}) => {
-    const button = target.closest('.exercise-fill, .exercise-retry, .exercise-restore');
+    const button = target.closest('.exercise-fill, .exercise-hints-toggle');
     if (!button) return;
     if (button.classList.contains('exercise-fill')) {
       setAnswerFilled(button, button.querySelector('.exercise-answer').hidden);
       return;
     }
     const lesson = button.closest('.exercise-lesson');
-    resetLesson(lesson, button.classList.contains('exercise-retry'));
-    const heading = lesson.querySelector('h3');
-    heading.focus({preventScroll: true});
-    heading.scrollIntoView({block: 'nearest'});
+    resetLesson(lesson, button.getAttribute('aria-expanded') === 'true');
   });
 }
 
@@ -135,6 +131,7 @@ function resetLesson(lesson, pictureOnly = false) {
   for (const button of lesson.querySelectorAll('.exercise-fill')) setAnswerFilled(button, false);
   for (const disclosure of lesson.querySelectorAll('details[open]')) disclosure.open = false;
   lesson.querySelector('.exercise-cues').hidden = pictureOnly;
-  lesson.querySelector('.exercise-restore').hidden = !pictureOnly;
-  lesson.querySelector('.exercise-retry').hidden = pictureOnly;
+  const toggle = lesson.querySelector('.exercise-hints-toggle');
+  toggle.setAttribute('aria-expanded', String(!pictureOnly));
+  toggle.textContent = pictureOnly ? 'Show Hints' : 'Hide Hints';
 }

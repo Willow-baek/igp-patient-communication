@@ -184,7 +184,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-patterns dl div + div{margin-top:12px}
 .exercise-patterns dt{font-weight:750}
 .exercise-patterns dd{margin:2px 0 0;font-size:14px;color:var(--muted)}
-.exercise-retry,.exercise-restore{margin-bottom:12px}
+.exercise-hints-toggle{margin-bottom:12px}
 .exercise-source{font-size:13px;margin:20px 0 0}
 @media(max-width:840px){
  .exercise-layout{grid-template-columns:minmax(0,1fr);gap:14px}
