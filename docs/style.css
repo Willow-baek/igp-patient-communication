@@ -196,25 +196,26 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 }
 
 .shadow-levels{display:flex;width:fit-content;max-width:100%;margin:0;border:1px solid var(--line);border-radius:9px;padding:2px}
-.shadow-levels[hidden],.shadow-joins[hidden]{display:none}
+.shadow-levels[hidden]{display:none}
 .shadow-levels button{display:grid;place-items:center;min-width:48px;min-height:44px;padding:4px 10px;border-color:transparent;background:transparent}
 .shadow-levels button[aria-pressed=true]{background:#e0ebe3;color:#1a493a;font-weight:750}
 .shadow-word{position:relative;display:inline-block;white-space:nowrap}
 .shadow-word::after{content:attr(data-word) / "";position:absolute;inset:0;color:#137651;clip-path:inset(0 calc(100% - var(--spoken,0%)) 0 0);pointer-events:none}
 .workbook-sheet .shadow-chunk{display:inline-block;min-height:44px;max-width:100%;margin:0 4px 7px 0;padding:4px 9px;background:transparent;color:var(--ink);font:inherit;text-align:left;white-space:normal}
 .workbook-sheet .shadow-chunk[aria-pressed=true]{background:#e0ebe3;border-color:#749987}
-.shadow-joins{display:flex;gap:8px;margin-top:10px}
-.shadow-joins button{min-height:44px;padding:5px 10px;font-size:12px;background:transparent}
 .shadow-status:empty{margin:12px 0 0;min-height:0}
 @media(forced-colors:active){.shadow-word::after{color:LinkText}}
 
 .shadow-focused .shadow-prompt{min-height:0;padding:22px 0}
 .shadow-focused .shadow-english{margin:0}
 .shadow-focused .shadow-status{min-height:0;margin:14px 0 10px}
-.shadow-navigation{display:flex;align-items:center;gap:8px}
-.workbook-sheet .shadow-navigation button,.workbook-sheet .shadow-joins button{display:grid;place-items:center;width:44px;min-height:44px;padding:0;border-radius:50%}
+.shadow-focused .shadow-status:not(.shadow-error){position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.shadow-focused[data-shadow-phase="speak"] .shadow-word::after{color:#8e4e1b}
+.workbook-sheet .shadow-whole{display:inline-block;max-width:100%;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;white-space:normal}
+.shadow-navigation{display:flex;align-items:center;gap:8px;margin-top:14px}
+.workbook-sheet .shadow-navigation button{display:grid;place-items:center;width:44px;min-height:44px;padding:0;border-radius:50%}
 .workbook-sheet .shadow-navigation .primary{width:52px;min-height:52px}
-.shadow-navigation .shadow-arrow{background:transparent}
+.shadow-navigation button:not(.primary){background:transparent}
 .shadow-focused .shadow-explanation{margin-top:20px}
 .workbook-sheet.shadow-focused{max-width:1100px;container-type:inline-size}
 .shadow-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:12px}
@@ -226,7 +227,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .shadow-help-text{position:absolute;z-index:2;inset-inline-end:0;width:min(285px,calc(100vw - 40px));padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:13px;line-height:1.65}
 .shadow-help-text p{margin:0}
 .shadow-help-text p+p{margin-top:7px}
-.shadow-focused .shadow-status:empty{margin:0 0 12px}
+@media(max-width:360px){.shadow-navigation{gap:5px}}
 @media(min-width:761px){
  .shadow-focused .shadow-english{font-size:clamp(17px,2.25cqi,25px)}
  .workbook-sheet.shadow-focused .shadow-chunk{margin-inline-end:1px;padding-inline:6px}

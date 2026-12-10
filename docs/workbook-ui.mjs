@@ -8,7 +8,8 @@ const iconPaths={
   previous:'M14 6l-6 6 6 6',
   next:'M10 6l6 6-6 6',
   repeat:'M19 9a7 7 0 1 0 0 6M19 4v5h-5',
-  stop:'M7 7h10v10H7z',
+  listen:'M7 9a5.5 5.5 0 1 1 11 0c0 3-2 4-3.7 5.6C12.8 16 13 20 10 20a3 3 0 0 1-3-3M10 9a2.5 2.5 0 0 1 5 0c0 1.5-1.6 2.5-2.8 3.1-.8.4-1.2 1-1.2 1.9',
+  speak:'M3 12c3-1.1 5.4-5 7.2-5 .9 0 1.3.6 1.8 1.1.5-.5.9-1.1 1.8-1.1 1.8 0 4.2 3.9 7.2 5-3 2.9-5.8 5-9 5s-6-2.1-9-5Zm0 0c4 .8 6.2-.5 9-.5s5 1.3 9 .5',
   'join-left':'M13 7h7v10h-7zM4 12h6M7 9v6',
   'join-right':'M4 7h7v10H4zM14 12h6M17 9v6'
 };
@@ -72,7 +73,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
         const bold=ranges.some(({start,end})=>index>=start&&index<end);
         return `<span class="shadow-word${bold?' pattern-frame':''}" data-word="${esc(token)}">${esc(token)}</span>`;
       }).join(' ');
-      english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):markup(0,tokens.length-1);
+      english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):`<button class="shadow-whole" data-shadow="repeat-text">${markup(0,tokens.length-1)}</button>`;
       words=Array.from(english.querySelectorAll('.shadow-word'));
     }else english.innerHTML=patternMarkup(item.en,ranges);
     host.querySelectorAll('[data-shadow-mode]').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.shadowMode===mode)));
@@ -94,8 +95,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
           <summary aria-label="쉐도잉 사용법"><span aria-hidden="true">?</span></summary>
           <div class="shadow-help-text">
             <p>막대가 많을수록 문장을 짧게 나눠요. 한 호흡 문장은 통째로 들어요.</p>
-            <p>구절을 누르면 그 부분만 들려요. 아래의 + 버튼으로 앞뒤 구절을 붙일 수 있어요.</p>
-            <p>가운데 화살표로 다시 듣고, 양옆 화살표로 예문을 넘겨요.</p>
+            <p>귀는 듣는 중, 입은 따라 말할 차례예요. 가운데 버튼이나 문장을 누르면 다시 들을 수 있어요.</p>
+            <p>구절은 눌러서 듣고, + 아이콘으로 앞뒤를 붙여요. 양옆 화살표로 예문을 넘겨요.</p>
           </div>
         </details>
       </div>`:`
@@ -109,12 +110,10 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
       <p id="shadowStatus" class="shadow-status" role="status"></p>
       ${recording?`<div class="shadow-actions shadow-navigation" role="group" aria-label="예문 재생">
         <button class="shadow-arrow" data-shadow="previous" aria-label="이전 문장" title="이전 문장">${icon('previous')}</button>
+        <button data-shadow="join-left" aria-label="앞 구절 붙이기" title="앞 구절 붙이기" disabled>${icon('join-left')}</button>
         <button class="primary" data-shadow="toggle"></button>
+        <button data-shadow="join-right" aria-label="뒤 구절 붙이기" title="뒤 구절 붙이기" disabled>${icon('join-right')}</button>
         <button class="shadow-arrow" data-shadow="next" aria-label="다음 문장" title="다음 문장">${icon('next')}</button>
-      </div>
-      <div class="shadow-joins" role="group" aria-label="선택 구간 연결" hidden>
-        <button data-shadow="join-left" aria-label="앞 구절 붙이기" title="앞 구절 붙이기">${icon('join-left')}</button>
-        <button data-shadow="join-right" aria-label="뒤 구절 붙이기" title="뒤 구절 붙이기">${icon('join-right')}</button>
       </div>`:`<div class="shadow-actions">
         <button class="primary" data-shadow="toggle"></button>
         <button data-shadow="replay">이 문장 다시</button>
@@ -144,25 +143,23 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
     if($('#shadowStatus').textContent!==status)$('#shadowStatus').textContent=status;
     const toggle=$('[data-shadow="toggle"]');
     if(enhanced()){
-      const label=running?'재생 멈추기':'다시 듣기';
-      if(toggle.getAttribute('aria-label')!==label)toggle.innerHTML=icon(running?'stop':'repeat');
-      toggle.setAttribute('aria-label',label);
-      toggle.title=label;
-    }else toggle.textContent=running?'멈추기':'쉐도잉 시작';
-    toggle.setAttribute('aria-pressed',String(running));
-    const previous=$('[data-shadow="previous"]');
-    if(previous)previous.disabled=state.index===0;
-    const joins=$('.shadow-joins');
-    if(joins){
-      const atStart=part?.first===0;
-      const atEnd=part?.last===state.item.recording.words.length-1;
-      joins.hidden=!split()||!part||(atStart&&atEnd);
-      if(joins.hidden){
-        if(joins.contains(document.activeElement))toggle.focus();
-      }else{
-        setJoinDisabled('join-left',atStart);
-        setJoinDisabled('join-right',atEnd);
+      const phase=running?'listen':state.phase==='focus'?'speak':'idle';
+      const label=phase==='listen'?'듣는 중. 처음부터 다시 듣기':phase==='speak'?'따라 말할 차례. 다시 듣기':'다시 듣기';
+      const sheet=$('.shadow-focused');
+      if(sheet.dataset.shadowPhase!==phase){
+        sheet.dataset.shadowPhase=phase;
+        toggle.innerHTML=icon(phase==='idle'?'repeat':phase);
+        toggle.setAttribute('aria-label',label);
+        toggle.title=label;
       }
+      $('#shadowStatus').classList.toggle('shadow-error',Boolean(state.error));
+      $('[data-shadow="previous"]').disabled=state.index===0;
+      const canJoin=split()&&Boolean(part);
+      setJoinDisabled('join-left',!canJoin||part.first===0);
+      setJoinDisabled('join-right',!canJoin||part.last===state.item.recording.words.length-1);
+    }else{
+      toggle.textContent=running?'멈추기':'쉐도잉 시작';
+      toggle.setAttribute('aria-pressed',String(running));
     }
     const visibleChunks=split()?chunks():[];
     host.querySelectorAll('[data-shadow-chunk]').forEach((button,index)=>{
@@ -221,9 +218,9 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
       if(!action&&chunk===undefined)return false;
       onStart();
       if(chunk!==undefined)session.focus(chunks()[Number(chunk)]);
+      else if(action==='repeat-text')session.focus();
       else if(action==='toggle'){
-        if(active(session.state)){session.stop();paint(null);}
-        else if(enhanced())session.focus(session.state.selection);
+        if(enhanced())session.focus(session.state.selection);
         else session.toggle();
       }else if(action==='replay')session.replay();
       else if(action==='next'){
