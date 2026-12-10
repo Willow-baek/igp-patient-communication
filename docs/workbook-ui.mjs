@@ -6,6 +6,7 @@ const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;',
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
 const recallModes=[['reading','English'],['hint','Blanks'],['ko','Korean'],['hidden','Hidden']];
 const iconPaths={
+  close:'M6 6l12 12M18 6 6 18',
   previous:'M14 6l-6 6 6 6',
   next:'M10 6l6 6-6 6',
   repeat:'M19 9a7 7 0 1 0 0 6M19 4v5h-5',
@@ -26,8 +27,33 @@ function displayModes(items,selected,lang){
   </div>`;
 }
 
+const guideKey='igp-shadow-guide-seen';
+const guideSteps=[
+  {image:'split',alt:'막대 2개가 선택되어 영어 문장이 두 구절로 나뉜 화면',title:'막대로 문장 나누기',text:'막대 1개는 문장 전체, 2개와 3개는 더 짧은 구절로 나눠요.'},
+  {image:'listen',alt:'눌러서 들은 영어 구절에 색이 들어간 화면',title:'영어 구절 눌러 듣기',text:'어려운 구절을 누르면 그 부분만 들려요. 입 모양이 나오면 글자색을 따라 말해요.'},
+  {image:'join',alt:'아래의 + 버튼으로 두 영어 구절을 이어 선택한 화면',title:'앞뒤 구절 붙여 말하기',text:'가운데 버튼 왼쪽 +는 앞 구절, 오른쪽 +는 뒤 구절을 붙여요. 익숙해지면 문장 전체를 말해보세요.'}
+];
+const shadowGuide=`<dialog id="shadowGuide" class="shadow-guide" aria-labelledby="shadowGuideTitle">
+  <header class="shadow-guide-header">
+    <h2 id="shadowGuideTitle">패턴 쉐도잉 사용법</h2>
+    <form method="dialog"><button class="shadow-guide-close" aria-label="사용법 닫기">${icon('close')}</button></form>
+  </header>
+  <div class="shadow-guide-window"><div class="shadow-guide-steps">
+    ${guideSteps.map(({image,alt,title,text})=>`<section class="shadow-guide-step">
+      <img src="images/shadow-guide/${image}.webp" alt="${alt}" loading="lazy">
+      <h3>${title}</h3>
+      <p>${text}</p>
+    </section>`).join('')}
+  </div></div>
+  <nav class="shadow-guide-actions" aria-label="사용법 넘기기">
+    <button data-guide-previous disabled>이전</button>
+    <span data-guide-page aria-live="polite"></span>
+    <button class="primary" data-guide-next autofocus>다음</button>
+  </nav>
+</dialog>`;
+
 export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=false}={}){
-  let patterns=null,session=null,host=null,mode='reading',level='whole',lastId,lastComplete,clock=null,words=[];
+  let patterns=null,session=null,host=null,mode='reading',level='whole',lastId,lastComplete,clock=null,words=[],guideSeen=false;
   const $=selector=>host?.querySelector(selector);
   const fieldPrefix=recall?'memo':'shadow';
   const field=name=>$(`#${fieldPrefix}${name}`);
@@ -99,14 +125,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     return `<div class="workbook-sheet${recording?' shadow-focused':recall?' shadow-recall':''}">
       ${recording?`<div class="shadow-toolbar">
         ${listeningUnits}
-        <details class="shadow-help">
-          <summary aria-label="쉐도잉 사용법"><span aria-hidden="true">?</span></summary>
-          <div class="shadow-help-text">
-            <p>막대가 많을수록 문장을 짧게 나눠요. 한 구절 문장은 통째로 들어요.</p>
-            <p>귀는 듣는 중, 입과 갈색 글자는 따라 말할 차례예요. 가운데 버튼이나 문장을 누르면 다시 들을 수 있어요.</p>
-            <p>구절은 눌러서 듣고, + 아이콘으로 앞뒤를 붙여요. 양옆 화살표로 예문을 넘겨요.</p>
-          </div>
-        </details>
+        <button class="shadow-help" data-shadow="help" aria-label="쉐도잉 사용법" aria-haspopup="dialog" aria-controls="shadowGuide"><span aria-hidden="true">?</span></button>
+        ${shadowGuide}
       </div>`:`
         ${recall?'':'<h2>듣고, 그대로 말해보세요</h2><p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>'}
         ${recall?'':displayModes(modes,mode,'ko')}`}
@@ -176,6 +196,54 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     });
   }
 
+  function openGuide(trigger){
+    const dialog=$('#shadowGuide');
+    if(!dialog||dialog.open)return;
+    session.stop();
+    paint(null);
+    const viewport=dialog.querySelector('.shadow-guide-window');
+    const slides=dialog.querySelector('.shadow-guide-steps');
+    const previous=dialog.querySelector('[data-guide-previous]');
+    const next=dialog.querySelector('[data-guide-next]');
+    const page=dialog.querySelector('[data-guide-page]');
+    let index=0,gesture=null;
+    function move(step){
+      index=Math.max(0,Math.min(step,guideSteps.length-1));
+      slides.style.setProperty('--guide-step',index);
+      previous.disabled=index===0;
+      next.textContent=index===guideSteps.length-1?'연습 시작':'다음';
+      page.textContent=`${index+1} / ${guideSteps.length}`;
+      Array.from(slides.children).forEach((slide,step)=>slide.setAttribute('aria-hidden',String(step!==index)));
+    }
+    previous.onclick=()=>move(index-1);
+    next.onclick=()=>{
+      if(index===guideSteps.length-1)dialog.close();
+      else move(index+1);
+    };
+    viewport.onpointerdown=event=>{
+      if(event.pointerType==='mouse'||!event.isPrimary)return;
+      gesture={id:event.pointerId,x:event.clientX,y:event.clientY};
+      viewport.setPointerCapture(event.pointerId);
+    };
+    viewport.onpointercancel=()=>{gesture=null;};
+    viewport.onpointerup=event=>{
+      if(gesture?.id!==event.pointerId)return;
+      const dx=event.clientX-gesture.x,dy=event.clientY-gesture.y;
+      gesture=null;
+      if(Math.abs(dx)>36&&Math.abs(dx)>Math.abs(dy))move(index+(dx<0?1:-1));
+    };
+    dialog.onkeydown=event=>{
+      if(event.key!=='ArrowLeft'&&event.key!=='ArrowRight')return;
+      event.preventDefault();
+      move(index+(event.key==='ArrowRight'?1:-1));
+    };
+    dialog.showModal();
+    move(0);
+    dialog.addEventListener('close',()=>trigger?.focus({preventScroll:true}),{once:true});
+    guideSeen=true;
+    try{localStorage.setItem(guideKey,'1');}catch{}
+  }
+
   function setJoinDisabled(action,disabled){
     const button=$(`[data-shadow="${action}"]`);
     if(disabled&&button===document.activeElement)$('[data-shadow="toggle"]').focus();
@@ -211,6 +279,11 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       if(host&&session)draw();
     },
     stop(){if(session){session.stop();paint(null);}},
+    showIntro(trigger){
+      if(guideSeen)return;
+      try{if(localStorage.getItem(guideKey)==='1'){guideSeen=true;return;}}catch{}
+      openGuide(trigger);
+    },
     handleClick(button){
       if(!host?.contains(button)||!session)return false;
       if(button.disabled)return true;
@@ -225,6 +298,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       }
       const action=button.dataset.shadow,chunk=button.dataset.shadowChunk;
       if(!action&&chunk===undefined)return false;
+      if(action==='help'){openGuide(button);return true;}
       onStart();
       if(chunk!==undefined)session.focus(chunks()[Number(chunk)]);
       else if(action==='repeat-text')session.focus();

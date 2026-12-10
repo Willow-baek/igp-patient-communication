@@ -1,6 +1,6 @@
 import {createBrowserVoice} from './shadow-voice.mjs?v=1';
 import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=5';
-import {createWorkbook} from './workbook-ui.mjs?v=13';
+import {createWorkbook} from './workbook-ui.mjs?v=14';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
 import {selectPublishedWeeks} from './week-catalog.mjs?v=2';
@@ -130,6 +130,7 @@ function showStudyView(view){
     button.tabIndex=selected?0:-1;
     document.getElementById(button.getAttribute('aria-controls')).hidden=!selected;
   });
+  if(view==='workbook')workbook.showIntro($('#workbookTab'));
 }
 function render(){
   const views=[['dialogue','대화 연습']];
