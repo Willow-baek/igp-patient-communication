@@ -2403,7 +2403,7 @@
     {
       "id": "week-05",
       "label": "Week 5",
-      "title": "Explaining Your Clinical Impression · Audio by elevenlabs.io",
+      "title": "Explaining Your Clinical Impression",
       "shortTitle": "환자에게 첫 소견 설명하기",
       "description": "검사에서 확인한 내용을 쉬운 말로 설명하고, 통증에 대한 환자의 걱정을 듣고 다음 단계를 안내하는 대화를 연습해요.",
       "scenario": "John의 허리 통증에 대해 문진과 신체검사를 마쳤습니다. 증상과 병력, 검사 결과를 바탕으로 허리 통증에 영향을 줄 수 있는 요인을 환자가 이해하기 쉬운 말로 설명합니다.",
