@@ -70,15 +70,15 @@ function exerciseMarkup(exercise, index) {
         <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li>
           <details class="exercise-cue">
             <summary><strong>${cue}</strong><span class="exercise-cue-hint">${exercise.hints[i]}</span></summary>
-            <p lang="en">${exercise.frames[i]}</p>
+            <button type="button" class="exercise-fill">
+              <span lang="en" class="exercise-frame">${exercise.frames[i]}</span>
+              <span lang="en" class="exercise-answer" hidden>${exercise.answers[i]}</span>
+              <span class="exercise-fill-action">답 채우기</span>
+            </button>
           </details>
         </li>`).join('')}</ol>
         <button type="button" class="exercise-restore" hidden>말하기 힌트 다시 보기</button>
-        <details class="exercise-disclosure">
-          <summary>예시 답안 보기</summary>
-          <ol lang="en">${exercise.answers.map(answer => `<li>${answer}</li>`).join('')}</ol>
-          <button type="button" class="exercise-retry">그림만 보고 다시 말하기</button>
-        </details>
+        <button type="button" class="exercise-retry">그림만 보고 다시 말하기</button>
       </div>
     </div>
   </article>`;
@@ -117,8 +117,12 @@ export function bindExerciseSpeaking(panel) {
     }
   });
   panel.addEventListener('click', ({target}) => {
-    const button = target.closest('.exercise-retry, .exercise-restore');
+    const button = target.closest('.exercise-fill, .exercise-retry, .exercise-restore');
     if (!button) return;
+    if (button.classList.contains('exercise-fill')) {
+      setAnswerFilled(button, button.querySelector('.exercise-answer').hidden);
+      return;
+    }
     const lesson = button.closest('.exercise-lesson');
     resetLesson(lesson, button.classList.contains('exercise-retry'));
     const heading = lesson.querySelector('h3');
@@ -127,8 +131,16 @@ export function bindExerciseSpeaking(panel) {
   });
 }
 
+function setAnswerFilled(button, filled) {
+  button.querySelector('.exercise-frame').hidden = filled;
+  button.querySelector('.exercise-answer').hidden = !filled;
+  button.querySelector('.exercise-fill-action').textContent = filled ? '빈칸으로' : '답 채우기';
+}
+
 function resetLesson(lesson, pictureOnly = false) {
+  for (const button of lesson.querySelectorAll('.exercise-fill')) setAnswerFilled(button, false);
   for (const disclosure of lesson.querySelectorAll('details[open]')) disclosure.open = false;
   lesson.querySelector('.exercise-cues').hidden = pictureOnly;
   lesson.querySelector('.exercise-restore').hidden = !pictureOnly;
+  lesson.querySelector('.exercise-retry').hidden = pictureOnly;
 }
