@@ -33,6 +33,6 @@ export function createShadowSession({patterns,speak,cancel,onChange=()=>{},getRa
     resetFocus(){selection=null;manualPlayback=false;onProgress(null);stop();},
     toggle(){if(phase==='listen'||phase==='repeat')stop();else if(phase==='complete')this.restart();else play();},
     replay(){if(phase==='complete')return;play(selection,manualPlayback);},
-    restart(){const last=items[index]?.id;clear();items=shuffledExamples(patterns,random,last);index=0;phase='idle';error='';play();},
+    restart(manual=false){const last=items[index]?.id;clear();items=shuffledExamples(patterns,random,last);index=0;phase='idle';error='';play(null,manual);},
   };
 }
