@@ -28,6 +28,10 @@
 
 Free Speaking Session 페이지 `docs/free-speaking-session.html`은 `docs/index.html`에서 생성한다. 같은 생성기가 기존 `free.html`을 검색 매개변수와 주차 주소를 보존하는 이동 페이지로 만든다. 화면을 수정한 뒤 로컬 미리보기 전 `node tools/build-free-page.mjs`를 실행한다. 배포 워크플로도 같은 명령으로 무료 페이지를 갱신하므로 두 화면을 따로 편집하지 않는다. 생성기는 입장 화면·스타일과 `free-entry.mjs`를 삽입하고 원본의 공유 앱 버전을 `data-study-app`에 보존한다.
 
+## 홈 화면에 추가
+
+iOS Safari와 Android Chrome에서 각각의 학습 페이지를 홈 화면에 추가할 수 있다. 정식 페이지는 `IGP`, 무료 페이지는 `IGP Free`를 짧은 앱 이름으로 사용한다. 두 아이콘 모두 딥그린 바탕에 IGP 글자를 사용하며 무료 아이콘에만 FREE 리본을 표시한다. iOS용 180px 아이콘은 각 HTML에, Android용 192px·512px 아이콘과 시작 주소는 별도 웹 앱 매니페스트에 연결한다.
+
 ## Week 4·5 패턴 쉐도잉
 
 전체 앱의 Week 4·5와 무료 앱의 Week 3·4에서 `대화 연습 / 패턴 쉐도잉` 두 탭을 제공한다. 기본은 대화이며 왼쪽 목록은 주차 선택만 담당한다. Week 4의 `docs/weeks.json` 원본과 기존 v7 구분을 보존한다. 두 앱은 `docs/week-04-study.json`을 추가로 읽어 대본 버전·원본 말풍선 일치를 검사하고 해당 주차의 대화를 교체한다. 설정이 없거나 낡았거나 로딩이 실패하면 6초 안에 기존 20개 말풍선으로 복귀하며 쉐도잉은 표시하지 않는다.

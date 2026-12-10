@@ -15,6 +15,8 @@ const page = source
   .replace(mainBrand, `<a class="brand" href="./${route}"><span class="mark">IGP</span><span>Free<br><b>Speaking Session</b></span></a>`)
   .replace('<title>IGP · Patient Communication</title>', '<title>IGP · Free Speaking Session</title>')
   .replace('content="IGP Patient Communication · 매주', 'content="IGP Free Speaking Session · 매주')
+  .replace('href="study.webmanifest"', 'href="free-speaking-session.webmanifest"')
+  .replace('href="images/app-icons/igp-180.png"', 'href="images/app-icons/igp-free-180.png"')
   .replace('</head>', '<link rel="stylesheet" href="free-access.css?v=1"></head>')
   .replace('<body>', `<body>${gate}`)
   .replace(/src="app\.js\?v=\d+"/, 'src="free-entry.mjs?v=1"');

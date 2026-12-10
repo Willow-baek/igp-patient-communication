@@ -132,6 +132,8 @@ test('Free Speaking Session adds its own name, link and entry check to the share
     .replace('href="./free-speaking-session.html"','href="./"')
     .replace('<span>Free<br><b>Speaking Session</b></span>','<span>Patient<br><b>Communication</b></span>')
     .replace('<title>IGP · Free Speaking Session</title>','<title>IGP · Patient Communication</title>')
+    .replace('href="free-speaking-session.webmanifest"','href="study.webmanifest"')
+    .replace('href="images/app-icons/igp-free-180.png"','href="images/app-icons/igp-180.png"')
     .replace('content="IGP Free Speaking Session · 매주','content="IGP Patient Communication · 매주')
     .replace('<link rel="stylesheet" href="free-access.css?v=1">','')
     .replace(/<section id="free-access"[\s\S]*?<\/section>/,'')
@@ -139,6 +141,32 @@ test('Free Speaking Session adds its own name, link and entry check to the share
   assert.equal(shared,main);
 });
 
+
+test('free and full study pages install with different names, entry points and launcher icons',()=>{
+  const read=path=>fs.readFileSync(new URL(`../docs/${path}`,import.meta.url));
+  const pages=[
+    ['index.html','study.webmanifest','./','igp','IGP'],
+    ['free-speaking-session.html','free-speaking-session.webmanifest','./free-speaking-session.html','igp-free','IGP Free']
+  ];
+  for(const [page,file,start,icon,shortName] of pages){
+    const html=read(page).toString();
+    const manifest=JSON.parse(read(file));
+    assert.ok(html.includes(`rel="manifest" href="${file}"`));
+    assert.ok(html.includes(`rel="apple-touch-icon" sizes="180x180" href="images/app-icons/${icon}-180.png"`));
+    assert.equal(manifest.id,`/igp-patient-communication/${start.slice(2)}`);
+    assert.equal(manifest.start_url,start);
+    assert.equal(manifest.short_name,shortName);
+    assert.equal(manifest.display,'standalone');
+    assert.deepEqual(manifest.icons.map(image=>image.src),[192,512].map(size=>`images/app-icons/${icon}-${size}.png`));
+    assert.equal(manifest.icons[1].purpose,'any maskable');
+    for(const size of [180,192,512]){
+      const png=read(`images/app-icons/${icon}-${size}.png`);
+      assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+      assert.equal(png.readUInt32BE(16),size);
+      assert.equal(png.readUInt32BE(20),size);
+    }
+  }
+});
 
 test('legacy free links forward the query and selected week to Free Speaking Session',()=>{
   const alias=fs.readFileSync(new URL('../docs/free.html',import.meta.url),'utf8');
