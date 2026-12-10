@@ -74,7 +74,7 @@ function exerciseMarkup(exercise, index) {
         <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li><strong>${cue}</strong><span>${exercise.hints[i]}</span></li>`).join('')}</ol>
         <button type="button" class="exercise-restore" hidden>말하기 힌트 다시 보기</button>
         <details class="exercise-disclosure">
-          <summary>영어 틀 보기</summary>
+          <summary>영어 패턴 보기</summary>
           <ol lang="en">${exercise.frames.map(frame => `<li>${frame}</li>`).join('')}</ol>
         </details>
         <details class="exercise-disclosure">
