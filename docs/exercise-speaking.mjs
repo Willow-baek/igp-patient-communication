@@ -56,8 +56,7 @@ const exercises = [
 ];
 
 function exerciseMarkup(exercise, index) {
-  return `<article class="exercise-lesson" id="exercise-${exercise.id}" aria-labelledby="title-${exercise.id}" ${index ? 'hidden' : ''}>
-    <h3 id="title-${exercise.id}"><span lang="en">${exercise.name}</span></h3>
+  return `<article class="exercise-lesson" id="exercise-${exercise.id}" aria-labelledby="exercise-choice-${exercise.id}" ${index ? 'hidden' : ''}>
     <div class="exercise-layout">
       <figure class="exercise-figure">
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
@@ -93,8 +92,8 @@ export function exerciseSpeakingPanel(selected) {
     <fieldset class="exercise-picker">
       <legend>연습할 운동</legend>
       <div>${exercises.map(({id, name}, index) => `<label lang="en">
-        <input type="radio" name="speaking-exercise" value="${id}" ${index ? '' : 'checked'}>
-        <span>${name}</span>
+        <input type="radio" name="speaking-exercise" value="${id}" aria-controls="exercise-${id}" ${index ? '' : 'checked'}>
+        <span id="exercise-choice-${id}">${name}</span>
       </label>`).join('')}</div>
     </fieldset>
     ${exercises.map(exerciseMarkup).join('')}

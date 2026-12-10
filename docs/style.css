@@ -143,17 +143,16 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-view h2{font-size:23px;margin-bottom:6px}
 .exercise-intro,.exercise-source{color:var(--muted)}
 .exercise-intro{margin-bottom:14px}
-.exercise-picker{border:0;margin:16px 0 18px;padding:0;min-width:0}
+.exercise-picker{border:0;margin:16px 0 -1px;padding:0;min-width:0}
 .exercise-picker legend{font-size:14px;font-weight:700;margin-bottom:8px;padding:0}
 .exercise-picker > div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .exercise-picker label{position:relative;display:grid}
 .exercise-picker input{position:absolute;width:1px;height:1px;opacity:0}
-.exercise-picker label span{display:grid;place-items:center;min-height:44px;text-align:center;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:14px;cursor:pointer}
+.exercise-picker label span{display:grid;place-items:center;min-height:44px;text-align:center;padding:6px;border:1px solid var(--line);border-radius:8px 8px 0 0;background:var(--paper);font-size:14px;line-height:1.25;cursor:pointer}
 .exercise-picker label:hover span{border-color:var(--accent)}
-.exercise-picker input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
+.exercise-picker input:checked + span{position:relative;background:var(--surface);border-bottom-color:var(--surface);box-shadow:inset 0 3px var(--accent);color:var(--accent);font-weight:750}
 .exercise-picker input:focus-visible + span,.exercise-disclosure summary:focus-visible,.exercise-cue summary:focus-visible{outline:3px solid #b47131;outline-offset:3px}
-.exercise-lesson{border-top:1px solid var(--line);padding-top:15px}
-.exercise-lesson h3{margin-bottom:12px;font-size:20px;scroll-margin-top:32px}
+.exercise-lesson{background:var(--surface);border:1px solid var(--line);border-radius:0 0 10px 10px;padding:clamp(12px,2vw,20px)}
 .exercise-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
 .exercise-figure{margin:0;background:var(--surface);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
 .exercise-figure img{display:block;width:100%;height:auto;aspect-ratio:800/420;object-fit:contain;background:#ecf2eb}
@@ -192,7 +191,8 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 }
 @media(max-width:440px){
  .exercise-view h2{font-size:20px}
- .exercise-picker > div{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .exercise-picker > div{gap:3px}
+ .exercise-picker label span{font-size:12px;padding:5px 3px}
 }
 
 .shadow-levels{display:flex;width:fit-content;max-width:100%;margin:0 0 12px;border:1px solid var(--line);border-radius:9px;padding:2px}
