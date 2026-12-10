@@ -195,9 +195,9 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
  .exercise-picker label span{font-size:12px;padding:5px 3px}
 }
 
-.shadow-levels{display:flex;width:fit-content;max-width:100%;margin:0 0 12px;border:1px solid var(--line);border-radius:9px;padding:2px}
+.shadow-levels{display:flex;width:fit-content;max-width:100%;margin:0;border:1px solid var(--line);border-radius:9px;padding:2px}
 .shadow-levels[hidden],.shadow-joins[hidden]{display:none}
-.shadow-levels button{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:4px 11px;border-color:transparent;background:transparent;font-size:12px;white-space:nowrap}
+.shadow-levels button{display:grid;place-items:center;min-width:48px;min-height:44px;padding:4px 10px;border-color:transparent;background:transparent}
 .shadow-levels button[aria-pressed=true]{background:#e0ebe3;color:#1a493a;font-weight:750}
 .shadow-word{position:relative;display:inline-block;white-space:nowrap}
 .shadow-word::after{content:attr(data-word) / "";position:absolute;inset:0;color:#137651;clip-path:inset(0 calc(100% - var(--spoken,0%)) 0 0);pointer-events:none}
@@ -216,3 +216,18 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .workbook-sheet .shadow-navigation .primary{width:52px;min-height:52px}
 .shadow-navigation .shadow-arrow{background:transparent}
 .shadow-focused .shadow-explanation{margin-top:20px}
+.workbook-sheet.shadow-focused{max-width:1100px;container-type:inline-size}
+.shadow-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.shadow-help{position:relative;margin-inline-start:auto}
+.shadow-help summary{display:grid;place-items:center;width:44px;min-height:44px;cursor:pointer;list-style:none}
+.shadow-help summary::-webkit-details-marker{display:none}
+.shadow-help summary span{display:grid;place-items:center;width:27px;height:27px;border:1px solid #82958d;border-radius:50%;font-size:14px;font-weight:700;color:var(--muted)}
+.shadow-help[open] summary span,.shadow-help summary:hover span{background:#e0ebe3;color:var(--ink)}
+.shadow-help-text{position:absolute;z-index:2;inset-inline-end:0;width:min(285px,calc(100vw - 40px));padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:13px;line-height:1.65}
+.shadow-help-text p{margin:0}
+.shadow-help-text p+p{margin-top:7px}
+.shadow-focused .shadow-status:empty{margin:0 0 12px}
+@media(min-width:761px){
+ .shadow-focused .shadow-english{font-size:clamp(17px,2.25cqi,25px)}
+ .workbook-sheet.shadow-focused .shadow-chunk{margin-inline-end:1px;padding-inline:6px}
+}

@@ -57,10 +57,12 @@
           "after": ".",
           "chunks": {
             "basic": [
-              "I'd like to explain what I think might be going on with your back."
+              "I'd like to explain what I think",
+              "might be going on with your back."
             ],
             "fine": [
-              "I'd like to explain what I think",
+              "I'd like to explain",
+              "what I think",
               "might be going on with your back."
             ]
           },
@@ -86,6 +88,11 @@
             ],
             "cuts": [
               {
+                "word": 4,
+                "leftEnd": 0.971,
+                "rightStart": 0.951
+              },
+              {
                 "word": 7,
                 "leftEnd": 1.375,
                 "rightStart": 1.345
@@ -101,10 +108,12 @@
           "after": ".",
           "chunks": {
             "basic": [
-              "I'd like to explain what I found during today's assessment."
+              "I'd like to explain what I found",
+              "during today's assessment."
             ],
             "fine": [
-              "I'd like to explain what I found",
+              "I'd like to explain",
+              "what I found",
               "during today's assessment."
             ]
           },
@@ -125,6 +134,11 @@
               [5.45, 5.77]
             ],
             "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 4.047,
+                "rightStart": 4.019
+              },
               {
                 "word": 7,
                 "leftEnd": 4.581,
@@ -349,7 +363,8 @@
               "something is damaged."
             ],
             "fine": [
-              "Pain doesn't always mean",
+              "Pain",
+              "doesn't always mean",
               "something is damaged."
             ]
           },
@@ -367,6 +382,11 @@
               [22.65, 22.97]
             ],
             "cuts": [
+              {
+                "word": 1,
+                "leftEnd": 21.278,
+                "rightStart": 21.284
+              },
               {
                 "word": 4,
                 "leftEnd": 22.188,
@@ -411,11 +431,13 @@
           "after": ".",
           "chunks": {
             "basic": [
-              "A high price doesn't always mean good quality."
+              "A high price",
+              "doesn't always mean good quality."
             ],
             "fine": [
               "A high price",
-              "doesn't always mean good quality."
+              "doesn't always",
+              "mean good quality."
             ]
           },
           "recording": {
@@ -437,6 +459,11 @@
                 "word": 3,
                 "leftEnd": 26.504,
                 "rightStart": 26.467
+              },
+              {
+                "word": 5,
+                "leftEnd": 27.081,
+                "rightStart": 27.073
               }
             ]
           }

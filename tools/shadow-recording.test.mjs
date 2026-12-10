@@ -69,7 +69,8 @@ test('each visible level subdivides the previous one and the reported sentence h
   const items=data.patterns.flatMap(pattern=>pattern.exercises);
   for(const item of items){
     const options=shadowLevelOptions(item);
-    assert.equal(options[0].id,'whole');
+    const oneBreath=['1-3','3-2'].includes(item.id);
+    assert.deepEqual(options.map(option=>option.count),oneBreath?[1]:[1,2,3],item.id);
     let previousEnds=[];
     for(const option of options.slice(1)){
       const ends=practiceChunks(item,option.id).slice(0,-1).map(chunk=>chunk.last);

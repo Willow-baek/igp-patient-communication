@@ -85,10 +85,20 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
     const translation=`<p id="shadowKorean" class="shadow-korean">${esc(state.item.ko)}</p>`;
     const available=recording?levels():[];
     const listeningUnits=available.length>1?`<div class="shadow-levels" role="group" aria-label="듣기 단위">
-      ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}">${segmentIcon(count)}${label}</button>`).join('')}
+      ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}" aria-label="${label}" title="${label}">${segmentIcon(count)}</button>`).join('')}
     </div>`:'';
     return `<div class="workbook-sheet${recording?' shadow-focused':''}">
-      ${recording?listeningUnits:`
+      ${recording?`<div class="shadow-toolbar">
+        ${listeningUnits}
+        <details class="shadow-help">
+          <summary aria-label="쉐도잉 사용법"><span aria-hidden="true">?</span></summary>
+          <div class="shadow-help-text">
+            <p>막대가 많을수록 문장을 짧게 나눠요. 한 호흡 문장은 통째로 들어요.</p>
+            <p>구절을 누르면 그 부분만 들려요. 아래의 + 버튼으로 앞뒤 구절을 붙일 수 있어요.</p>
+            <p>가운데 화살표로 다시 듣고, 양옆 화살표로 예문을 넘겨요.</p>
+          </div>
+        </details>
+      </div>`:`
         <h2>듣고, 그대로 말해보세요</h2>
         <p class="workbook-instruction">음성을 들은 뒤 문장 전체를 따라 말해 보세요.<br>예문은 무작위 순서로 이어집니다.</p>
         <div class="shadow-modes" role="group" aria-label="문장 표시 방식">${options(modes,'mode',mode)}</div>`}
@@ -130,7 +140,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice}={}){
     }
     if(complete)return;
     const running=active(state),part=state.selection;
-    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?'이제 따라 말해보세요.':split()?'듣고 싶은 구간을 눌러보세요.':enhanced()?'':'시작을 누르면 이 예문부터 들려드려요.');
+    const status=state.error||(state.phase==='listen'?(enhanced()?'듣는 중':'듣는 중이에요.'):state.phase==='repeat'?`이제 따라 말해보세요. ${state.remaining}초`:state.phase==='focus'?'이제 따라 말해보세요.':enhanced()?'':'시작을 누르면 이 예문부터 들려드려요.');
     if($('#shadowStatus').textContent!==status)$('#shadowStatus').textContent=status;
     const toggle=$('[data-shadow="toggle"]');
     if(enhanced()){
