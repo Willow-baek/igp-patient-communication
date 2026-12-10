@@ -24,7 +24,6 @@ const exercises = [
     id: 'glute-bridge',
     name: 'Glute Bridge',
     korean: '브릿지',
-    pose: ['엉덩이를 바닥에 둔 자세', '엉덩이를 들어 올린 자세'],
     alt: '무릎을 굽혀 누운 자세에서 두 발바닥을 바닥에 붙인 채 엉덩이를 들어 올립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your feet ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['브릿지', '발바닥을 바닥에 붙인 채 / 엉덩이를 들어 올리기', '엉덩이 근육'],
@@ -35,7 +34,6 @@ const exercises = [
     image: 'heel-raise-supported',
     name: 'Heel Raise',
     korean: '뒤꿈치 들기',
-    pose: ['뒤꿈치를 든 자세', '뒤꿈치를 내린 자세'],
     alt: '벽에 손끝을 가볍게 댄 채 무릎을 펴고, 들었던 뒤꿈치를 바닥으로 내립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your knees ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['뒤꿈치 들기', '무릎을 편 채 / 뒤꿈치를 천천히 내리기', '종아리 근육'],
@@ -45,7 +43,6 @@ const exercises = [
     id: 'forward-lunge',
     name: 'Forward Lunge',
     korean: '앞으로 내딛는 런지',
-    pose: ['한 발을 내디딘 자세', '양쪽 무릎을 굽힌 자세'],
     alt: '한 발을 앞으로 두고 선 자세에서 가슴을 세운 채 양쪽 무릎을 굽힙니다.',
     frames: ['Let’s try a ___ together.', 'Keep your chest ___ as you ___.', 'Can you feel the muscles ___ working?'],
     hints: ['앞으로 내딛는 런지', '가슴을 세운 채 / 양쪽 무릎 굽히기', '허벅지 앞쪽'],
@@ -55,7 +52,6 @@ const exercises = [
     id: 'push-up',
     name: 'Push-up',
     korean: '푸쉬업',
-    pose: ['팔을 편 자세', '가슴을 내린 자세'],
     alt: '손과 발끝을 바닥에 대고 몸을 일직선으로 유지하며 가슴을 바닥 쪽으로 내립니다.',
     frames: ['Let’s try a ___ together.', 'Keep your body ___ as you ___.', 'Can you feel your ___ working?'],
     hints: ['푸쉬업', '몸을 일직선으로 유지하기 / 가슴을 바닥 쪽으로 내리기', '가슴 근육'],
@@ -69,7 +65,6 @@ function exerciseMarkup(exercise, index) {
     <div class="exercise-layout">
       <figure class="exercise-figure">
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
-        <figcaption><span>${exercise.pose[0]}</span><span class="exercise-arrow" aria-hidden="true">→</span><span>${exercise.pose[1]}</span></figcaption>
       </figure>
       <div class="exercise-speaking">
         <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li><strong>${cue}</strong><span>${exercise.hints[i]}</span></li>`).join('')}</ol>

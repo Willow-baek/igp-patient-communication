@@ -158,8 +158,6 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
 .exercise-figure{margin:0;background:var(--surface);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
 .exercise-figure img{display:block;width:100%;height:auto;aspect-ratio:800/420;object-fit:contain;background:#ecf2eb}
-.exercise-figure figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;text-align:center;font-size:13px;padding:7px 5px;gap:6px;color:var(--muted)}
-.exercise-arrow{color:var(--accent);font-weight:700}
 .exercise-cues{margin:0 0 10px;padding-left:24px}
 .exercise-cues li{padding-left:4px;padding-bottom:7px}
 .exercise-cues li::marker{font-weight:700;color:var(--accent)}
