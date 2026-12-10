@@ -67,12 +67,13 @@ function exerciseMarkup(exercise, index) {
         <img src="images/week-07/${exercise.image ?? exercise.id}.webp" alt="${exercise.alt}" width="800" height="420" loading="lazy">
       </figure>
       <div class="exercise-speaking">
-        <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li><strong>${cue}</strong><span>${exercise.hints[i]}</span></li>`).join('')}</ol>
+        <ol class="exercise-cues">${patterns.map(({cue}, i) => `<li>
+          <details class="exercise-cue">
+            <summary><strong>${cue}</strong><span class="exercise-cue-hint">${exercise.hints[i]}</span></summary>
+            <p lang="en">${exercise.frames[i]}</p>
+          </details>
+        </li>`).join('')}</ol>
         <button type="button" class="exercise-restore" hidden>말하기 힌트 다시 보기</button>
-        <details class="exercise-disclosure">
-          <summary>영어 패턴 보기</summary>
-          <ol lang="en">${exercise.frames.map(frame => `<li>${frame}</li>`).join('')}</ol>
-        </details>
         <details class="exercise-disclosure">
           <summary>예시 답안 보기</summary>
           <ol lang="en">${exercise.answers.map(answer => `<li>${answer}</li>`).join('')}</ol>

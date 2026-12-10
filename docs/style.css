@@ -151,7 +151,7 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-picker label span{display:grid;place-items:center;min-height:44px;text-align:center;padding:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:14px;cursor:pointer}
 .exercise-picker label:hover span{border-color:var(--accent)}
 .exercise-picker input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--surface);font-weight:700}
-.exercise-picker input:focus-visible + span,.exercise-disclosure summary:focus-visible{outline:3px solid #b47131;outline-offset:3px}
+.exercise-picker input:focus-visible + span,.exercise-disclosure summary:focus-visible,.exercise-cue summary:focus-visible{outline:3px solid #b47131;outline-offset:3px}
 .exercise-lesson{border-top:1px solid var(--line);padding-top:15px}
 .exercise-lesson h3{margin-bottom:12px;font-size:20px;scroll-margin-top:32px}
 .exercise-lesson h3 span + span{margin-left:5px;font-size:14px;font-weight:500;color:var(--muted)}
@@ -161,7 +161,13 @@ button.bubble{-webkit-touch-callout:none;-webkit-user-select:none;user-select:no
 .exercise-cues{margin:0 0 10px;padding-left:24px}
 .exercise-cues li{padding-left:4px;padding-bottom:7px}
 .exercise-cues li::marker{font-weight:700;color:var(--accent)}
-.exercise-cues span{display:block;font-size:14px;color:var(--muted)}
+.exercise-cue summary{position:relative;display:block;min-height:44px;padding-right:24px;cursor:pointer}
+.exercise-cue summary::-webkit-details-marker{display:none}
+.exercise-cue summary::after{content:"";position:absolute;right:7px;top:8px;width:7px;height:7px;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.exercise-cue[open] summary::after{transform:rotate(225deg)}
+.exercise-cue summary:hover strong{color:var(--accent)}
+.exercise-cue-hint{display:block;font-size:14px;color:var(--muted)}
+.exercise-cue p{margin:4px 0 6px;padding:8px 10px;background:var(--surface);border-radius:6px}
 .exercise-disclosure{border-block-start:1px solid var(--line)}
 .exercise-disclosure summary{min-height:44px;padding:9px 3px;font-weight:700;cursor:pointer;color:var(--accent)}
 .exercise-disclosure ol{padding-left:24px;margin:0 0 12px}
