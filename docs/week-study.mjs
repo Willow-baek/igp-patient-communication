@@ -14,10 +14,10 @@ export function phraseRanges(text,phrases){
   return ranges;
 }
 function validPatterns(patterns,count){
-  if(!Array.isArray(patterns)||patterns.length!==count)return false;
+  if(!Array.isArray(patterns)||!patterns.length||(count!==undefined&&patterns.length!==count))return false;
   const ids=new Set();
   for(const p of patterns){
-    if(!p?.id||!p.title||!p.meaning||!p.explanation||!Array.isArray(p.emphasis)||p.emphasis.some(phrase=>typeof phrase!=='string'||!phrase.trim())||!Array.isArray(p.exercises)||p.exercises.length!==3)return false;
+    if(!p?.id||!p.title||!p.meaning||!p.explanation||!Array.isArray(p.emphasis)||p.emphasis.some(phrase=>typeof phrase!=='string'||!phrase.trim())||!Array.isArray(p.exercises)||!p.exercises.length||(count!==undefined&&p.exercises.length!==3))return false;
     for(const q of p.exercises){
       if(!q?.id||ids.has(q.id)||typeof q.ko!=='string'||typeof q.before!=='string'||typeof q.after!=='string'||typeof q.answer!=='string'||!q.answer.trim())return false;
       ids.add(q.id);
@@ -26,10 +26,12 @@ function validPatterns(patterns,count){
   return true;
 }
 function hasShadowRecording(data){
+  const isAudioPath=url=>typeof url==='string'&&url.startsWith('./audio/')&&!url.includes('..');
   const exercises=data.patterns.flatMap(pattern=>pattern.exercises);
-  return typeof data.recordingUrl==='string'&&data.recordingUrl.startsWith('./audio/')&&exercises.every(item=>{
+  return isAudioPath(data.recordingUrl)&&exercises.every(item=>{
     const text=item.before+item.answer+item.after;
     const recording=item.recording;
+    if(recording?.url!==undefined&&!isAudioPath(recording.url))return false;
     if(!recording||recording.text!==text||!Number.isFinite(recording.start)||!Number.isFinite(recording.end)||recording.start<0||recording.start>=recording.end)return false;
     if(!Array.isArray(recording.words)||recording.words.length!==text.split(/\s+/).length)return false;
     const validWords=recording.words.every((pair,index)=>Array.isArray(pair)&&pair.length===2&&pair.every(Number.isFinite)&&pair[0]>=recording.start&&pair[1]<=recording.end&&pair[0]<pair[1]&&(index===0||pair[0]>=recording.words[index-1][1]));
@@ -59,6 +61,16 @@ function hasShadowRecording(data){
 export function installWeekStudy(weeks,data){
   const base=weeks.find(w=>w.id===data?.weekId);
   if(!base||data.baseScriptRevision!==base.scriptRevision)return weeks;
+  if(base.patternStudy===true){
+    if(!validPatterns(data.patterns)||!hasShadowRecording(data))return weeks;
+    const validBlanks=data.patterns.every(pattern=>pattern.exercises.every(item=>{
+      const text=item.before+item.answer+item.after;
+      return Array.isArray(item.blanks)&&item.blanks.every(blank=>typeof blank==='string'&&blank.trim())&&
+        phraseRanges(text,item.blanks).length===item.blanks.length;
+    }));
+    if(!validBlanks)return weeks;
+    return weeks.map(week=>week===base?{...week,study:{patterns:data.patterns,recordingUrl:data.recordingUrl}}:week);
+  }
   if(base.id==='week-05'){
     if(!validPatterns(data.patterns,4)||!Array.isArray(data.highlights)||!data.highlights.length)return weeks;
     const highlights=new Map();

@@ -1,6 +1,6 @@
-import {patternMarkup,phraseRanges} from './week-study.mjs?v=5';
+import {patternMarkup,phraseRanges} from './week-study.mjs?v=6';
 import {createShadowSession} from './shadow-session.mjs?v=3';
-import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=4';
+import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=5';
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
@@ -87,8 +87,10 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const timings=item?.recording?.words;
     if(!timings)return;
     words.forEach((word,index)=>{
-      const selected=!selection||(index>=selection.first&&index<=selection.last);
-      const fill=time!==null&&selected?wordFill(timings[index],time):0;
+      const first=Number(word.dataset.first??index);
+      const last=Number(word.dataset.last??first);
+      const selected=!selection||(first>=selection.first&&last<=selection.last);
+      const fill=time!==null&&selected?wordFill([timings[first][0],timings[last][1]],time):0;
       const progress=recall&&reducedMotion.matches?Math.floor(fill):fill;
       word.style.setProperty('--spoken',`${progress*100}%`);
     });
@@ -99,7 +101,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     if(!item)return;
     const english=field('English');
     if(!enhanced()){
-      english.hidden=mode==='ko'||mode==='hidden';
+      english.hidden=mode==='ko'||mode==='hidden'||(recall&&mode==='hint'&&item.blanks?.length===0);
       field('Korean').hidden=mode==='hidden'||(recall&&mode==='reading');
       if(recall)english.parentElement.dataset.recallMode=mode;
       field('Concealed').hidden=mode!=='hidden';
@@ -108,15 +110,28 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     words=[];
     if(item.recording){
       const tokens=Array.from(item.en.matchAll(/\S+/g));
+      const blanks=recall&&mode==='hint'&&item.blanks?phraseRanges(item.en,item.blanks):null;
       let hintWord=0;
-      const markup=(first,last)=>tokens.slice(first,last+1).map(([token],offset)=>{
-        const index=tokens[first+offset].index;
-        const bold=ranges.some(({start,end})=>index>=start&&index<end);
-        const masked=recall&&mode==='hint'&&bold&&hintWord++%2===1;
-        const text=masked?'____':esc(token);
-        const appearance=masked?' shadow-mask':bold?' pattern-frame':'';
-        return `<span class="shadow-word${appearance}" data-word="${text}"${masked?' aria-label="가려진 표현"':''}>${text}</span>`;
-      }).join(' ');
+      const markup=(first,last)=>{
+        const parts=[];
+        for(let i=first;i<=last;i++){
+          const [token]=tokens[i],index=tokens[i].index;
+          const blank=blanks?.find(({start,end})=>index>=start&&index<end);
+          if(blank){
+            const start=i;
+            while(i<last&&tokens[i+1].index<blank.end)i++;
+            const suffix=item.en.slice(blank.end,tokens[i].index+tokens[i][0].length);
+            parts.push(`<span class="shadow-word shadow-mask" data-first="${start}" data-last="${i}" data-word="____" aria-label="가려진 표현">____</span>${esc(suffix)}`);
+            continue;
+          }
+          const bold=ranges.some(({start,end})=>index>=start&&index<end);
+          const masked=!blanks&&recall&&mode==='hint'&&bold&&hintWord++%2===1;
+          const text=masked?'____':esc(token);
+          const appearance=masked?' shadow-mask':bold?' pattern-frame':'';
+          parts.push(`<span class="shadow-word${appearance}" data-word="${text}"${blanks?` data-first="${i}"`:''}${masked?' aria-label="가려진 표현"':''}>${text}</span>`);
+        }
+        return parts.join(' ');
+      };
       if(recall)english.innerHTML=english.hidden?'':markup(0,tokens.length-1);
       else english.innerHTML=split()?chunks().map(({first,last},index)=>`<button class="shadow-chunk" data-shadow-chunk="${index}" aria-pressed="false">${markup(first,last)}</button>`).join(' '):`<button class="shadow-whole" data-shadow="repeat-text">${markup(0,tokens.length-1)}</button>`;
       words=Array.from(english.querySelectorAll('.shadow-word'));

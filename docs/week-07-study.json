@@ -1,0 +1,1014 @@
+{
+  "weekId": "week-07",
+  "baseScriptRevision": "2026-12-07-confirmed-week-07-day-02",
+  "recordingUrl": "./audio/week-07/shadow-rachel-v1/examples.mp3",
+  "patterns": [
+    {
+      "id": "try-together",
+      "title": "Let’s try a ___ together.",
+      "meaning": "운동을 함께 시작하기",
+      "explanation": "빈칸에 함께 해 볼 운동 이름을 넣어요.",
+      "emphasis": [
+        "Let's try a",
+        "together"
+      ],
+      "exercises": [
+        {
+          "id": "try-together-1",
+          "before": "",
+          "answer": "Let's try a squat together.",
+          "after": "",
+          "ko": "우리 같이 스쿼트를 한번 해볼게요.",
+          "blanks": [
+            "squat"
+          ],
+          "chunks": {
+            "basic": [
+              "Let's try a squat together."
+            ],
+            "fine": [
+              "Let's try a squat together."
+            ]
+          },
+          "recording": {
+            "text": "Let's try a squat together.",
+            "start": 0,
+            "end": 1.4,
+            "words": [
+              [
+                0.0,
+                0.34
+              ],
+              [
+                0.34,
+                0.5
+              ],
+              [
+                0.5,
+                0.6
+              ],
+              [
+                0.6,
+                0.76
+              ],
+              [
+                0.76,
+                1.14
+              ]
+            ],
+            "cuts": []
+          }
+        },
+        {
+          "id": "try-together-2",
+          "before": "",
+          "answer": "Let's try a glute bridge together.",
+          "after": "",
+          "ko": "우리 같이 브릿지를 한번 해볼게요.",
+          "blanks": [
+            "glute bridge"
+          ],
+          "chunks": {
+            "basic": [
+              "Let's try a glute bridge together."
+            ],
+            "fine": [
+              "Let's try a glute bridge together."
+            ]
+          },
+          "recording": {
+            "text": "Let's try a glute bridge together.",
+            "start": 1.63,
+            "end": 3.42,
+            "words": [
+              [
+                1.76,
+                1.92
+              ],
+              [
+                1.92,
+                2.12
+              ],
+              [
+                2.12,
+                2.32
+              ],
+              [
+                2.32,
+                2.48
+              ],
+              [
+                2.48,
+                2.7
+              ],
+              [
+                2.7,
+                3.16
+              ]
+            ],
+            "cuts": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "keep-as-you",
+      "title": "Keep ___ as you ___.",
+      "meaning": "동작 중 유지할 자세 알려주기",
+      "explanation": "첫 빈칸은 유지할 자세, 두 번째 빈칸은 그 자세로 할 동작이에요.",
+      "emphasis": [
+        "Keep",
+        "as you"
+      ],
+      "exercises": [
+        {
+          "id": "keep-as-you-1",
+          "before": "",
+          "answer": "Keep your chest up and your heels on the floor as you lower yourself down.",
+          "after": "",
+          "ko": "몸을 낮추는 동안 가슴을 펴고 발뒤꿈치는 바닥에 붙여 두세요.",
+          "blanks": [
+            "your chest up and your heels on the floor",
+            "lower yourself down"
+          ],
+          "chunks": {
+            "basic": [
+              "Keep your chest up and your heels on the floor",
+              "as you lower yourself down."
+            ],
+            "fine": [
+              "Keep your chest up",
+              "and your heels on the floor",
+              "as you lower yourself down."
+            ]
+          },
+          "recording": {
+            "text": "Keep your chest up and your heels on the floor as you lower yourself down.",
+            "start": 0,
+            "end": 3.6,
+            "words": [
+              [
+                0.0,
+                0.24
+              ],
+              [
+                0.24,
+                0.42
+              ],
+              [
+                0.42,
+                0.64
+              ],
+              [
+                0.64,
+                0.86
+              ],
+              [
+                0.86,
+                1.04
+              ],
+              [
+                1.04,
+                1.16
+              ],
+              [
+                1.16,
+                1.42
+              ],
+              [
+                1.42,
+                1.6
+              ],
+              [
+                1.6,
+                1.72
+              ],
+              [
+                1.72,
+                1.96
+              ],
+              [
+                1.96,
+                2.2
+              ],
+              [
+                2.2,
+                2.34
+              ],
+              [
+                2.34,
+                2.52
+              ],
+              [
+                2.52,
+                2.9
+              ],
+              [
+                2.9,
+                3.24
+              ]
+            ],
+            "url": "./audio/week-07/practice-2026-12-07-v1/w7-line-07/female/full.m4a",
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 0.876,
+                "rightStart": 0.876
+              },
+              {
+                "word": 10,
+                "leftEnd": 2.058,
+                "rightStart": 2.058
+              }
+            ]
+          }
+        },
+        {
+          "id": "keep-as-you-2",
+          "before": "",
+          "answer": "Keep your knees straight as you slowly lower your heels.",
+          "after": "",
+          "ko": "뒤꿈치를 천천히 내리는 동안 무릎을 쭉 펴 주세요.",
+          "blanks": [
+            "your knees straight",
+            "slowly lower your heels"
+          ],
+          "chunks": {
+            "basic": [
+              "Keep your knees straight",
+              "as you slowly lower your heels."
+            ],
+            "fine": [
+              "Keep your knees straight",
+              "as you slowly lower your heels."
+            ]
+          },
+          "recording": {
+            "text": "Keep your knees straight as you slowly lower your heels.",
+            "start": 3.63,
+            "end": 6.34,
+            "words": [
+              [
+                3.76,
+                3.88
+              ],
+              [
+                3.88,
+                4.06
+              ],
+              [
+                4.06,
+                4.24
+              ],
+              [
+                4.24,
+                4.54
+              ],
+              [
+                4.54,
+                4.74
+              ],
+              [
+                4.74,
+                4.9
+              ],
+              [
+                4.9,
+                5.18
+              ],
+              [
+                5.18,
+                5.48
+              ],
+              [
+                5.48,
+                5.72
+              ],
+              [
+                5.72,
+                6.08
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 4.616,
+                "rightStart": 4.616
+              }
+            ]
+          }
+        },
+        {
+          "id": "keep-as-you-3",
+          "before": "",
+          "answer": "Keep your feet flat on the floor as you lift your hips.",
+          "after": "",
+          "ko": "엉덩이를 들어 올리는 동안 발바닥을 바닥에 붙여 주세요.",
+          "blanks": [
+            "your feet flat on the floor",
+            "lift your hips"
+          ],
+          "chunks": {
+            "basic": [
+              "Keep your feet flat on the floor",
+              "as you lift your hips."
+            ],
+            "fine": [
+              "Keep your feet flat",
+              "on the floor",
+              "as you lift your hips."
+            ]
+          },
+          "recording": {
+            "text": "Keep your feet flat on the floor as you lift your hips.",
+            "start": 6.61,
+            "end": 9.58,
+            "words": [
+              [
+                6.74,
+                6.88
+              ],
+              [
+                6.88,
+                7.06
+              ],
+              [
+                7.06,
+                7.24
+              ],
+              [
+                7.24,
+                7.52
+              ],
+              [
+                7.52,
+                7.68
+              ],
+              [
+                7.68,
+                7.82
+              ],
+              [
+                7.82,
+                8.1
+              ],
+              [
+                8.1,
+                8.42
+              ],
+              [
+                8.42,
+                8.58
+              ],
+              [
+                8.58,
+                8.74
+              ],
+              [
+                8.74,
+                8.92
+              ],
+              [
+                8.92,
+                9.32
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 7.552,
+                "rightStart": 7.552
+              },
+              {
+                "word": 7,
+                "leftEnd": 8.2,
+                "rightStart": 8.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "feel-working",
+      "title": "Can you feel your ___ working?",
+      "meaning": "어느 근육이 쓰이는지 확인하기",
+      "explanation": "환자가 힘이 들어가는 부위를 느끼는지 물을 때 써요.",
+      "emphasis": [
+        "Can you feel your",
+        "working"
+      ],
+      "exercises": [
+        {
+          "id": "feel-working-1",
+          "before": "",
+          "answer": "Can you feel your thigh muscles working?",
+          "after": "",
+          "ko": "허벅지 근육에 힘이 들어가는 게 느껴지세요?",
+          "blanks": [
+            "thigh muscles"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you feel your thigh muscles working?"
+            ],
+            "fine": [
+              "Can you feel your thigh muscles working?"
+            ]
+          },
+          "recording": {
+            "text": "Can you feel your thigh muscles working?",
+            "start": 9.97,
+            "end": 11.88,
+            "words": [
+              [
+                10.1,
+                10.18
+              ],
+              [
+                10.18,
+                10.32
+              ],
+              [
+                10.32,
+                10.5
+              ],
+              [
+                10.5,
+                10.68
+              ],
+              [
+                10.68,
+                10.9
+              ],
+              [
+                10.9,
+                11.2
+              ],
+              [
+                11.2,
+                11.62
+              ]
+            ],
+            "cuts": []
+          }
+        },
+        {
+          "id": "feel-working-2",
+          "before": "",
+          "answer": "Can you feel your calf muscles working?",
+          "after": "",
+          "ko": "종아리 근육에 힘이 들어가는 게 느껴지세요?",
+          "blanks": [
+            "calf muscles"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you feel your calf muscles working?"
+            ],
+            "fine": [
+              "Can you feel your calf muscles working?"
+            ]
+          },
+          "recording": {
+            "text": "Can you feel your calf muscles working?",
+            "start": 12.13,
+            "end": 14.14,
+            "words": [
+              [
+                12.26,
+                12.34
+              ],
+              [
+                12.34,
+                12.48
+              ],
+              [
+                12.48,
+                12.66
+              ],
+              [
+                12.66,
+                12.84
+              ],
+              [
+                12.84,
+                13.08
+              ],
+              [
+                13.08,
+                13.42
+              ],
+              [
+                13.42,
+                13.88
+              ]
+            ],
+            "cuts": []
+          }
+        },
+        {
+          "id": "feel-working-3",
+          "before": "",
+          "answer": "Can you feel your glutes working?",
+          "after": "",
+          "ko": "엉덩이 근육에 힘이 들어가는 게 느껴지세요?",
+          "blanks": [
+            "glutes"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you feel your glutes working?"
+            ],
+            "fine": [
+              "Can you feel your glutes working?"
+            ]
+          },
+          "recording": {
+            "text": "Can you feel your glutes working?",
+            "start": 14.83,
+            "end": 16.54,
+            "words": [
+              [
+                14.96,
+                15.06
+              ],
+              [
+                15.06,
+                15.2
+              ],
+              [
+                15.2,
+                15.36
+              ],
+              [
+                15.36,
+                15.54
+              ],
+              [
+                15.54,
+                15.84
+              ],
+              [
+                15.84,
+                16.28
+              ]
+            ],
+            "cuts": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "as-if",
+      "title": "___ as if you’re going to ___.",
+      "meaning": "익숙한 움직임에 빗대어 설명하기",
+      "explanation": "첫 빈칸은 실제 할 동작, 두 번째 빈칸은 그 동작과 비슷한 익숙한 행동이에요.",
+      "emphasis": [
+        "as if you're going to"
+      ],
+      "exercises": [
+        {
+          "id": "as-if-1",
+          "before": "",
+          "answer": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+          "after": "",
+          "ko": "그다음 의자에 앉으려는 것처럼 무릎을 굽히고 엉덩이를 뒤로 빼세요.",
+          "blanks": [
+            "Then bend your knees and push your hips back",
+            "sit on a chair"
+          ],
+          "chunks": {
+            "basic": [
+              "Then bend your knees and push your hips back,",
+              "as if you're going to sit on a chair."
+            ],
+            "fine": [
+              "Then bend your knees",
+              "and push your hips back,",
+              "as if you're going to sit on a chair."
+            ]
+          },
+          "recording": {
+            "text": "Then bend your knees and push your hips back, as if you're going to sit on a chair.",
+            "start": 0,
+            "end": 4.59,
+            "words": [
+              [
+                0.0,
+                0.32
+              ],
+              [
+                0.32,
+                0.6
+              ],
+              [
+                0.6,
+                0.78
+              ],
+              [
+                0.78,
+                1.02
+              ],
+              [
+                1.02,
+                1.34
+              ],
+              [
+                1.34,
+                1.52
+              ],
+              [
+                1.52,
+                1.72
+              ],
+              [
+                1.72,
+                1.96
+              ],
+              [
+                1.96,
+                2.32
+              ],
+              [
+                2.32,
+                2.8
+              ],
+              [
+                2.8,
+                2.98
+              ],
+              [
+                2.98,
+                3.18
+              ],
+              [
+                3.18,
+                3.34
+              ],
+              [
+                3.34,
+                3.52
+              ],
+              [
+                3.52,
+                3.68
+              ],
+              [
+                3.68,
+                3.84
+              ],
+              [
+                3.84,
+                3.98
+              ],
+              [
+                3.98,
+                4.22
+              ]
+            ],
+            "url": "./audio/week-07/practice-2026-12-07-v1/w7-line-05/female/full.m4a",
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 1.118,
+                "rightStart": 1.118
+              },
+              {
+                "word": 9,
+                "leftEnd": 2.33,
+                "rightStart": 2.33
+              }
+            ]
+          }
+        },
+        {
+          "id": "as-if-2",
+          "before": "",
+          "answer": "Reach up as if you're going to touch the ceiling.",
+          "after": "",
+          "ko": "천장에 손이 닿을 듯 위로 뻗어 보세요.",
+          "blanks": [
+            "Reach up",
+            "touch the ceiling"
+          ],
+          "chunks": {
+            "basic": [
+              "Reach up",
+              "as if you're going to touch the ceiling."
+            ],
+            "fine": [
+              "Reach up",
+              "as if you're going to",
+              "touch the ceiling."
+            ]
+          },
+          "recording": {
+            "text": "Reach up as if you're going to touch the ceiling.",
+            "start": 17.19,
+            "end": 19.46,
+            "words": [
+              [
+                17.32,
+                17.46
+              ],
+              [
+                17.46,
+                17.74
+              ],
+              [
+                17.74,
+                18.0
+              ],
+              [
+                18.0,
+                18.16
+              ],
+              [
+                18.16,
+                18.3
+              ],
+              [
+                18.3,
+                18.42
+              ],
+              [
+                18.42,
+                18.58
+              ],
+              [
+                18.58,
+                18.76
+              ],
+              [
+                18.76,
+                18.96
+              ],
+              [
+                18.96,
+                19.2
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 2,
+                "leftEnd": 17.814,
+                "rightStart": 17.814
+              },
+              {
+                "word": 7,
+                "leftEnd": 18.58,
+                "rightStart": 18.58
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "whole-sentences",
+      "title": "통째로 외울 문장",
+      "meaning": "시작 자세·운동 범위·동작 확인",
+      "explanation": "한국어를 보고 환자에게 그대로 말해 보세요.",
+      "emphasis": [],
+      "exercises": [
+        {
+          "id": "whole-sentences-1",
+          "before": "",
+          "answer": "Stand with your feet about shoulder-width apart.",
+          "after": "",
+          "ko": "두 발을 어깨너비 정도로 벌리고 서세요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "Stand with your feet",
+              "about shoulder-width apart."
+            ],
+            "fine": [
+              "Stand with your feet",
+              "about shoulder-width apart."
+            ]
+          },
+          "recording": {
+            "text": "Stand with your feet about shoulder-width apart.",
+            "start": 0.496,
+            "end": 2.81,
+            "words": [
+              [
+                0.56,
+                0.66
+              ],
+              [
+                0.66,
+                0.8
+              ],
+              [
+                0.8,
+                0.98
+              ],
+              [
+                0.98,
+                1.22
+              ],
+              [
+                1.22,
+                1.48
+              ],
+              [
+                1.48,
+                2.06
+              ],
+              [
+                2.06,
+                2.44
+              ]
+            ],
+            "url": "./audio/week-07/practice-2026-12-07-v1/w7-line-02/female/full.m4a",
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 1.284,
+                "rightStart": 1.284
+              }
+            ]
+          }
+        },
+        {
+          "id": "whole-sentences-2",
+          "before": "",
+          "answer": "Just go as low as feels comfortable.",
+          "after": "",
+          "ko": "편하게 내려갈 수 있는 만큼만 내려가세요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "Just go as low as feels comfortable."
+            ],
+            "fine": [
+              "Just go as low as feels comfortable."
+            ]
+          },
+          "recording": {
+            "text": "Just go as low as feels comfortable.",
+            "start": 0,
+            "end": 2.04,
+            "words": [
+              [
+                0.0,
+                0.28
+              ],
+              [
+                0.28,
+                0.46
+              ],
+              [
+                0.46,
+                0.6
+              ],
+              [
+                0.6,
+                0.8
+              ],
+              [
+                0.8,
+                0.96
+              ],
+              [
+                0.96,
+                1.16
+              ],
+              [
+                1.16,
+                1.6
+              ]
+            ],
+            "url": "./audio/week-07/sentences-2026-12-07-v1/female/09.m4a",
+            "cuts": []
+          }
+        },
+        {
+          "id": "whole-sentences-3",
+          "before": "",
+          "answer": "Now, could you show me how you'd do it on your own?",
+          "after": "",
+          "ko": "혼자 어떻게 하시는지 보여주시겠어요?",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "Now, could you show me",
+              "how you'd do it on your own?"
+            ],
+            "fine": [
+              "Now, could you show me",
+              "how you'd do it on your own?"
+            ]
+          },
+          "recording": {
+            "text": "Now, could you show me how you'd do it on your own?",
+            "start": 0,
+            "end": 2.92,
+            "words": [
+              [
+                0.36,
+                0.72
+              ],
+              [
+                0.72,
+                0.9
+              ],
+              [
+                0.9,
+                1.08
+              ],
+              [
+                1.08,
+                1.26
+              ],
+              [
+                1.26,
+                1.44
+              ],
+              [
+                1.44,
+                1.62
+              ],
+              [
+                1.62,
+                1.78
+              ],
+              [
+                1.78,
+                1.94
+              ],
+              [
+                1.94,
+                2.04
+              ],
+              [
+                2.04,
+                2.18
+              ],
+              [
+                2.18,
+                2.34
+              ],
+              [
+                2.34,
+                2.58
+              ]
+            ],
+            "url": "./audio/week-07/practice-2026-12-07-v1/w7-line-15/female/full.m4a",
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 1.486,
+                "rightStart": 1.486
+              }
+            ]
+          }
+        },
+        {
+          "id": "whole-sentences-4",
+          "before": "",
+          "answer": "How does that feel?",
+          "after": "",
+          "ko": "해 보니까 어떠세요?",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "How does that feel?"
+            ],
+            "fine": [
+              "How does that feel?"
+            ]
+          },
+          "recording": {
+            "text": "How does that feel?",
+            "start": 0,
+            "end": 0.98,
+            "words": [
+              [
+                0.0,
+                0.12
+              ],
+              [
+                0.12,
+                0.24
+              ],
+              [
+                0.24,
+                0.4
+              ],
+              [
+                0.4,
+                0.64
+              ]
+            ],
+            "url": "./audio/week-07/sentences-2026-12-07-v1/female/19.m4a",
+            "cuts": []
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -33,7 +33,8 @@ export function wordFill([start,end],time){
 }
 
 export function createRecordingVoice(url,{paceSpeech=false}={}){
-  let context,buffer,active,frame;
+  let context,active,frame;
+  const buffers=new Map();
   function cancel(){
     if(frame!==undefined)cancelAnimationFrame(frame);
     frame=undefined;
@@ -48,14 +49,18 @@ export function createRecordingVoice(url,{paceSpeech=false}={}){
       context??=new AudioContext();
       await context.resume();
       if(active!==request)return;
-      buffer??=fetch(url).then(response=>{
-        if(!response.ok)throw new Error('Recording unavailable');
-        return response.arrayBuffer();
-      }).then(bytes=>context.decodeAudioData(bytes)).catch(error=>{
-        buffer=null;
-        throw error;
-      });
-      const audio=await buffer;
+      const sourceUrl=item.recording.url??url;
+      if(!buffers.has(sourceUrl)){
+        const buffer=fetch(sourceUrl).then(response=>{
+          if(!response.ok)throw new Error('Recording unavailable');
+          return response.arrayBuffer();
+        }).then(bytes=>context.decodeAudioData(bytes)).catch(error=>{
+          buffers.delete(sourceUrl);
+          throw error;
+        });
+        buffers.set(sourceUrl,buffer);
+      }
+      const audio=await buffers.get(sourceUrl);
       if(active!==request)return;
       const [start,end]=recordingRange(item.recording,selection);
       if(start<0||start>=end||end>audio.duration+.02)throw new Error('Invalid recording range');

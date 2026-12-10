@@ -4487,6 +4487,7 @@
         }
       ],
       "scriptRevision": "2026-12-07-confirmed-week-07-day-02",
+      "patternStudy": true,
       "source": {
         "type": "user-confirmed",
         "date": "2026-12-07"

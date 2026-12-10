@@ -1,6 +1,6 @@
 import {createBrowserVoice} from './shadow-voice.mjs?v=1';
-import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=5';
-import {createWorkbook} from './workbook-ui.mjs?v=17';
+import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=6';
+import {createWorkbook} from './workbook-ui.mjs?v=18';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
 import {selectPublishedWeeks} from './week-catalog.mjs?v=2';
@@ -185,7 +185,7 @@ fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.
   }else{
     weeks=data.weeks;
   }
-  const studyWeeks=['week-04','week-05'].filter(id=>weeks.some(w=>w.id===id));
+  const studyWeeks=weeks.filter(w=>w.patternStudy===true||['week-04','week-05'].includes(w.id)).map(w=>w.id);
   const studies=await Promise.all(studyWeeks.map(async id=>{
     let timer;
     try{
