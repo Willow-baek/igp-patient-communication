@@ -3,11 +3,13 @@
     "week-01",
     "week-03",
     "week-04",
-    "week-05"
+    "week-05",
+    "week-06"
   ],
   "displayLabels": {
     "week-03": "Week 2",
     "week-04": "Week 3",
-    "week-05": "Week 4"
+    "week-05": "Week 4",
+    "week-06": "Week 5"
   }
 }
