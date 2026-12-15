@@ -1,5 +1,5 @@
 import {patternMarkup,phraseRanges,recallWordRanges} from './week-study.mjs?v=8';
-import {createShadowSession} from './shadow-session.mjs?v=3';
+import {createShadowSession} from './shadow-session.mjs?v=4';
 import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=6';
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -39,7 +39,7 @@ const chunkGuideSteps=[
 ];
 const memoGuideSteps=[
   {image:'memo-english',version:2,alt:'English를 선택해 영어 예문만 표시한 화면',title:'English · 문장 전체 보기',text:'예문을 읽고 굵게 표시된 표현을 소리 내어 말해요. 가운데 버튼으로 예문을 들을 수 있어요.'},
-  {image:'memo-blanks',alt:'Blanks를 선택해 패턴 표현에 빈칸이 생긴 화면',title:'Blanks · 빈칸 채워 말하기',text:'보이는 단어를 힌트로 삼아 빈칸에 들어갈 표현을 소리 내어 말해요.'},
+  {image:'memo-blanks',alt:'Blanks를 선택해 패턴 표현에 빈칸이 생긴 화면',title:'Blanks · 빈칸 채워 말하기',text:'빈칸을 채워 말한 뒤 가운데 버튼을 눌러 정답을 들어보세요. 다음 문제는 소리 없이 열려요.'},
   {image:'memo-korean',version:2,alt:'Korean을 선택해 한국어 뜻만 표시한 화면',title:'Korean · 영어 떠올리기',text:'한국어 뜻을 보고 같은 문장을 영어로 말해요.'},
   {image:'memo-hidden',alt:'Hidden을 선택해 예문의 영어와 한국어를 가린 화면',title:'Hidden · 문장 가리고 말하기',text:'영어와 뜻을 모두 가리고 기억나는 문장을 말해요. 확인하고 싶을 때 English를 눌러요.'}
 ];
@@ -203,7 +203,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       const action=host.contains(document.activeElement)?document.activeElement.dataset.shadow:null;
       lastId=state.item?.id;
       lastComplete=complete;
-      host.innerHTML=complete?`<div class="workbook-sheet"><h2>이번 쉐도잉을 마쳤어요</h2><p class="workbook-instruction">${state.total}개 예문을 모두 돌아봤어요.</p>
+      host.innerHTML=complete?`<div class="workbook-sheet"><h2>이번 ${recall?'암기 연습을':'쉐도잉을'} 마쳤어요</h2><p class="workbook-instruction">${state.total}개 예문을 모두 돌아봤어요.</p>
         <div class="shadow-actions"><button class="primary" data-shadow="restart">다시 섞어 연습하기</button>${manual()?'<button data-shadow="last">마지막 예문</button>':''}</div></div>`:sheet(state);
       if(!complete)prompt();
       if(action)($(`[data-shadow="${action}"]:not(:disabled)`)??$('[data-shadow="toggle"],[data-shadow="restart"]'))?.focus({preventScroll:true});
@@ -215,7 +215,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const toggle=$('[data-shadow="toggle"]');
     if(manual()){
       const phase=running?'listen':state.phase==='focus'?'speak':'idle';
-      const label=phase==='listen'?'듣는 중. 처음부터 다시 듣기':phase==='speak'?'따라 말할 차례. 다시 듣기':'다시 듣기';
+      const label=phase==='listen'?'듣는 중. 처음부터 다시 듣기':phase==='speak'?'따라 말할 차례. 다시 듣기':recall?'예문 듣기':'다시 듣기';
       const sheet=$('.workbook-sheet');
       if(sheet.dataset.shadowPhase!==phase){
         sheet.dataset.shadowPhase=phase;
@@ -318,7 +318,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         guideKey=nextKey;
         clock=null;
         const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl,{paceSpeech:true}):createVoice?.();
-        session=patterns?createShadowSession({patterns,speak:(text,callbacks)=>{
+        session=patterns?createShadowSession({patterns,autoplayOnNavigate:!recall,speak:(text,callbacks)=>{
           if(voice)voice.speak(text,callbacks);
           else callbacks.onError();
         },cancel:()=>voice?.cancel(),getRate,onChange:draw,onProgress:paint}):null;
@@ -341,7 +341,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         else if(startWithChunks)level=levels().find(o=>o.id===button.dataset.shadowLevel).count;
         else level=button.dataset.shadowLevel;
         prompt();
-        if(previousLevel!==level||startWithChunks)session.resetFocus();
+        if(recall||previousLevel!==level||startWithChunks)session.resetFocus();
         else draw();
         return true;
       }

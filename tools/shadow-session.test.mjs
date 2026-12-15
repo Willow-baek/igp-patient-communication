@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {shuffledExamples,createShadowSession} from '../docs/shadow-session.mjs';
 const patterns=JSON.parse(fs.readFileSync(new URL('../tools/week-04-workbook-patterns.json',import.meta.url)));
-function setup(){
+function setup(options={}){
  let clock=0,id=0;const timers=new Map(),spoken=[],states=[];
- const s=createShadowSession({patterns,random:()=>.3,speak:(text,callbacks)=>spoken.push({text,...callbacks}),cancel(){},onChange:state=>states.push(state),now:()=>clock,setTimer:fn=>{timers.set(++id,fn);return id;},clearTimer:id=>timers.delete(id)});
+ const s=createShadowSession({...options,patterns,random:()=>.3,speak:(text,callbacks)=>spoken.push({text,...callbacks}),cancel(){},onChange:state=>states.push(state),now:()=>clock,setTimer:fn=>{timers.set(++id,fn);return id;},clearTimer:id=>timers.delete(id)});
  return {s,spoken,states,timers,advance(ms){clock+=ms;const batch=[...timers.values()];timers.clear();batch.forEach(fn=>fn());},finish(ms=2000){clock+=ms;spoken.at(-1).onEnd();}};
 }
 test('shuffled examples include every whole sentence once and avoid an immediate round repeat',()=>{
@@ -70,4 +70,28 @@ test('resetting the focus cancels the selected range and ignores stale playback 
   assert.equal(a.s.state.phase,'idle');
   assert.equal(a.s.state.selection,null);
   assert.equal(a.timers.size,0);
+});
+test('recall stays silent on navigation, returning to the last prompt and reshuffling',()=>{
+  const {s,spoken,advance}=setup({autoplayOnNavigate:false});
+  s.moveFocus(1);
+  s.previous(true);
+  assert.equal(spoken.length,0);
+  s.focus();
+  assert.equal(spoken.length,1);
+  s.moveFocus(1);
+  spoken[0].onEnd();
+  advance(20000);
+  assert.equal(s.state.phase,'idle');
+  assert.equal(s.state.index,1);
+  for(let i=1;i<s.state.total;i++)s.moveFocus(1);
+  assert.equal(s.state.phase,'complete');
+  s.moveFocus(0);
+  assert.equal(s.state.phase,'idle');
+  s.moveFocus(1);
+  s.restart(true);
+  assert.equal(s.state.index,0);
+  assert.equal(s.state.phase,'idle');
+  assert.equal(spoken.length,1);
+  s.focus();
+  assert.equal(spoken[1].text,s.state.item.en);
 });
