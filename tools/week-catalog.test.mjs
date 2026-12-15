@@ -77,6 +77,29 @@ test('Weeks 6 and 7 add pattern tabs and preserve their original practice and di
   }
 });
 
+test('Week 8 adds recorded shadowing and recall to all 32 dialogue lines',async()=>{
+  const result=await load({hash:'#week-08'});
+  const html=result.elements.get('#content').innerHTML;
+  assert.deepEqual([...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(m=>m[1]),['dialogue','workbook','memo']);
+  assert.equal((html.match(/data-play=/g)||[]).length,32);
+  assert.equal(result.elements.get('#playAll').disabled,false);
+  const data=recordedStudies['week-08-study.json'];
+  const examples=data.patterns.flatMap(p=>p.exercises);
+  assert.equal(new Set(examples.map(q=>q.answer)).size,17);
+  assert.equal(examples.filter(q=>!q.blanks.length).length,5);
+  const week=content.weeks.find(w=>w.id===data.weekId);
+  for(const {recording,blanks,answer} of examples){
+    assert.equal(recording.text,answer);
+    assert.equal(phraseRanges(answer,blanks).length,blanks.length);
+    assert(fs.existsSync(new URL('../docs/'+(recording.url??data.recordingUrl),import.meta.url)));
+    if(recording.url)assert.equal(recording.url,'./'+week.lines.find(l=>l.en===answer).audioVoices.female);
+    for(const cut of recording.cuts){
+      assert(recording.words[cut.word-1][1]<=cut.leftEnd);
+      assert(recording.words[cut.word][0]>=cut.rightStart);
+    }
+  }
+});
+
 test('Week 5 offers pattern recall as the third tab alongside its dialogue and shadowing',async()=>{
   const result=await load({hash:'#week-05',failedStudy:true});
   const html=result.elements.get('#content').innerHTML;

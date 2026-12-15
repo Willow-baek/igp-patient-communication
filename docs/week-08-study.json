@@ -1,0 +1,1448 @@
+{
+  "weekId": "week-08",
+  "baseScriptRevision": "2026-12-15-provided-week-08-day-02",
+  "recordingUrl": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+  "patterns": [
+    {
+      "id": "getting-on",
+      "title": "How have you been getting on with ___?",
+      "meaning": "지난 상담 이후의 경험 묻기",
+      "explanation": "with 뒤에 집에서 하기로 한 운동이나 활동을 넣어 보세요.",
+      "emphasis": [
+        "have you been getting on with"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-6",
+          "before": "",
+          "answer": "And how have you been getting on with your home exercises?",
+          "after": "",
+          "ko": "집에서 하시기로 한 운동은 어떻게 돼 가세요?",
+          "blanks": [
+            "your home exercises"
+          ],
+          "chunks": {
+            "basic": [
+              "And how have you been getting on",
+              "with your home exercises?"
+            ],
+            "fine": [
+              "And how have you been getting on",
+              "with your home exercises?"
+            ]
+          },
+          "recording": {
+            "text": "And how have you been getting on with your home exercises?",
+            "start": 0,
+            "end": 3.14,
+            "words": [
+              [
+                0.294,
+                0.439
+              ],
+              [
+                0.439,
+                0.589
+              ],
+              [
+                0.589,
+                0.719
+              ],
+              [
+                0.719,
+                0.829
+              ],
+              [
+                0.829,
+                0.989
+              ],
+              [
+                0.989,
+                1.269
+              ],
+              [
+                1.274,
+                1.407
+              ],
+              [
+                1.407,
+                1.529
+              ],
+              [
+                1.529,
+                1.689
+              ],
+              [
+                1.689,
+                1.879
+              ],
+              [
+                1.879,
+                2.679
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 7,
+                "leftEnd": 1.407,
+                "rightStart": 1.407
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-1",
+          "before": "",
+          "answer": "How have you been getting on with the exercises at home?",
+          "after": "",
+          "ko": "집에서 하시는 운동은 어떻게 돼 가세요?",
+          "blanks": [
+            "the exercises at home"
+          ],
+          "chunks": {
+            "basic": [
+              "How have you been getting on",
+              "with the exercises at home?"
+            ],
+            "fine": [
+              "How have you been getting on",
+              "with the exercises at home?"
+            ]
+          },
+          "recording": {
+            "text": "How have you been getting on with the exercises at home?",
+            "start": 0,
+            "end": 3.08,
+            "words": [
+              [
+                0.072,
+                0.237
+              ],
+              [
+                0.237,
+                0.387
+              ],
+              [
+                0.387,
+                0.517
+              ],
+              [
+                0.517,
+                0.727
+              ],
+              [
+                0.727,
+                1.037
+              ],
+              [
+                1.052,
+                1.15437
+              ],
+              [
+                1.15437,
+                1.327
+              ],
+              [
+                1.327,
+                1.477
+              ],
+              [
+                1.492,
+                2.217
+              ],
+              [
+                2.232,
+                2.357
+              ],
+              [
+                2.372,
+                2.697
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 6,
+                "leftEnd": 1.15437,
+                "rightStart": 1.15437
+              }
+            ]
+          }
+        },
+        {
+          "id": "example-2",
+          "before": "",
+          "answer": "How have you been getting on with your morning walks?",
+          "after": "",
+          "ko": "아침 산책은 요즘 어떠세요?",
+          "blanks": [
+            "your morning walks"
+          ],
+          "chunks": {
+            "basic": [
+              "How have you been getting on",
+              "with your morning walks?"
+            ],
+            "fine": [
+              "How have you been getting on",
+              "with your morning walks?"
+            ]
+          },
+          "recording": {
+            "text": "How have you been getting on with your morning walks?",
+            "start": 3.08,
+            "end": 5.46,
+            "words": [
+              [
+                3.312,
+                3.467
+              ],
+              [
+                3.467,
+                3.597
+              ],
+              [
+                3.597,
+                3.707
+              ],
+              [
+                3.707,
+                3.867
+              ],
+              [
+                3.867,
+                4.117
+              ],
+              [
+                4.117,
+                4.22275
+              ],
+              [
+                4.22275,
+                4.367
+              ],
+              [
+                4.367,
+                4.507
+              ],
+              [
+                4.507,
+                4.787
+              ],
+              [
+                4.787,
+                5.277
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 6,
+                "leftEnd": 4.23775,
+                "rightStart": 4.20775
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "tell-me",
+      "title": "Can you tell me a little more about ___?",
+      "meaning": "어려운 점을 구체적으로 묻기",
+      "explanation": "about 뒤에 더 알고 싶은 주제나 간접의문문을 넣어요.",
+      "emphasis": [
+        "Can you tell me a little more about"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-11",
+          "before": "",
+          "answer": "Can you tell me a little more about what makes it difficult?",
+          "after": "",
+          "ko": "어떤 점이 어려운지 조금 더 말씀해 주시겠어요?",
+          "blanks": [
+            "what makes it difficult"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you tell me a little more",
+              "about what makes it difficult?"
+            ],
+            "fine": [
+              "Can you tell me a little more",
+              "about what makes it difficult?"
+            ]
+          },
+          "recording": {
+            "text": "Can you tell me a little more about what makes it difficult?",
+            "start": 0,
+            "end": 2.895,
+            "words": [
+              [
+                0.215,
+                0.36
+              ],
+              [
+                0.36,
+                0.5
+              ],
+              [
+                0.5,
+                0.69
+              ],
+              [
+                0.69,
+                0.81
+              ],
+              [
+                0.815,
+                0.89
+              ],
+              [
+                0.89,
+                1.13
+              ],
+              [
+                1.13,
+                1.323
+              ],
+              [
+                1.323,
+                1.58
+              ],
+              [
+                1.58,
+                1.73
+              ],
+              [
+                1.73,
+                1.97
+              ],
+              [
+                1.975,
+                2.07
+              ],
+              [
+                2.07,
+                2.6
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 7,
+                "leftEnd": 1.323,
+                "rightStart": 1.323
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-3",
+          "before": "",
+          "answer": "Can you tell me a little more about your work schedule?",
+          "after": "",
+          "ko": "근무 일정에 대해 조금 더 말씀해 주시겠어요?",
+          "blanks": [
+            "your work schedule"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you tell me a little more",
+              "about your work schedule?"
+            ],
+            "fine": [
+              "Can you tell me a little more",
+              "about your work schedule?"
+            ]
+          },
+          "recording": {
+            "text": "Can you tell me a little more about your work schedule?",
+            "start": 5.46,
+            "end": 8.32,
+            "words": [
+              [
+                5.732,
+                5.877
+              ],
+              [
+                5.877,
+                6.017
+              ],
+              [
+                6.017,
+                6.207
+              ],
+              [
+                6.207,
+                6.307
+              ],
+              [
+                6.307,
+                6.367
+              ],
+              [
+                6.367,
+                6.607
+              ],
+              [
+                6.607,
+                6.81219
+              ],
+              [
+                6.81219,
+                7.077
+              ],
+              [
+                7.077,
+                7.247
+              ],
+              [
+                7.247,
+                7.467
+              ],
+              [
+                7.472,
+                8.037
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 7,
+                "leftEnd": 6.81219,
+                "rightStart": 6.81219
+              }
+            ]
+          }
+        },
+        {
+          "id": "example-4",
+          "before": "",
+          "answer": "Can you tell me a little more about how you feel after the exercises?",
+          "after": "",
+          "ko": "운동하고 나면 몸이 어떤지 조금 더 말씀해 주시겠어요?",
+          "blanks": [
+            "how you feel after the exercises"
+          ],
+          "chunks": {
+            "basic": [
+              "Can you tell me a little more",
+              "about how you feel after the exercises?"
+            ],
+            "fine": [
+              "Can you tell me a little more",
+              "about how you feel",
+              "after the exercises?"
+            ]
+          },
+          "recording": {
+            "text": "Can you tell me a little more about how you feel after the exercises?",
+            "start": 8.32,
+            "end": 11.84,
+            "words": [
+              [
+                8.532,
+                8.677
+              ],
+              [
+                8.677,
+                8.807
+              ],
+              [
+                8.812,
+                9.007
+              ],
+              [
+                9.007,
+                9.107
+              ],
+              [
+                9.107,
+                9.167
+              ],
+              [
+                9.167,
+                9.397
+              ],
+              [
+                9.397,
+                9.57
+              ],
+              [
+                9.572,
+                9.827
+              ],
+              [
+                9.832,
+                9.977
+              ],
+              [
+                9.977,
+                10.147
+              ],
+              [
+                10.152,
+                10.39475
+              ],
+              [
+                10.39475,
+                10.667
+              ],
+              [
+                10.667,
+                10.797
+              ],
+              [
+                10.797,
+                11.557
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 7,
+                "leftEnd": 9.57,
+                "rightStart": 9.57
+              },
+              {
+                "word": 11,
+                "leftEnd": 10.39475,
+                "rightStart": 10.39475
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sounds-like",
+      "title": "It sounds like ___ has been a bit challenging.",
+      "meaning": "환자가 겪은 어려움에 공감하기",
+      "explanation": "환자가 어려워했던 일을 동명사로 시작해 두 표현 사이에 넣어요.",
+      "emphasis": [
+        "It sounds like",
+        "has been a bit challenging"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-10",
+          "before": "",
+          "answer": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+          "after": "",
+          "ko": "일상 속에서 운동할 시간을 내기가 좀 어려우셨나 봐요.",
+          "blanks": [
+            "fitting the exercises into your daily routine"
+          ],
+          "chunks": {
+            "basic": [
+              "It sounds like fitting the exercises into your daily routine",
+              "has been a bit challenging."
+            ],
+            "fine": [
+              "It sounds like",
+              "fitting the exercises",
+              "into your daily routine",
+              "has been a bit challenging."
+            ]
+          },
+          "recording": {
+            "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+            "start": 0,
+            "end": 4.375,
+            "words": [
+              [
+                0.27,
+                0.385
+              ],
+              [
+                0.39,
+                0.645
+              ],
+              [
+                0.645,
+                0.825
+              ],
+              [
+                0.863,
+                1.115
+              ],
+              [
+                1.115,
+                1.235
+              ],
+              [
+                1.235,
+                1.983
+              ],
+              [
+                2.01,
+                2.225
+              ],
+              [
+                2.225,
+                2.365
+              ],
+              [
+                2.365,
+                2.675
+              ],
+              [
+                2.675,
+                3.075
+              ],
+              [
+                3.107,
+                3.225
+              ],
+              [
+                3.225,
+                3.375
+              ],
+              [
+                3.375,
+                3.425
+              ],
+              [
+                3.425,
+                3.605
+              ],
+              [
+                3.61,
+                4.195
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 0.863,
+                "rightStart": 0.863
+              },
+              {
+                "word": 6,
+                "leftEnd": 1.983,
+                "rightStart": 1.983
+              },
+              {
+                "word": 10,
+                "leftEnd": 3.107,
+                "rightStart": 3.107
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-7",
+          "before": "",
+          "answer": "It sounds like finding time after work has been a bit challenging.",
+          "after": "",
+          "ko": "퇴근 후에 시간을 내기가 좀 어려우셨나 봐요.",
+          "blanks": [
+            "finding time after work"
+          ],
+          "chunks": {
+            "basic": [
+              "It sounds like finding time after work",
+              "has been a bit challenging."
+            ],
+            "fine": [
+              "It sounds like",
+              "finding time after work",
+              "has been a bit challenging."
+            ]
+          },
+          "recording": {
+            "text": "It sounds like finding time after work has been a bit challenging.",
+            "start": 17.95,
+            "end": 21.55,
+            "words": [
+              [
+                18.332,
+                18.437
+              ],
+              [
+                18.437,
+                18.707
+              ],
+              [
+                18.707,
+                18.88287
+              ],
+              [
+                18.892,
+                19.227
+              ],
+              [
+                19.232,
+                19.537
+              ],
+              [
+                19.537,
+                19.787
+              ],
+              [
+                19.787,
+                20.017
+              ],
+              [
+                20.04294,
+                20.167
+              ],
+              [
+                20.167,
+                20.317
+              ],
+              [
+                20.317,
+                20.357
+              ],
+              [
+                20.357,
+                20.537
+              ],
+              [
+                20.537,
+                21.157
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 18.88287,
+                "rightStart": 18.88287
+              },
+              {
+                "word": 7,
+                "leftEnd": 20.04294,
+                "rightStart": 20.04294
+              }
+            ]
+          }
+        },
+        {
+          "id": "example-8",
+          "before": "",
+          "answer": "It sounds like remembering the exercises has been a bit challenging.",
+          "after": "",
+          "ko": "어떤 운동을 해야 하는지 기억하기가 좀 어려우셨나 봐요.",
+          "blanks": [
+            "remembering the exercises"
+          ],
+          "chunks": {
+            "basic": [
+              "It sounds like remembering the exercises",
+              "has been a bit challenging."
+            ],
+            "fine": [
+              "It sounds like",
+              "remembering the exercises",
+              "has been a bit challenging."
+            ]
+          },
+          "recording": {
+            "text": "It sounds like remembering the exercises has been a bit challenging.",
+            "start": 21.55,
+            "end": 25.31,
+            "words": [
+              [
+                21.892,
+                22.007
+              ],
+              [
+                22.012,
+                22.267
+              ],
+              [
+                22.267,
+                22.447
+              ],
+              [
+                22.456,
+                22.947
+              ],
+              [
+                22.947,
+                23.077
+              ],
+              [
+                23.077,
+                23.747
+              ],
+              [
+                23.752,
+                23.907
+              ],
+              [
+                23.907,
+                24.067
+              ],
+              [
+                24.067,
+                24.117
+              ],
+              [
+                24.117,
+                24.247
+              ],
+              [
+                24.252,
+                24.857
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 22.456,
+                "rightStart": 22.456
+              },
+              {
+                "word": 6,
+                "leftEnd": 23.74894,
+                "rightStart": 23.74894
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "started-with",
+      "title": "What if we started with ___?",
+      "meaning": "부담 없이 시작할 방법 제안하기",
+      "explanation": "with 뒤에 환자가 해 볼 만한 작은 행동과 시간을 넣어 보세요.",
+      "emphasis": [
+        "What if we started with"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-20",
+          "before": "",
+          "answer": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+          "after": "",
+          "ko": "아침에 양치하고 나서 딱 5분만 해 보는 건 어떨까요?",
+          "blanks": [
+            "just five minutes in the morning, perhaps after brushing your teeth"
+          ],
+          "chunks": {
+            "basic": [
+              "What if we started with",
+              "just five minutes in the morning, perhaps after brushing your teeth?"
+            ],
+            "fine": [
+              "What if we started with",
+              "just five minutes in the morning,",
+              "perhaps after brushing your teeth?"
+            ]
+          },
+          "recording": {
+            "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+            "start": 0,
+            "end": 3.856,
+            "words": [
+              [
+                0.26,
+                0.435
+              ],
+              [
+                0.435,
+                0.525
+              ],
+              [
+                0.525,
+                0.665
+              ],
+              [
+                0.68,
+                1.005
+              ],
+              [
+                1.005,
+                1.148
+              ],
+              [
+                1.148,
+                1.365
+              ],
+              [
+                1.365,
+                1.665
+              ],
+              [
+                1.665,
+                1.965
+              ],
+              [
+                1.965,
+                2.055
+              ],
+              [
+                2.055,
+                2.155
+              ],
+              [
+                2.155,
+                2.445
+              ],
+              [
+                2.469,
+                2.845
+              ],
+              [
+                2.86,
+                3.105
+              ],
+              [
+                3.105,
+                3.425
+              ],
+              [
+                3.425,
+                3.545
+              ],
+              [
+                3.545,
+                3.785
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 1.148,
+                "rightStart": 1.148
+              },
+              {
+                "word": 11,
+                "leftEnd": 2.469,
+                "rightStart": 2.469
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-5",
+          "before": "",
+          "answer": "What if we started with a short walk after lunch?",
+          "after": "",
+          "ko": "점심을 드시고 짧게 걷는 것부터 시작하면 어떨까요?",
+          "blanks": [
+            "a short walk after lunch"
+          ],
+          "chunks": {
+            "basic": [
+              "What if we started with",
+              "a short walk after lunch?"
+            ],
+            "fine": [
+              "What if we started with",
+              "a short walk after lunch?"
+            ]
+          },
+          "recording": {
+            "text": "What if we started with a short walk after lunch?",
+            "start": 11.84,
+            "end": 14.54,
+            "words": [
+              [
+                12.092,
+                12.267
+              ],
+              [
+                12.267,
+                12.357
+              ],
+              [
+                12.357,
+                12.497
+              ],
+              [
+                12.512,
+                12.847
+              ],
+              [
+                12.847,
+                12.96862
+              ],
+              [
+                12.96862,
+                13.087
+              ],
+              [
+                13.092,
+                13.357
+              ],
+              [
+                13.357,
+                13.597
+              ],
+              [
+                13.612,
+                13.867
+              ],
+              [
+                13.867,
+                14.217
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 12.96862,
+                "rightStart": 12.96862
+              }
+            ]
+          }
+        },
+        {
+          "id": "example-6",
+          "before": "",
+          "answer": "What if we started with just one exercise before breakfast?",
+          "after": "",
+          "ko": "아침 식사 전에 운동 한 가지만 해 보는 건 어떨까요?",
+          "blanks": [
+            "just one exercise before breakfast"
+          ],
+          "chunks": {
+            "basic": [
+              "What if we started with",
+              "just one exercise before breakfast?"
+            ],
+            "fine": [
+              "What if we started with",
+              "just one exercise before breakfast?"
+            ]
+          },
+          "recording": {
+            "text": "What if we started with just one exercise before breakfast?",
+            "start": 14.54,
+            "end": 17.95,
+            "words": [
+              [
+                14.752,
+                14.907
+              ],
+              [
+                14.907,
+                15.007
+              ],
+              [
+                15.007,
+                15.127
+              ],
+              [
+                15.132,
+                15.497
+              ],
+              [
+                15.497,
+                15.66494
+              ],
+              [
+                15.66494,
+                15.937
+              ],
+              [
+                15.992,
+                16.167
+              ],
+              [
+                16.192,
+                16.747
+              ],
+              [
+                16.752,
+                17.087
+              ],
+              [
+                17.087,
+                17.597
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 15.66494,
+                "rightStart": 15.66494
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "title": "통째로 외울 문장",
+      "meaning": "실천 가능한 계획을 함께 세우기",
+      "explanation": "근황을 묻고, 어려움에 공감하고, 계획을 실천할 자신이 있는지 확인해 보세요.",
+      "emphasis": [],
+      "exercises": [
+        {
+          "id": "dialogue-2",
+          "before": "",
+          "answer": "How have things been since our last session?",
+          "after": "",
+          "ko": "지난번에 뵌 뒤로 어떻게 지내셨어요?",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "How have things been",
+              "since our last session?"
+            ],
+            "fine": [
+              "How have things been",
+              "since our last session?"
+            ]
+          },
+          "recording": {
+            "text": "How have things been since our last session?",
+            "start": 0,
+            "end": 2.575,
+            "words": [
+              [
+                0.553,
+                0.698
+              ],
+              [
+                0.698,
+                0.868
+              ],
+              [
+                0.868,
+                1.118
+              ],
+              [
+                1.118,
+                1.328
+              ],
+              [
+                1.368,
+                1.558
+              ],
+              [
+                1.558,
+                1.698
+              ],
+              [
+                1.698,
+                1.888
+              ],
+              [
+                1.888,
+                2.318
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 1.368,
+                "rightStart": 1.368
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-9",
+          "before": "",
+          "answer": "What's been making it difficult to fit them into your day?",
+          "after": "",
+          "ko": "하루 일과에 운동을 넣기가 어떤 점에서 어려우셨어요?",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "What's been making it difficult",
+              "to fit them into your day?"
+            ],
+            "fine": [
+              "What's been making it difficult",
+              "to fit them into your day?"
+            ]
+          },
+          "recording": {
+            "text": "What's been making it difficult to fit them into your day?",
+            "start": 25.31,
+            "end": 28.48,
+            "words": [
+              [
+                25.632,
+                25.857
+              ],
+              [
+                25.857,
+                26.007
+              ],
+              [
+                26.007,
+                26.317
+              ],
+              [
+                26.317,
+                26.417
+              ],
+              [
+                26.417,
+                26.87081
+              ],
+              [
+                26.87081,
+                26.987
+              ],
+              [
+                26.992,
+                27.157
+              ],
+              [
+                27.157,
+                27.297
+              ],
+              [
+                27.297,
+                27.547
+              ],
+              [
+                27.552,
+                27.707
+              ],
+              [
+                27.707,
+                28.017
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 26.87081,
+                "rightStart": 26.87081
+              }
+            ]
+          }
+        },
+        {
+          "id": "dialogue-19",
+          "before": "",
+          "answer": "We don't need to fit everything in at once.",
+          "after": "",
+          "ko": "한 번에 다 하실 필요는 없어요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "We don't need to",
+              "fit everything in at once."
+            ],
+            "fine": [
+              "We don't need to",
+              "fit everything in at once."
+            ]
+          },
+          "recording": {
+            "text": "We don't need to fit everything in at once.",
+            "start": 0,
+            "end": 2.282,
+            "words": [
+              [
+                0.242,
+                0.387
+              ],
+              [
+                0.387,
+                0.577
+              ],
+              [
+                0.577,
+                0.737
+              ],
+              [
+                0.737,
+                0.857
+              ],
+              [
+                0.862,
+                1.067
+              ],
+              [
+                1.067,
+                1.447
+              ],
+              [
+                1.447,
+                1.557
+              ],
+              [
+                1.562,
+                1.717
+              ],
+              [
+                1.762,
+                2.067
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 0.861,
+                "rightStart": 0.861
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a"
+          }
+        },
+        {
+          "id": "dialogue-27",
+          "before": "",
+          "answer": "It’s not about being perfect, but finding a routine that works for you.",
+          "after": "",
+          "ko": "완벽하게 하는 것보다 존에게 잘 맞는 습관을 찾는 게 중요해요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "It’s not about being perfect,",
+              "but finding a routine that works for you."
+            ],
+            "fine": [
+              "It’s not about being perfect,",
+              "but finding a routine that works for you."
+            ]
+          },
+          "recording": {
+            "text": "It’s not about being perfect, but finding a routine that works for you.",
+            "start": 0,
+            "end": 4.191,
+            "words": [
+              [
+                0.501,
+                0.676
+              ],
+              [
+                0.676,
+                0.846
+              ],
+              [
+                0.846,
+                1.086
+              ],
+              [
+                1.086,
+                1.336
+              ],
+              [
+                1.341,
+                1.946
+              ],
+              [
+                2.061,
+                2.256
+              ],
+              [
+                2.281,
+                2.686
+              ],
+              [
+                2.686,
+                2.786
+              ],
+              [
+                2.801,
+                3.226
+              ],
+              [
+                3.226,
+                3.356
+              ],
+              [
+                3.361,
+                3.686
+              ],
+              [
+                3.686,
+                3.846
+              ],
+              [
+                3.846,
+                4.066
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 1.959,
+                "rightStart": 1.959
+              }
+            ],
+            "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a"
+          }
+        },
+        {
+          "id": "example-10",
+          "before": "",
+          "answer": "How confident do you feel about giving that a try?",
+          "after": "",
+          "ko": "그렇게 해 보실 자신이 어느 정도 있으세요?",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "How confident do you feel",
+              "about giving that a try?"
+            ],
+            "fine": [
+              "How confident do you feel",
+              "about giving that a try?"
+            ]
+          },
+          "recording": {
+            "text": "How confident do you feel about giving that a try?",
+            "start": 28.48,
+            "end": 31.49,
+            "words": [
+              [
+                28.752,
+                28.907
+              ],
+              [
+                28.912,
+                29.357
+              ],
+              [
+                29.357,
+                29.427
+              ],
+              [
+                29.427,
+                29.567
+              ],
+              [
+                29.572,
+                29.917
+              ],
+              [
+                29.992,
+                30.267
+              ],
+              [
+                30.267,
+                30.537
+              ],
+              [
+                30.537,
+                30.647
+              ],
+              [
+                30.647,
+                30.727
+              ],
+              [
+                30.732,
+                31.017
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 29.93306,
+                "rightStart": 29.93306
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
