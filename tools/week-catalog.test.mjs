@@ -107,7 +107,7 @@ test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
   assert(nav.includes('data-week="week-04"'));
   assert(nav.includes('data-week="week-05"'));
   assert(nav.includes('data-week="week-06"'));
-  for(const id of ['week-02','week-07'])assert(!nav.includes(`data-week="${id}"`));
+  for(const id of ['week-02','week-07','week-08'])assert(!nav.includes(`data-week="${id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[0].title));
   assert.deepEqual(result.replaced,['#week-01']);
 });

@@ -4770,6 +4770,990 @@
           }
         ]
       }
+    },
+    {
+      "id": "week-08",
+      "label": "Week 8",
+      "title": "Home Exercise & Self-Management",
+      "shortTitle": "집에서 운동을 꾸준히 하는 방법 찾기",
+      "scenario": "허리 통증으로 다시 내원한 John은 바쁜 업무 때문에 집에서 운동을 꾸준히 하지 못했습니다. 피지오와 함께 일과에 맞는 운동 시간을 찾아봅니다.",
+      "patient": {
+        "id": "john-thompson",
+        "name": "John Thompson"
+      },
+      "lines": [
+        {
+          "speaker": "Physio",
+          "turn": 1,
+          "en": "Hi John, good to see you again.",
+          "ko": "안녕하세요, 존. 다시 뵈니 반갑네요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 1,
+          "en": "How have things been since our last session?",
+          "ko": "지난번에 뵌 뒤로 어떻게 지내셨어요?",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 44
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 2,
+          "en": "A little better, thanks.",
+          "ko": "조금 나아졌어요, 감사합니다.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/03.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 2,
+          "en": "My back still feels uncomfortable sometimes, though.",
+          "ko": "그래도 가끔은 아직 허리가 불편해요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-04/patient/full.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 3,
+          "en": "That's good to hear.",
+          "ko": "좀 나아지셨다니 다행이에요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/05.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/05.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 3,
+          "en": "And how have you been getting on with your home exercises?",
+          "ko": "집에서 하시기로 한 운동은 어떻게 돼 가세요?",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-06/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 4,
+              "end": 37
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 4,
+          "en": "To be honest, I haven't been doing them very regularly.",
+          "ko": "솔직히 말씀드리면, 꾸준히 하지는 못했어요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 4,
+          "en": "I've been quite busy with work, and I'm usually too tired when I get home.",
+          "ko": "요즘 일이 꽤 바빠서 집에 오면 대개 너무 피곤하거든요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/full.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 5,
+          "en": "I understand.",
+          "ko": "이해해요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/09.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/09.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 5,
+          "en": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+          "ko": "일상 속에서 운동할 시간을 내기가 좀 어려우셨나 봐요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "speaker": "Physio",
+          "turn": 5,
+          "en": "Can you tell me a little more about what makes it difficult?",
+          "ko": "어떤 점이 어려운지 조금 더 말씀해 주시겠어요?",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-11/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 35
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 6,
+          "en": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+          "ko": "보통 아침 일찍 출근하고, 돌아오면 저녁도 준비하고 이것저것 챙겨야 해요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/full.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 6,
+          "en": "I often forget about the exercises.",
+          "ko": "그러다 보니 운동하는 걸 자주 깜빡해요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/13.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 7,
+          "en": "That makes sense.",
+          "ko": "그럴 만하네요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/14.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/14.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "speaker": "Physio",
+          "turn": 7,
+          "en": "When during the day do you think you might have a little more time?",
+          "ko": "하루 중 언제가 조금 더 여유로우실 것 같아요?",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 8,
+          "en": "Maybe in the morning, before I leave for work.",
+          "ko": "아마 아침에 출근하기 전이요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-16/patient/full.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 8,
+          "en": "But I don't have much time.",
+          "ko": "그런데 시간이 많지는 않아요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/17.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 9,
+          "en": "That's okay.",
+          "ko": "괜찮아요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/18.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/18.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 9,
+          "en": "We don't need to fit everything in at once.",
+          "ko": "한 번에 다 하실 필요는 없어요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-19/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 43
+            }
+          ]
+        },
+        {
+          "speaker": "Physio",
+          "turn": 9,
+          "en": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+          "ko": "아침에 양치하고 나서 딱 5분만 해 보는 건 어떨까요?",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 10,
+          "en": "I think I could manage that.",
+          "ko": "그 정도면 할 수 있을 것 같아요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/21.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 10,
+          "en": "Having a set time would probably help me remember.",
+          "ko": "시간을 정해 두면 잊지 않고 하는 데 도움이 될 것 같아요.",
+          "audio": "audio/week-08/practice-2026-12-15-v1/w8-line-22/patient/full.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 11,
+          "en": "Great!",
+          "ko": "좋아요!",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/23.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/23.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 11,
+          "en": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+          "ko": "운동 몇 가지로 시작해서 익숙해지면 조금씩 늘려 봐요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "speaker": "Patient",
+          "turn": 12,
+          "en": "That sounds more manageable.",
+          "ko": "그렇게 하면 좀 더 수월할 것 같아요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/25.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 13,
+          "en": "Exactly.",
+          "ko": "맞아요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/26.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/26.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 13,
+          "en": "It’s not about being perfect, but finding a routine that works for you.",
+          "ko": "완벽하게 하는 것보다 존에게 잘 맞는 습관을 찾는 게 중요해요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-27/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 28
+            }
+          ]
+        },
+        {
+          "speaker": "Physio",
+          "turn": 13,
+          "en": "Your home exercises help manage your back pain, build strength and keep you active.",
+          "ko": "집에서 하는 운동은 허리 통증을 관리하고 근력을 키우면서 계속 활동적으로 지내는 데 도움이 돼요.",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/full.m4a"
+          }
+        },
+        {
+          "speaker": "Patient",
+          "turn": 14,
+          "en": "Right.",
+          "ko": "그렇군요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/29.m4a"
+        },
+        {
+          "speaker": "Patient",
+          "turn": 14,
+          "en": "I'll give that a try.",
+          "ko": "한번 해 볼게요.",
+          "audio": "audio/week-08/sentences-2026-12-15-v1/patient/30.m4a"
+        },
+        {
+          "speaker": "Physio",
+          "turn": 15,
+          "en": "Excellent.",
+          "ko": "아주 좋아요.",
+          "audioVoices": {
+            "female": "audio/week-08/sentences-2026-12-15-v1/female/31.m4a",
+            "male": "audio/week-08/sentences-2026-12-15-v1/male/31.m4a"
+          }
+        },
+        {
+          "speaker": "Physio",
+          "turn": 15,
+          "en": "Give that routine a go this week, and we can adjust it if needed!",
+          "ko": "이번 주에 그렇게 해 보시고, 필요하면 같이 조정해 봐요!",
+          "audioVoices": {
+            "female": "audio/week-08/practice-2026-12-15-v1/w8-line-32/female/full.m4a",
+            "male": "audio/week-08/practice-2026-12-15-v1/w8-line-32/male/full.m4a"
+          },
+          "patternRanges": [
+            {
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ],
+      "description": "운동을 꾸준히 하기 어려운 이유를 묻고, 일상에서 실천할 수 있는 방법을 함께 찾아봐요.",
+      "audio": null,
+      "expressions": [
+        "How have things been since our last session?",
+        "how have you been getting on with your home exercises?",
+        "Can you tell me a little more about what makes it difficult?",
+        "When during the day do you think you might have a little more time?",
+        "What if we started with just five minutes in the morning",
+        "Give that routine a go this week"
+      ],
+      "physioAudio": {
+        "female": "audio/week-08/sentences-2026-12-15-v1/female/full.m4a",
+        "male": "audio/week-08/original/W8_PT_male.mp3"
+      },
+      "patientAudio": "audio/week-08/original/W8_pt.mp3",
+      "scriptRevision": "2026-12-15-provided-week-08-day-02",
+      "source": {
+        "type": "user-provided",
+        "date": "2026-12-15"
+      },
+      "practice": {
+        "scriptRevision": "2026-12-15-provided-week-08-day-02",
+        "units": [
+          {
+            "id": "w8-line-01",
+            "lines": [
+              0
+            ],
+            "speaker": "Physio",
+            "text": "Hi John, good to see you again.",
+            "chunks": [
+              "Hi John,",
+              "good to see you again."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-02",
+            "lines": [
+              1
+            ],
+            "speaker": "Physio",
+            "text": "How have things been since our last session?",
+            "chunks": [
+              "How have things been",
+              "since our last session?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-04",
+            "lines": [
+              3
+            ],
+            "speaker": "Patient",
+            "text": "My back still feels uncomfortable sometimes, though.",
+            "chunks": [
+              "My back still feels uncomfortable",
+              "sometimes, though."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-04/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-04/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-04/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-04/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-06",
+            "lines": [
+              5
+            ],
+            "speaker": "Physio",
+            "text": "And how have you been getting on with your home exercises?",
+            "chunks": [
+              "And how have you been getting on",
+              "with your home exercises?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-06/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-06/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-07",
+            "lines": [
+              6
+            ],
+            "speaker": "Patient",
+            "text": "To be honest, I haven't been doing them very regularly.",
+            "chunks": [
+              "To be honest,",
+              "I haven't been doing them",
+              "very regularly."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-08",
+            "lines": [
+              7
+            ],
+            "speaker": "Patient",
+            "text": "I've been quite busy with work, and I'm usually too tired when I get home.",
+            "chunks": [
+              "I've been quite busy with work,",
+              "and I'm usually too tired",
+              "when I get home."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-08/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-10",
+            "lines": [
+              9
+            ],
+            "speaker": "Physio",
+            "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+            "chunks": [
+              "It sounds like",
+              "fitting the exercises",
+              "into your daily routine",
+              "has been a bit challenging."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-11",
+            "lines": [
+              10
+            ],
+            "speaker": "Physio",
+            "text": "Can you tell me a little more about what makes it difficult?",
+            "chunks": [
+              "Can you tell me a little more",
+              "about what makes it difficult?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-11/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-11/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-12",
+            "lines": [
+              11
+            ],
+            "speaker": "Patient",
+            "text": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+            "chunks": [
+              "I usually leave home early for work,",
+              "and when I get back,",
+              "I need to sort out dinner",
+              "and a few other things."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/chunk-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/build-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-12/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-15",
+            "lines": [
+              14
+            ],
+            "speaker": "Physio",
+            "text": "When during the day do you think you might have a little more time?",
+            "chunks": [
+              "When during the day",
+              "do you think",
+              "you might have a little more time?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-15/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-15/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-16",
+            "lines": [
+              15
+            ],
+            "speaker": "Patient",
+            "text": "Maybe in the morning, before I leave for work.",
+            "chunks": [
+              "Maybe in the morning,",
+              "before I leave for work."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-16/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-16/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-16/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-16/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-19",
+            "lines": [
+              18
+            ],
+            "speaker": "Physio",
+            "text": "We don't need to fit everything in at once.",
+            "chunks": [
+              "We don't need to",
+              "fit everything in at once."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-19/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-19/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-20",
+            "lines": [
+              19
+            ],
+            "speaker": "Physio",
+            "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+            "chunks": [
+              "What if we started with",
+              "just five minutes in the morning,",
+              "perhaps after brushing your teeth?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-20/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-22",
+            "lines": [
+              21
+            ],
+            "speaker": "Patient",
+            "text": "Having a set time would probably help me remember.",
+            "chunks": [
+              "Having a set time",
+              "would probably help me remember."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-22/patient/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-22/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-22/patient/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-22/patient/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-24",
+            "lines": [
+              23
+            ],
+            "speaker": "Physio",
+            "text": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+            "chunks": [
+              "Let's start with a few exercises",
+              "and gradually build up",
+              "as you get more comfortable."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-24/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/chunk-3.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-24/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-27",
+            "lines": [
+              26
+            ],
+            "speaker": "Physio",
+            "text": "It’s not about being perfect, but finding a routine that works for you.",
+            "chunks": [
+              "It’s not about being perfect,",
+              "but finding a routine that works for you."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-27/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-27/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-28",
+            "lines": [
+              27
+            ],
+            "speaker": "Physio",
+            "text": "Your home exercises help manage your back pain, build strength and keep you active.",
+            "chunks": [
+              "Your home exercises",
+              "help manage your back pain,",
+              "build strength",
+              "and keep you active."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/chunk-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/build-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-28/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/chunk-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/chunk-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/chunk-4.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/build-2.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/build-3.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-28/male/full.m4a"
+              }
+            }
+          },
+          {
+            "id": "w8-line-32",
+            "lines": [
+              31
+            ],
+            "speaker": "Physio",
+            "text": "Give that routine a go this week, and we can adjust it if needed!",
+            "chunks": [
+              "Give that routine a go this week,",
+              "and we can adjust it if needed!"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/female/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/female/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-32/female/full.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/male/chunk-1.m4a",
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-08/practice-2026-12-15-v1/w8-line-32/male/full.m4a"
+                ],
+                "full": "audio/week-08/practice-2026-12-15-v1/w8-line-32/male/full.m4a"
+              }
+            }
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "id": "week-08",
+  "label": "Week 8",
+  "title": "Home Exercise & Self-Management",
+  "shortTitle": "집에서 운동을 꾸준히 하는 방법 찾기",
+  "scenario": "허리 통증으로 다시 내원한 John은 바쁜 업무 때문에 집에서 운동을 꾸준히 하지 못했습니다. 피지오와 함께 일과에 맞는 운동 시간을 찾아봅니다.",
+  "patient": "John",
+  "lines": [
+    {
+      "speaker": "Physio",
+      "turn": 1,
+      "en": "Hi John, good to see you again.",
+      "ko": "안녕하세요, 존. 다시 뵈니 반갑네요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 1,
+      "en": "How have things been since our last session?",
+      "ko": "지난번에 뵌 뒤로 어떻게 지내셨어요?"
+    },
+    {
+      "speaker": "Patient",
+      "turn": 2,
+      "en": "A little better, thanks.",
+      "ko": "조금 나아졌어요, 감사합니다."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 2,
+      "en": "My back still feels uncomfortable sometimes, though.",
+      "ko": "그래도 가끔은 아직 허리가 불편해요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 3,
+      "en": "That's good to hear.",
+      "ko": "좀 나아지셨다니 다행이에요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 3,
+      "en": "And how have you been getting on with your home exercises?",
+      "ko": "집에서 하시기로 한 운동은 어떻게 돼 가세요?"
+    },
+    {
+      "speaker": "Patient",
+      "turn": 4,
+      "en": "To be honest, I haven't been doing them very regularly.",
+      "ko": "솔직히 말씀드리면, 꾸준히 하지는 못했어요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 4,
+      "en": "I've been quite busy with work, and I'm usually too tired when I get home.",
+      "ko": "요즘 일이 꽤 바빠서 집에 오면 대개 너무 피곤하거든요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 5,
+      "en": "I understand.",
+      "ko": "이해해요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 5,
+      "en": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "ko": "일상 속에서 운동할 시간을 내기가 좀 어려우셨나 봐요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 5,
+      "en": "Can you tell me a little more about what makes it difficult?",
+      "ko": "어떤 점이 어려운지 조금 더 말씀해 주시겠어요?"
+    },
+    {
+      "speaker": "Patient",
+      "turn": 6,
+      "en": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+      "ko": "보통 아침 일찍 출근하고, 돌아오면 저녁도 준비하고 이것저것 챙겨야 해요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 6,
+      "en": "I often forget about the exercises.",
+      "ko": "그러다 보니 운동하는 걸 자주 깜빡해요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 7,
+      "en": "That makes sense.",
+      "ko": "그럴 만하네요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 7,
+      "en": "When during the day do you think you might have a little more time?",
+      "ko": "하루 중 언제가 조금 더 여유로우실 것 같아요?"
+    },
+    {
+      "speaker": "Patient",
+      "turn": 8,
+      "en": "Maybe in the morning, before I leave for work.",
+      "ko": "아마 아침에 출근하기 전이요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 8,
+      "en": "But I don't have much time.",
+      "ko": "그런데 시간이 많지는 않아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 9,
+      "en": "That's okay.",
+      "ko": "괜찮아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 9,
+      "en": "We don't need to fit everything in at once.",
+      "ko": "한 번에 다 하실 필요는 없어요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 9,
+      "en": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "ko": "아침에 양치하고 나서 딱 5분만 해 보는 건 어떨까요?"
+    },
+    {
+      "speaker": "Patient",
+      "turn": 10,
+      "en": "I think I could manage that.",
+      "ko": "그 정도면 할 수 있을 것 같아요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 10,
+      "en": "Having a set time would probably help me remember.",
+      "ko": "시간을 정해 두면 잊지 않고 하는 데 도움이 될 것 같아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 11,
+      "en": "Great!",
+      "ko": "좋아요!"
+    },
+    {
+      "speaker": "Physio",
+      "turn": 11,
+      "en": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "ko": "운동 몇 가지로 시작해서 익숙해지면 조금씩 늘려 봐요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 12,
+      "en": "That sounds more manageable.",
+      "ko": "그렇게 하면 좀 더 수월할 것 같아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 13,
+      "en": "Exactly.",
+      "ko": "맞아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 13,
+      "en": "It’s not about being perfect, but finding a routine that works for you.",
+      "ko": "완벽하게 하는 것보다 존에게 잘 맞는 습관을 찾는 게 중요해요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 13,
+      "en": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "ko": "집에서 하는 운동은 허리 통증을 관리하고 근력을 키우면서 계속 활동적으로 지내는 데 도움이 돼요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 14,
+      "en": "Right.",
+      "ko": "그렇군요."
+    },
+    {
+      "speaker": "Patient",
+      "turn": 14,
+      "en": "I'll give that a try.",
+      "ko": "한번 해 볼게요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 15,
+      "en": "Excellent.",
+      "ko": "아주 좋아요."
+    },
+    {
+      "speaker": "Physio",
+      "turn": 15,
+      "en": "Give that routine a go this week, and we can adjust it if needed!",
+      "ko": "이번 주에 그렇게 해 보시고, 필요하면 같이 조정해 봐요!"
+    }
+  ]
+}

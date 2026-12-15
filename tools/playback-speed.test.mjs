@@ -153,3 +153,26 @@ test('Week 6 full listening reaches all 28 sentence bubbles with a fixed patient
     assert.equal(a.element('#playAll').textContent,'전체 듣기');
   }
 });
+
+test('Week 8 preserves the supplied turns and plays all 32 sentences with either physio',async()=>{
+  const index=content.findIndex(w=>w.id==='week-08');
+  const week=content[index];
+  const source=fs.readFileSync(new URL('../W8/W8_script.md',import.meta.url),'utf8');
+  const turns=Map.groupBy(week.lines,line=>line.turn);
+  assert.deepEqual([...turns.values()].map(lines=>
+    (lines[0].speaker==='Patient'?'John':'Physio')+': '+lines.map(l=>l.en).join(' ')
+  ),source.split('## Dialogue\n')[1].trim().split('\n\n'));
+  assert.equal(week.lines.length,32);
+  for(const voice of ['female','male']){
+    const a=app(index,voice);
+    await a.play(0,true);
+    for(const [i,line] of week.lines.entries()){
+      if(i)await a.next();
+      const url=line.speaker==='Patient'?line.audio:line.audioVoices[voice];
+      assert.equal(a.audio.plays[i].url,url);
+      assert(fs.statSync(new URL('../docs/'+url,import.meta.url)).size>0);
+      a.audio.onended();
+    }
+    assert.equal(a.element('#playAll').textContent,'전체 듣기');
+  }
+});
