@@ -22,7 +22,7 @@ function app(weekIndex=1,voice='female',{deferLoad=false}={}){
     pause(){this.paused=true;}
   }
   const sandbox={createBrowserVoice:()=>({}),resolveAudio,installWeekStudy,patternMarkup,createWorkbook:()=>({mount(){},stop(){},handleClick(){return false;}}),createPractice:()=>({close(){},syncPlayback(){},handleClick(){return false;}}),Audio:Media,localStorage:{getItem(){return null;}},
-    document:{querySelector:element,querySelectorAll(){return [];},addEventListener:(name,fn)=>listeners.set(name,fn)},
+    document:{documentElement:{dataset:{}},querySelector:element,querySelectorAll(){return [];},addEventListener:(name,fn)=>listeners.set(name,fn)},
     window:{addEventListener(){}},matchMedia:()=>({matches:false,addEventListener(){}}),
     fetch:()=>new Promise(()=>{}),setTimeout:fn=>{timers.set(++timerId,fn);return timerId;},clearTimeout:id=>timers.delete(id),
   };

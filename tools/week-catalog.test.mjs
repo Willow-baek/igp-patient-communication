@@ -33,7 +33,7 @@ test('free release reuses Week 1 and relabels canonical Weeks 3 through 6',()=>{
   for(const invalid of [undefined,null,'all',['week-99']])assert.throws(()=>selectPublishedWeeks(content.weeks,invalid));
 });
 
-async function load({free=false,hash='',failedRelease=false,failedStudy=false,staleStudy=false,failedWeek5=false}={}){
+async function load({free=false,freeRelease=release,hash='',failedRelease=false,failedStudy=false,staleStudy=false,failedWeek5=false}={}){
   const elements=new Map(),requests=[],replaced=[];
   function element(id){
     if(!elements.has(id))elements.set(id,{innerHTML:'',textContent:'',disabled:false,hidden:false,style:{},append(){},setAttribute(){},classList:{add(){},remove(){}}});
@@ -48,7 +48,7 @@ async function load({free=false,hash='',failedRelease=false,failedStudy=false,st
     matchMedia:()=>({matches:false,addEventListener(){}}),setTimeout,clearTimeout,
     fetch:async url=>{
       requests.push(url);
-      const files={'weeks.json':content,'free-weeks.json':failedRelease?null:release,'week-04-study.json':failedStudy?null:staleStudy?{...study,baseScriptRevision:'stale'}:study,'week-05-study.json':failedWeek5?null:week5Study,...recordedStudies};
+      const files={'weeks.json':content,'free-weeks.json':failedRelease?null:freeRelease,'week-04-study.json':failedStudy?null:staleStudy?{...study,baseScriptRevision:'stale'}:study,'week-05-study.json':failedWeek5?null:week5Study,...recordedStudies};
       return {ok:Boolean(files[url]),json:async()=>files[url]};
     },
   };
@@ -135,15 +135,24 @@ test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
   assert.deepEqual(result.replaced,['#week-01']);
 });
 
-test('free Week 5 opens all four Week 6 tabs with the original dialogue',async()=>{
+test('free Week 5 keeps the original dialogue and both pattern tabs only',async()=>{
   const result=await load({free:true,hash:'#week-06'});
   assert.equal(result.elements.get('#currentWeek').textContent,'Week 5');
   const html=result.elements.get('#content').innerHTML;
   assert(html.includes(content.weeks[5].shortTitle));
-  assert.deepEqual([...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(m=>m[1]),['dialogue','workbook','memo','pain']);
+  assert.deepEqual([...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(m=>m[1]),['dialogue','workbook','memo']);
+  assert(!html.includes('painView'));
   assert.equal((html.match(/data-play=/g)||[]).length,28);
   assert.equal(result.elements.get('#playAll').disabled,false);
   assert.deepEqual(result.replaced,[]);
+});
+
+test('publishing Week 7 does not add the full exercise workbook to the free page',async()=>{
+  const freeRelease={publishedWeekIds:['week-07']};
+  const {elements}=await load({free:true,freeRelease,hash:'#week-07'});
+  const html=elements.get('#content').innerHTML;
+  assert.deepEqual([...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(m=>m[1]),['dialogue','workbook','memo']);
+  assert(!html.includes('exerciseView'));
 });
 
 test('free Week 3 reuses the full Week 4 dialogue and workbook under its free label',async()=>{
