@@ -13,6 +13,22 @@ export function phraseRanges(text,phrases){
   for(const phrase of phrases){const start=text.indexOf(phrase,cursor);if(start<0)continue;ranges.push({start,end:start+phrase.length});cursor=start+phrase.length;}
   return ranges;
 }
+// Recall prompts use one timed underline per word, with punctuation left visible.
+export function recallWordRanges(text,phrases){
+  if(!Array.isArray(phrases)||!phrases.length||phrases.some(p=>typeof p!=='string'||!p.trim()))return null;
+  const spans=phraseRanges(text,phrases);
+  if(spans.length!==phrases.length)return null;
+  const words=[];
+  for(const {start,end} of spans){
+    if((start&&!/\s/.test(text[start-1]))||(end<text.length&&!/[\s,.!?]/.test(text[end])))return null;
+    for(const m of text.slice(start,end).matchAll(/\S+/g)){
+      const length=m[0].replace(/[,.!?]+$/,'').length;
+      if(!length)return null;
+      words.push({start:start+m.index,end:start+m.index+length});
+    }
+  }
+  return words.length<text.trim().split(/\s+/).length?words:null;
+}
 function validPatterns(patterns,count){
   if(!Array.isArray(patterns)||!patterns.length||(count!==undefined&&patterns.length!==count))return false;
   const ids=new Set();
@@ -78,6 +94,7 @@ export function installWeekStudy(weeks,data){
     if(!validPatterns(data.patterns)||!hasShadowRecording(data))return weeks;
     const validBlanks=data.patterns.every(pattern=>pattern.exercises.every(item=>{
       const text=item.before+item.answer+item.after;
+      if(item.recallBlanks!==undefined&&!recallWordRanges(text,item.recallBlanks))return false;
       return Array.isArray(item.blanks)&&item.blanks.every(blank=>typeof blank==='string'&&blank.trim())&&
         phraseRanges(text,item.blanks).length===item.blanks.length;
     }));

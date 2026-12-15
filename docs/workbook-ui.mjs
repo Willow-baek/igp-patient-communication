@@ -1,4 +1,4 @@
-import {patternMarkup,phraseRanges} from './week-study.mjs?v=6';
+import {patternMarkup,phraseRanges,recallWordRanges} from './week-study.mjs?v=8';
 import {createShadowSession} from './shadow-session.mjs?v=3';
 import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=6';
 
@@ -107,8 +107,9 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const item=session.state.item;
     if(!item)return;
     const english=field('English');
+    const wordBlanks=recall&&mode==='hint'&&recallWordRanges(item.en,item.recallBlanks);
     if(!enhanced()){
-      english.hidden=mode==='ko'||mode==='hidden'||(recall&&mode==='hint'&&item.blanks?.length===0);
+      english.hidden=mode==='ko'||mode==='hidden'||(recall&&mode==='hint'&&!wordBlanks&&item.blanks?.length===0);
       field('Korean').hidden=mode==='hidden'||(recall&&mode==='reading');
       if(recall)english.parentElement.dataset.recallMode=mode;
       field('Concealed').hidden=mode!=='hidden';
@@ -117,7 +118,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     words=[];
     if(item.recording){
       const tokens=Array.from(item.en.matchAll(/\S+/g));
-      const blanks=recall&&mode==='hint'&&item.blanks?phraseRanges(item.en,item.blanks):null;
+      const blanks=wordBlanks||(recall&&mode==='hint'&&item.blanks?phraseRanges(item.en,item.blanks):null);
       let hintWord=0;
       const markup=(first,last)=>{
         const parts=[];
@@ -128,7 +129,8 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
             const start=i;
             while(i<last&&tokens[i+1].index<blank.end)i++;
             const suffix=item.en.slice(blank.end,tokens[i].index+tokens[i][0].length);
-            parts.push(`<span class="shadow-word shadow-mask" data-first="${start}" data-last="${i}" data-word="____" aria-label="가려진 표현">____</span>${esc(suffix)}`);
+            const mask=wordBlanks?'_'.repeat(Math.min(6,Math.max(2,blank.end-blank.start))):'____';
+            parts.push(`<span class="shadow-word shadow-mask" data-first="${start}" data-last="${i}" data-word="${mask}" aria-label="가려진 표현">${mask}</span>${esc(suffix)}`);
             continue;
           }
           const bold=ranges.some(({start,end})=>index>=start&&index<end);

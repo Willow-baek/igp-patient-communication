@@ -95,7 +95,10 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "have you been getting on with"
+          ]
         },
         {
           "id": "example-1",
@@ -190,7 +193,10 @@
                 "rightStart": 2.23075
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "have you been getting on with"
+          ]
         },
         {
           "id": "example-2",
@@ -270,7 +276,10 @@
                 "rightStart": 4.20775
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "How have you been getting on with"
+          ]
         }
       ]
     },
@@ -370,7 +379,10 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "tell me a little more about"
+          ]
         },
         {
           "id": "example-3",
@@ -454,7 +466,10 @@
                 "rightStart": 6.81219
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "Can you tell me a little more about"
+          ]
         },
         {
           "id": "example-4",
@@ -561,7 +576,10 @@
                 "rightStart": 10.39475
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "tell me a little more about"
+          ]
         }
       ]
     },
@@ -685,7 +703,11 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "sounds like",
+            "has been a bit challenging"
+          ]
         },
         {
           "id": "example-7",
@@ -784,7 +806,11 @@
                 "rightStart": 20.04294
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "It sounds like",
+            "has been a bit challenging"
+          ]
         },
         {
           "id": "example-8",
@@ -868,7 +894,11 @@
                 "rightStart": 23.74894
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "sounds like",
+            "has been a bit challenging"
+          ]
         }
       ]
     },
@@ -995,7 +1025,11 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "What if we started with",
+            "after brushing"
+          ]
         },
         {
           "id": "example-5",
@@ -1075,7 +1109,10 @@
                 "rightStart": 13.59225
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "What if we started with"
+          ]
         },
         {
           "id": "example-6",
@@ -1155,7 +1192,11 @@
                 "rightStart": 16.77488
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "if we started with",
+            "before"
+          ]
         }
       ]
     },
@@ -1229,7 +1270,11 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "have things been",
+            "since our"
+          ]
         },
         {
           "id": "example-9",
@@ -1322,7 +1367,11 @@
                 "rightStart": 27.26194
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "What's been making",
+            "to fit them into"
+          ]
         },
         {
           "id": "dialogue-19",
@@ -1397,7 +1446,12 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "don't need to",
+            "fit",
+            "in at once"
+          ]
         },
         {
           "id": "dialogue-27",
@@ -1499,7 +1553,12 @@
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a"
-          }
+          },
+          "recallBlanks": [
+            "not about",
+            "but finding",
+            "that works for you"
+          ]
         },
         {
           "id": "example-10",
@@ -1577,7 +1636,11 @@
                 "rightStart": 29.93306
               }
             ]
-          }
+          },
+          "recallBlanks": [
+            "confident do you feel",
+            "giving that"
+          ]
         }
       ]
     }

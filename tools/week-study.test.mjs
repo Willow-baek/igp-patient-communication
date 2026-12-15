@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {installWeekStudy,patternMarkup,phraseRanges} from '../docs/week-study.mjs';
+import {installWeekStudy,patternMarkup,phraseRanges,recallWordRanges} from '../docs/week-study.mjs';
 import {resolveAudio} from '../docs/audio-source.mjs';
 import {practiceForLine,practiceSteps} from '../docs/practice-model.mjs';
 import {shuffledExamples} from '../docs/shadow-session.mjs';
@@ -66,5 +66,27 @@ test('Week 5 adds its four patterns and 12 examples without changing the recorde
  for(const item of examples)assert.equal(phraseRanges(item.en,item.pattern.emphasis).length,item.pattern.emphasis.length);
  for(const edit of [d=>d.baseScriptRevision='stale',d=>d.highlights[0].text+='!',d=>d.highlights[0].phrases=['missing'],d=>d.patterns[0].exercises.pop()]){
    const stale=structuredClone(data);edit(stale);assert.equal(installWeekStudy(weeks,stale),weeks);
+ }
+});
+
+test('Week 8 Blanks trains core phrases with timed word gaps and keeps English cues in every prompt',()=>{
+ const data=JSON.parse(fs.readFileSync(new URL('../docs/week-08-study.json',import.meta.url)));
+ const exercises=data.patterns.flatMap(p=>p.exercises);
+ assert.equal(exercises.length,17);
+ for(const item of exercises){
+  const ranges=recallWordRanges(item.answer,item.recallBlanks);
+  assert(ranges.length>=5&&ranges.length<item.recording.words.length,item.id);
+  const tokens=[...item.answer.matchAll(/\S+/g)];
+  for(const {start,end} of ranges){
+   const token=tokens.find(t=>t.index===start);
+   assert(token,item.id);
+   assert.equal(item.answer.slice(start,end),token[0].replace(/[,.!?]+$/,''));
+  }
+ }
+ const question=exercises.find(q=>q.id==='example-1');
+ assert.deepEqual(question.recallBlanks,['have you been getting on with']);
+ for(const invalid of [[],['missing words'],['hav'],[question.answer]]){
+  question.recallBlanks=invalid;
+  assert.equal(installWeekStudy(weeks,data),weeks);
  }
 });
