@@ -22,6 +22,10 @@
           "blanks": [
             "squat"
           ],
+          "recallBlanks": [
+            "Let's try a",
+            "together"
+          ],
           "chunks": {
             "basic": [
               "Let's try a squat together."
@@ -67,6 +71,10 @@
           "ko": "우리 같이 브릿지를 한번 해볼게요.",
           "blanks": [
             "glute bridge"
+          ],
+          "recallBlanks": [
+            "Let's try a",
+            "together"
           ],
           "chunks": {
             "basic": [
@@ -130,6 +138,11 @@
           "blanks": [
             "your chest up and your heels on the floor",
             "lower yourself down"
+          ],
+          "recallBlanks": [
+            "Keep your",
+            "up and your",
+            "as you lower yourself down"
           ],
           "chunks": {
             "basic": [
@@ -233,6 +246,11 @@
             "your knees straight",
             "slowly lower your heels"
           ],
+          "recallBlanks": [
+            "Keep your",
+            "straight as you",
+            "lower your"
+          ],
           "chunks": {
             "basic": [
               "Keep your knees straight",
@@ -307,6 +325,10 @@
           "blanks": [
             "your feet flat on the floor",
             "lift your hips"
+          ],
+          "recallBlanks": [
+            "Keep your",
+            "flat on the floor as you"
           ],
           "chunks": {
             "basic": [
@@ -408,6 +430,10 @@
           "blanks": [
             "thigh muscles"
           ],
+          "recallBlanks": [
+            "Can you feel your",
+            "working"
+          ],
           "chunks": {
             "basic": [
               "Can you feel your thigh muscles working?"
@@ -462,6 +488,10 @@
           "blanks": [
             "calf muscles"
           ],
+          "recallBlanks": [
+            "Can you feel your",
+            "working"
+          ],
           "chunks": {
             "basic": [
               "Can you feel your calf muscles working?"
@@ -515,6 +545,10 @@
           "ko": "엉덩이 근육에 힘이 들어가는 게 느껴지세요?",
           "blanks": [
             "glutes"
+          ],
+          "recallBlanks": [
+            "Can you feel your",
+            "working"
           ],
           "chunks": {
             "basic": [
@@ -577,6 +611,11 @@
           "blanks": [
             "Then bend your knees and push your hips back",
             "sit on a chair"
+          ],
+          "recallBlanks": [
+            "bend your",
+            "push your hips back",
+            "as if you're going to"
           ],
           "chunks": {
             "basic": [
@@ -692,6 +731,9 @@
             "Reach up",
             "touch the ceiling"
           ],
+          "recallBlanks": [
+            "as if you're going to"
+          ],
           "chunks": {
             "basic": [
               "Reach up",
@@ -779,6 +821,10 @@
           "after": "",
           "ko": "두 발을 어깨너비 정도로 벌리고 서세요.",
           "blanks": [],
+          "recallBlanks": [
+            "Stand with your",
+            "shoulder-width apart"
+          ],
           "chunks": {
             "basic": [
               "Stand with your feet",
@@ -840,6 +886,9 @@
           "after": "",
           "ko": "편하게 내려갈 수 있는 만큼만 내려가세요.",
           "blanks": [],
+          "recallBlanks": [
+            "go as low as feels"
+          ],
           "chunks": {
             "basic": [
               "Just go as low as feels comfortable."
@@ -893,6 +942,10 @@
           "after": "",
           "ko": "혼자 어떻게 하시는지 보여주시겠어요?",
           "blanks": [],
+          "recallBlanks": [
+            "could you show me how you'd",
+            "on your own"
+          ],
           "chunks": {
             "basic": [
               "Now, could you show me",
@@ -974,6 +1027,9 @@
           "after": "",
           "ko": "해 보니까 어떠세요?",
           "blanks": [],
+          "recallBlanks": [
+            "does that feel"
+          ],
           "chunks": {
             "basic": [
               "How does that feel?"

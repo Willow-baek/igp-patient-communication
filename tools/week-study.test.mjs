@@ -69,21 +69,28 @@ test('Week 5 adds its four patterns and 12 examples without changing the recorde
  }
 });
 
-test('Week 8 Blanks trains core phrases with timed word gaps and keeps English cues in every prompt',()=>{
- const data=JSON.parse(fs.readFileSync(new URL('../docs/week-08-study.json',import.meta.url)));
- const exercises=data.patterns.flatMap(p=>p.exercises);
- assert.equal(exercises.length,17);
- for(const item of exercises){
-  const ranges=recallWordRanges(item.answer,item.recallBlanks);
-  assert(ranges.length>=5&&ranges.length<item.recording.words.length,item.id);
-  const tokens=[...item.answer.matchAll(/\S+/g)];
-  for(const {start,end} of ranges){
-   const token=tokens.find(t=>t.index===start);
-   assert(token,item.id);
-   assert.equal(item.answer.slice(start,end),token[0].replace(/[,.!?]+$/,''));
+for(const [id,count] of [['08',17],['07',14],['06',9]]){
+ test(`Week ${id} Blanks trains core phrases with timed word gaps and keeps English cues in every prompt`,()=>{
+  const data=JSON.parse(fs.readFileSync(new URL(`../docs/week-${id}-study.json`,import.meta.url)));
+  const exercises=data.patterns.flatMap(p=>p.exercises);
+  assert.equal(exercises.length,count);
+  for(const item of exercises){
+   const ranges=recallWordRanges(item.answer,item.recallBlanks);
+   const minimum = id === '08' ? 5 : Math.min(4, item.recording.words.length - 1);
+   assert(ranges.length>=minimum&&ranges.length<item.recording.words.length,item.id);
+   const tokens=[...item.answer.matchAll(/\S+/g)];
+   for(const {start,end} of ranges){
+    const token=tokens.find(t=>t.index===start);
+    assert(token,item.id);
+    assert.equal(item.answer.slice(start,end),token[0].replace(/[,.!?]+$/,''));
+   }
   }
- }
- const question=exercises.find(q=>q.id==='example-1');
+ });
+}
+
+test('Week 8 rejects invalid recall targets',()=>{
+ const data=JSON.parse(fs.readFileSync(new URL('../docs/week-08-study.json',import.meta.url)));
+ const question=data.patterns.flatMap(p=>p.exercises).find(q=>q.id==='example-1');
  assert.deepEqual(question.recallBlanks,['have you been getting on with']);
  for(const invalid of [[],['missing words'],['hav'],[question.answer]]){
   question.recallBlanks=invalid;

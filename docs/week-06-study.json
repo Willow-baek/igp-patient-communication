@@ -21,6 +21,10 @@
           "blanks": [
             "things aren't improving as quickly as you'd hoped"
           ],
+          "recallBlanks": [
+            "It can be frustrating when",
+            "as quickly as"
+          ],
           "chunks": {
             "basic": [
               "It can be frustrating",
@@ -114,6 +118,9 @@
           "blanks": [
             "your pain keeps coming back"
           ],
+          "recallBlanks": [
+            "It can be frustrating when"
+          ],
           "chunks": {
             "basic": [
               "It can be frustrating",
@@ -199,6 +206,9 @@
           "blanks": [
             "that"
           ],
+          "recallBlanks": [
+            "something you're hoping to get back to"
+          ],
           "chunks": {
             "basic": [
               "Is that something",
@@ -270,6 +280,9 @@
           "blanks": [
             "running"
           ],
+          "recallBlanks": [
+            "something you're hoping to get back to"
+          ],
           "chunks": {
             "basic": [
               "Is running something",
@@ -339,6 +352,9 @@
           "ko": "다시 테니스를 치고 싶으신가요?",
           "blanks": [
             "playing tennis"
+          ],
+          "recallBlanks": [
+            "something you're hoping to get back to"
           ],
           "chunks": {
             "basic": [
@@ -427,6 +443,10 @@
             "your back",
             "different activities"
           ],
+          "recallBlanks": [
+            "can look at how",
+            "responds to"
+          ],
           "chunks": {
             "basic": [
               "We can look at",
@@ -512,6 +532,10 @@
           "blanks": [
             "your shoulder",
             "reaching overhead"
+          ],
+          "recallBlanks": [
+            "We can look at how",
+            "responds to"
           ],
           "chunks": {
             "basic": [
@@ -604,6 +628,9 @@
           "after": "",
           "ko": "왜 걱정되시는지 이해해요.",
           "blanks": [],
+          "recallBlanks": [
+            "can understand why you're"
+          ],
           "chunks": {
             "basic": [
               "I can understand",
@@ -661,6 +688,10 @@
           "after": "",
           "ko": "천천히 진행하면서 상황에 맞게 조절할 거예요.",
           "blanks": [],
+          "recallBlanks": [
+            "take it gradually",
+            "adjust things as we go"
+          ],
           "chunks": {
             "basic": [
               "We'll take it gradually",
