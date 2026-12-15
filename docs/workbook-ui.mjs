@@ -1,6 +1,6 @@
 import {patternMarkup,phraseRanges} from './week-study.mjs?v=6';
 import {createShadowSession} from './shadow-session.mjs?v=3';
-import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=5';
+import {createRecordingVoice,practiceChunks,shadowLevelOptions,wordFill} from './shadow-recording.mjs?v=6';
 
 const esc=text=>String(text??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const modes=[['reading','문장전체'],['hint','빈칸'],['ko','한국어'],['hidden','가리기']];
@@ -31,6 +31,11 @@ const shadowGuideSteps=[
   {image:'split',alt:'막대 2개가 선택되어 영어 문장이 두 구절로 나뉜 화면',title:'막대로 문장 나누기',text:'막대 1개는 문장 전체, 2개와 3개는 더 짧은 구절로 나눠요.'},
   {image:'listen',alt:'눌러서 들은 영어 구절에 색이 들어간 화면',title:'영어 구절 눌러 듣기',text:'어려운 구절을 누르면 그 부분만 들려요. 입 모양이 나오면 글자색을 따라 말해요.'},
   {image:'join',alt:'아래의 + 버튼으로 두 영어 구절을 이어 선택한 화면',title:'앞뒤 구절 붙여 말하기',text:'가운데 버튼 왼쪽 +는 앞 구절, 오른쪽 +는 뒤 구절을 붙여요. 익숙해지면 문장 전체를 말해보세요.'}
+];
+const chunkGuideSteps=[
+  {image:'chunks-split',alt:'두 조각으로 나눈 문장과 조각 수 선택 버튼',title:'두 조각부터 시작해요',text:'막대 수만큼 문장을 나눠요. 구절을 고르지 않고 가운데 버튼을 누르면 전체 문장이 들려요.'},
+  {...shadowGuideSteps[1],image:'chunks-listen'},
+  {...shadowGuideSteps[2],image:'chunks-join',text:'양쪽 +로 구절을 이어 보세요. 선택한 막대를 다시 누르면 구절 선택이 풀려요.'}
 ];
 const memoGuideSteps=[
   {image:'memo-english',version:2,alt:'English를 선택해 영어 예문만 표시한 화면',title:'English · 문장 전체 보기',text:'예문을 읽고 굵게 표시된 표현을 소리 내어 말해요. 가운데 버튼으로 예문을 들을 수 있어요.'},
@@ -64,16 +69,18 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
   const $=selector=>host?.querySelector(selector);
   const fieldPrefix=recall?'memo':'shadow';
   const guideId=`${fieldPrefix}Guide`;
-  const guideKey=`igp-${fieldPrefix}-guide-seen`;
-  const guideSteps=recall?memoGuideSteps:shadowGuideSteps;
+  let startWithChunks=false;
+  let guideKey=`igp-${fieldPrefix}-guide-seen`;
+  let guideSteps=recall?memoGuideSteps:shadowGuideSteps;
   const guideTitle=recall?'패턴 암기 사용법':'패턴 쉐도잉 사용법';
   const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
   const field=name=>$(`#${fieldPrefix}${name}`);
   const enhanced=()=>!recall&&Boolean(session.state.item?.recording);
   const manual=()=>recall||enhanced();
-  const levels=()=>shadowLevelOptions(session.state.item);
+  const levels=()=>shadowLevelOptions(session.state.item,startWithChunks);
   const visibleLevel=()=>{
     const available=levels();
+    if(startWithChunks)return (available.find(o=>o.count===level)??available.at(-1)).id;
     if(available.some(option=>option.id===level))return level;
     return level==='fine'?available.at(-1).id:'whole';
   };
@@ -153,7 +160,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
     const recording=enhanced();
     const translation=`<p id="${fieldPrefix}Korean" class="shadow-korean">${esc(state.item.ko)}</p>`;
     const available=recording?levels():[];
-    const listeningUnits=available.length>1?`<div class="shadow-levels" role="group" aria-label="듣기 단위">
+    const listeningUnits=(available.length>1||(startWithChunks&&split()))?`<div class="shadow-levels" role="group" aria-label="듣기 단위">
       ${available.map(({id,label,count})=>`<button data-shadow-level="${id}" aria-pressed="${id===visibleLevel()}" aria-label="${label}" title="${label}">${segmentIcon(count)}</button>`).join('')}
     </div>`:'';
     return `<div class="workbook-sheet${recording?' shadow-focused':recall?' shadow-recall':''}">
@@ -301,7 +308,12 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
         session?.stop();
         patterns=data?.patterns??null;
         lastId=null;
-        level='whole';
+        startWithChunks=!recall&&Boolean(data?.startWithChunks);
+        level=startWithChunks?2:'whole';
+        guideSteps=recall?memoGuideSteps:startWithChunks?chunkGuideSteps:shadowGuideSteps;
+        const nextKey=startWithChunks?'igp-shadow-chunks-guide-seen':'igp-'+fieldPrefix+'-guide-seen';
+        if(guideKey!==nextKey)guideSeen=false;
+        guideKey=nextKey;
         clock=null;
         const voice=data?.recordingUrl?createRecordingVoice(data.recordingUrl,{paceSpeech:true}):createVoice?.();
         session=patterns?createShadowSession({patterns,speak:(text,callbacks)=>{
@@ -324,9 +336,10 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       if(button.dataset.shadowMode||button.dataset.shadowLevel){
         const previousLevel=level;
         if(button.dataset.shadowMode)mode=button.dataset.shadowMode;
+        else if(startWithChunks)level=levels().find(o=>o.id===button.dataset.shadowLevel).count;
         else level=button.dataset.shadowLevel;
         prompt();
-        if(previousLevel!==level)session.resetFocus();
+        if(previousLevel!==level||startWithChunks)session.resetFocus();
         else draw();
         return true;
       }
@@ -346,7 +359,7 @@ export function createWorkbook({onStart=()=>{},getRate=()=>1,createVoice,recall=
       }else if(action==='previous')session.previous(true);
       else if(action==='last')session.moveFocus(0);
       else if(action==='join-left'||action==='join-right')join(action.slice(5));
-      else if(action==='restart'){level='whole';session.restart(manual());}
+      else if(action==='restart'){level=startWithChunks?2:'whole';session.restart(manual());}
       return true;
     },
   };

@@ -47,14 +47,27 @@ function hasShadowRecording(data){
       previousEnd=cut.leftEnd;
       previousStart=cut.rightStart;
     }
-    return ['basic','fine'].every(level=>{
+    const levels=item.chunks?.middle?['basic','middle','fine']:['basic','fine'];
+    if(data.startWithChunks){
+      const {basic,middle,fine}=item.chunks??{};
+      if(basic?.length!==2||![2,3,4].includes(fine?.length))return false;
+      if(fine.length===4?middle?.length!==3:middle!==undefined)return false;
+    }
+    let previous=[];
+    return levels.every(level=>{
       const parts=item.chunks?.[level];
       if(!Array.isArray(parts)||!parts.every(part=>typeof part==='string'&&part.trim())||parts.join(' ')!==text)return false;
       let words=0;
-      return parts.slice(0,-1).every(part=>{
+      const boundaries=parts.slice(0,-1).map(part=>{
         words+=part.split(/\s+/).length;
-        return cuts.has(words);
+        return words;
       });
+      if(!boundaries.every(word=>cuts.has(word)))return false;
+      if(data.startWithChunks){
+        if(!previous.every(word=>boundaries.includes(word)))return false;
+        previous=boundaries;
+      }
+      return true;
     });
   });
 }
@@ -69,7 +82,7 @@ export function installWeekStudy(weeks,data){
         phraseRanges(text,item.blanks).length===item.blanks.length;
     }));
     if(!validBlanks)return weeks;
-    return weeks.map(week=>week===base?{...week,study:{patterns:data.patterns,recordingUrl:data.recordingUrl}}:week);
+    return weeks.map(week=>week===base?{...week,study:{patterns:data.patterns,recordingUrl:data.recordingUrl,startWithChunks:data.startWithChunks===true}}:week);
   }
   if(base.id==='week-05'){
     if(!validPatterns(data.patterns,4)||!Array.isArray(data.highlights)||!data.highlights.length)return weeks;

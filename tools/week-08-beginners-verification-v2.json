@@ -1,0 +1,2840 @@
+{
+  "model": "faster-whisper small.en",
+  "results": [
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 0,
+      "end": 1.01256,
+      "text": "And how have you been",
+      "asr": "And how have you been...",
+      "match": true
+    },
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 0,
+      "end": 1.407,
+      "text": "And how have you been getting on",
+      "asr": "And how have you been getting on?",
+      "match": true
+    },
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 0,
+      "end": 3.14,
+      "text": "And how have you been getting on with your home exercises?",
+      "asr": "And how have you been getting on with your home exercises?",
+      "match": true
+    },
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 1.01256,
+      "end": 1.407,
+      "text": "getting on",
+      "asr": "getting on.",
+      "match": true
+    },
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 1.01256,
+      "end": 3.14,
+      "text": "getting on with your home exercises?",
+      "asr": "getting on with your home exercises.",
+      "match": true
+    },
+    {
+      "id": "dialogue-6",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-06/female/full.m4a",
+      "start": 1.407,
+      "end": 3.14,
+      "text": "with your home exercises?",
+      "asr": "with your home exercises.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0,
+      "end": 0.73025,
+      "text": "How have you been",
+      "asr": "How have you been?",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0,
+      "end": 1.18437,
+      "text": "How have you been getting on",
+      "asr": "How have you been getting on?",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0,
+      "end": 2.23075,
+      "text": "How have you been getting on with the exercises",
+      "asr": "How have you been getting on with the exercises?",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0,
+      "end": 3.08,
+      "text": "How have you been getting on with the exercises at home?",
+      "asr": "How have you been getting on with the exercises at home?",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0.73025,
+      "end": 1.18437,
+      "text": "getting on",
+      "asr": "getting on.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0.73025,
+      "end": 2.23075,
+      "text": "getting on with the exercises",
+      "asr": "getting on with the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 0.73025,
+      "end": 3.08,
+      "text": "getting on with the exercises at home?",
+      "asr": "getting on with the exercises at home.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 1.15437,
+      "end": 2.23075,
+      "text": "with the exercises",
+      "asr": "with the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 1.15437,
+      "end": 3.08,
+      "text": "with the exercises at home?",
+      "asr": "with the exercises at home.",
+      "match": true
+    },
+    {
+      "id": "example-1",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 2.23075,
+      "end": 3.08,
+      "text": "at home?",
+      "asr": "at home.",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 3.08,
+      "end": 3.89631,
+      "text": "How have you been",
+      "asr": "How have you been?",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 3.08,
+      "end": 4.23775,
+      "text": "How have you been getting on",
+      "asr": "How have you been getting on?",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 3.08,
+      "end": 5.46,
+      "text": "How have you been getting on with your morning walks?",
+      "asr": "How have you been getting on with your morning walks?",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 3.89631,
+      "end": 4.23775,
+      "text": "getting on",
+      "asr": "getting on.",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 3.89631,
+      "end": 5.46,
+      "text": "getting on with your morning walks?",
+      "asr": "getting on with your morning walks.",
+      "match": true
+    },
+    {
+      "id": "example-2",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 4.20775,
+      "end": 5.46,
+      "text": "with your morning walks?",
+      "asr": "with your morning walks.",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 0,
+      "end": 0.80463,
+      "text": "Can you tell me",
+      "asr": "Can you tell me",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 0,
+      "end": 1.323,
+      "text": "Can you tell me a little more",
+      "asr": "Can you tell me a little more?",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 0,
+      "end": 2.895,
+      "text": "Can you tell me a little more about what makes it difficult?",
+      "asr": "Can you tell me a little more about what makes it difficult?",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 0.76463,
+      "end": 1.323,
+      "text": "a little more",
+      "asr": "a little more.",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 0.76463,
+      "end": 2.895,
+      "text": "a little more about what makes it difficult?",
+      "asr": "a little more about what makes it difficult?",
+      "match": true
+    },
+    {
+      "id": "dialogue-11",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-11/female/full.m4a",
+      "start": 1.323,
+      "end": 2.895,
+      "text": "about what makes it difficult?",
+      "asr": "about what makes it difficult.",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 5.46,
+      "end": 6.30056,
+      "text": "Can you tell me",
+      "asr": "Can you tell me",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 5.46,
+      "end": 6.81219,
+      "text": "Can you tell me a little more",
+      "asr": "Can you tell me a little more?",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 5.46,
+      "end": 8.32,
+      "text": "Can you tell me a little more about your work schedule?",
+      "asr": "Can you tell me a little more about your work schedule?",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 6.27556,
+      "end": 6.81219,
+      "text": "a little more",
+      "asr": "a little more.",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 6.27556,
+      "end": 8.32,
+      "text": "a little more about your work schedule?",
+      "asr": "a little more about your work schedule.",
+      "match": true
+    },
+    {
+      "id": "example-3",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 6.81219,
+      "end": 8.32,
+      "text": "about your work schedule?",
+      "asr": "about your work schedule.",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 8.32,
+      "end": 9.10069,
+      "text": "Can you tell me",
+      "asr": "Can you tell me",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 8.32,
+      "end": 9.57,
+      "text": "Can you tell me a little more",
+      "asr": "Can you tell me a little more?",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 8.32,
+      "end": 10.39475,
+      "text": "Can you tell me a little more about how you feel",
+      "asr": "Can you tell me a little more about how you feel?",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 8.32,
+      "end": 11.84,
+      "text": "Can you tell me a little more about how you feel after the exercises?",
+      "asr": "Can you tell me a little more about how you feel after the exercises?",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 9.10069,
+      "end": 9.57,
+      "text": "a little more",
+      "asr": "a little more.",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 9.10069,
+      "end": 10.39475,
+      "text": "a little more about how you feel",
+      "asr": "a little more about how you feel.",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 9.10069,
+      "end": 11.84,
+      "text": "a little more about how you feel after the exercises?",
+      "asr": "a little more about how you feel after the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 9.57,
+      "end": 10.39475,
+      "text": "about how you feel",
+      "asr": "about how you feel",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 9.57,
+      "end": 11.84,
+      "text": "about how you feel after the exercises?",
+      "asr": "about how you feel after the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-4",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 10.39475,
+      "end": 11.84,
+      "text": "after the exercises?",
+      "asr": "after the exercises.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0,
+      "end": 0.863,
+      "text": "It sounds like",
+      "asr": "It sounds like",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0,
+      "end": 1.983,
+      "text": "It sounds like fitting the exercises",
+      "asr": "It sounds like fitting the exercises.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0,
+      "end": 3.107,
+      "text": "It sounds like fitting the exercises into your daily routine",
+      "asr": "It sounds like fitting the exercises into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0,
+      "end": 4.375,
+      "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "asr": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0.863,
+      "end": 1.983,
+      "text": "fitting the exercises",
+      "asr": "fitting the exercises.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0.863,
+      "end": 3.107,
+      "text": "fitting the exercises into your daily routine",
+      "asr": "fitting the exercises into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0.863,
+      "end": 4.375,
+      "text": "fitting the exercises into your daily routine has been a bit challenging.",
+      "asr": "fitting the exercises into your daily routine has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 1.983,
+      "end": 3.107,
+      "text": "into your daily routine",
+      "asr": "into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 1.983,
+      "end": 4.375,
+      "text": "into your daily routine has been a bit challenging.",
+      "asr": "into your daily routine has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "dialogue-10",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 3.107,
+      "end": 4.375,
+      "text": "has been a bit challenging.",
+      "asr": "has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 17.95,
+      "end": 18.88287,
+      "text": "It sounds like",
+      "asr": "It sounds like",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 17.95,
+      "end": 19.53775,
+      "text": "It sounds like finding time",
+      "asr": "It sounds like finding time",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 17.95,
+      "end": 20.04294,
+      "text": "It sounds like finding time after work",
+      "asr": "It sounds like finding time after work.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 17.95,
+      "end": 21.55,
+      "text": "It sounds like finding time after work has been a bit challenging.",
+      "asr": "It sounds like finding time after work has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 18.88287,
+      "end": 19.53775,
+      "text": "finding time",
+      "asr": "finding time.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 18.88287,
+      "end": 20.04294,
+      "text": "finding time after work",
+      "asr": "finding time after work.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 18.88287,
+      "end": 21.55,
+      "text": "finding time after work has been a bit challenging.",
+      "asr": "finding time after work has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 19.53775,
+      "end": 20.04294,
+      "text": "after work",
+      "asr": "after work.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 19.53775,
+      "end": 21.55,
+      "text": "after work has been a bit challenging.",
+      "asr": "after work has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-7",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 20.04294,
+      "end": 21.55,
+      "text": "has been a bit challenging.",
+      "asr": "has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 21.55,
+      "end": 22.456,
+      "text": "It sounds like",
+      "asr": "It sounds like",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 21.55,
+      "end": 23.74894,
+      "text": "It sounds like remembering the exercises",
+      "asr": "It sounds like remembering the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 21.55,
+      "end": 25.31,
+      "text": "It sounds like remembering the exercises has been a bit challenging.",
+      "asr": "It sounds like remembering the exercises has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 22.456,
+      "end": 23.74894,
+      "text": "remembering the exercises",
+      "asr": "remembering the exercises.",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 22.456,
+      "end": 25.31,
+      "text": "remembering the exercises has been a bit challenging.",
+      "asr": "remembering the exercises has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "example-8",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 23.74894,
+      "end": 25.31,
+      "text": "has been a bit challenging.",
+      "asr": "has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 0,
+      "end": 1.148,
+      "text": "What if we started with",
+      "asr": "What if we started with",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 0,
+      "end": 1.98225,
+      "text": "What if we started with just five minutes",
+      "asr": "What if we started with just five minutes?",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 0,
+      "end": 2.469,
+      "text": "What if we started with just five minutes in the morning,",
+      "asr": "What if we started with just five minutes in the morning?",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 0,
+      "end": 3.856,
+      "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "asr": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 1.148,
+      "end": 1.98225,
+      "text": "just five minutes",
+      "asr": "just five minutes.",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 1.148,
+      "end": 2.469,
+      "text": "just five minutes in the morning,",
+      "asr": "just five minutes in the morning",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 1.148,
+      "end": 3.856,
+      "text": "just five minutes in the morning, perhaps after brushing your teeth?",
+      "asr": "just five minutes in the morning, perhaps after brushing your teeth.",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 1.93225,
+      "end": 2.469,
+      "text": "in the morning,",
+      "asr": "in the morning.",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 1.93225,
+      "end": 3.856,
+      "text": "in the morning, perhaps after brushing your teeth?",
+      "asr": "in the morning, perhaps after brushing your teeth.",
+      "match": true
+    },
+    {
+      "id": "dialogue-20",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-20/female/full.m4a",
+      "start": 2.469,
+      "end": 3.856,
+      "text": "perhaps after brushing your teeth?",
+      "asr": "perhaps after brushing your teeth.",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 11.84,
+      "end": 12.855,
+      "text": "What if we started",
+      "asr": "What if we started",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 11.84,
+      "end": 13.61725,
+      "text": "What if we started with a short walk",
+      "asr": "What if we started with a short walk",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 11.84,
+      "end": 14.54,
+      "text": "What if we started with a short walk after lunch?",
+      "asr": "What if we started with a short walk after lunch?",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 12.855,
+      "end": 13.61725,
+      "text": "with a short walk",
+      "asr": "with a short walk.",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 12.855,
+      "end": 14.54,
+      "text": "with a short walk after lunch?",
+      "asr": "with a short walk after lunch.",
+      "match": true
+    },
+    {
+      "id": "example-5",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 13.59225,
+      "end": 14.54,
+      "text": "after lunch?",
+      "asr": "After lunch?",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 14.54,
+      "end": 15.66494,
+      "text": "What if we started with",
+      "asr": "What if we started with",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 14.54,
+      "end": 16.77488,
+      "text": "What if we started with just one exercise",
+      "asr": "What if we started with just one exercise",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 14.54,
+      "end": 17.95,
+      "text": "What if we started with just one exercise before breakfast?",
+      "asr": "What if we started with just one exercise before breakfast?",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 15.66494,
+      "end": 16.77488,
+      "text": "just one exercise",
+      "asr": "just one exercise.",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 15.66494,
+      "end": 17.95,
+      "text": "just one exercise before breakfast?",
+      "asr": "just one exercise before breakfast.",
+      "match": true
+    },
+    {
+      "id": "example-6",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 16.77488,
+      "end": 17.95,
+      "text": "before breakfast?",
+      "asr": "before breakfast.",
+      "match": true
+    },
+    {
+      "id": "dialogue-2",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a",
+      "start": 0,
+      "end": 1.368,
+      "text": "How have things been",
+      "asr": "How have things been?",
+      "match": true
+    },
+    {
+      "id": "dialogue-2",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a",
+      "start": 0,
+      "end": 2.575,
+      "text": "How have things been since our last session?",
+      "asr": "How have things been since our last session?",
+      "match": true
+    },
+    {
+      "id": "dialogue-2",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a",
+      "start": 1.368,
+      "end": 2.575,
+      "text": "since our last session?",
+      "asr": "since our last session.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 25.31,
+      "end": 26.30594,
+      "text": "What's been making",
+      "asr": "What's been making",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 25.31,
+      "end": 26.87081,
+      "text": "What's been making it difficult",
+      "asr": "What's been making it difficult?",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 25.31,
+      "end": 27.29194,
+      "text": "What's been making it difficult to fit them",
+      "asr": "What's been making it difficult to fit them",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 25.31,
+      "end": 28.48,
+      "text": "What's been making it difficult to fit them into your day?",
+      "asr": "What's been making it difficult to fit them into your day?",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 26.30594,
+      "end": 26.87081,
+      "text": "it difficult",
+      "asr": "it difficult.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 26.30594,
+      "end": 27.29194,
+      "text": "it difficult to fit them",
+      "asr": "it difficult to fit them.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 26.30594,
+      "end": 28.48,
+      "text": "it difficult to fit them into your day?",
+      "asr": "it difficult to fit them into your day.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 26.87081,
+      "end": 27.29194,
+      "text": "to fit them",
+      "asr": "to fit them.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 26.87081,
+      "end": 28.48,
+      "text": "to fit them into your day?",
+      "asr": "to fit them into your day.",
+      "match": true
+    },
+    {
+      "id": "example-9",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 27.26194,
+      "end": 28.48,
+      "text": "into your day?",
+      "asr": "into your day.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 0,
+      "end": 0.861,
+      "text": "We don't need to",
+      "asr": "We don't need to.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 0,
+      "end": 1.54781,
+      "text": "We don't need to fit everything in",
+      "asr": "We don't need to fit everything in.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 0,
+      "end": 2.282,
+      "text": "We don't need to fit everything in at once.",
+      "asr": "We don't need to fit everything in at once.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 0.861,
+      "end": 1.54781,
+      "text": "fit everything in",
+      "asr": "fit everything in.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 0.861,
+      "end": 2.282,
+      "text": "fit everything in at once.",
+      "asr": "fit everything in at once.",
+      "match": true
+    },
+    {
+      "id": "dialogue-19",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a",
+      "start": 1.54781,
+      "end": 2.282,
+      "text": "at once.",
+      "asr": "at once.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 0,
+      "end": 1.11806,
+      "text": "It’s not about",
+      "asr": "It's not about-",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 0,
+      "end": 1.959,
+      "text": "It’s not about being perfect,",
+      "asr": "It's not about being perfect.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 0,
+      "end": 3.22019,
+      "text": "It’s not about being perfect, but finding a routine",
+      "asr": "It's not about being perfect, but finding a routine",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 0,
+      "end": 4.191,
+      "text": "It’s not about being perfect, but finding a routine that works for you.",
+      "asr": "It's not about being perfect but finding a routine that works for you.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 1.11806,
+      "end": 1.959,
+      "text": "being perfect,",
+      "asr": "being perfect.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 1.11806,
+      "end": 3.22019,
+      "text": "being perfect, but finding a routine",
+      "asr": "being perfect but finding a routine.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 1.11806,
+      "end": 4.191,
+      "text": "being perfect, but finding a routine that works for you.",
+      "asr": "being perfect but finding a routine that works for you.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 1.959,
+      "end": 3.22019,
+      "text": "but finding a routine",
+      "asr": "but finding a routine",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 1.959,
+      "end": 4.191,
+      "text": "but finding a routine that works for you.",
+      "asr": "but finding a routine that works for you.",
+      "match": true
+    },
+    {
+      "id": "dialogue-27",
+      "path": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a",
+      "start": 3.22019,
+      "end": 4.191,
+      "text": "that works for you.",
+      "asr": "that works for you.",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 28.48,
+      "end": 29.38281,
+      "text": "How confident",
+      "asr": "How confident",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 28.48,
+      "end": 29.93306,
+      "text": "How confident do you feel",
+      "asr": "How confident do you feel?",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 28.48,
+      "end": 31.49,
+      "text": "How confident do you feel about giving that a try?",
+      "asr": "How confident do you feel about giving that a try?",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 29.38281,
+      "end": 29.93306,
+      "text": "do you feel",
+      "asr": "do you feel?",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 29.38281,
+      "end": 31.49,
+      "text": "do you feel about giving that a try?",
+      "asr": "do you feel about giving that a try?",
+      "match": true
+    },
+    {
+      "id": "example-10",
+      "path": "./audio/week-08/shadow-rachel-v1/examples.m4a",
+      "start": 29.93306,
+      "end": 31.49,
+      "text": "about giving that a try?",
+      "asr": "about giving that a try.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Hi John,",
+      "asr": "Hi, John.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "good to see you again.",
+      "asr": "Good to see you again.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Hi John, good to see you again.",
+      "asr": "Hi John, good to see you again.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Hi John,",
+      "asr": "Hi, John.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "good to see you again.",
+      "asr": "Good to see you again.",
+      "match": true
+    },
+    {
+      "id": "w8-line-01male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Hi John, good to see you again.",
+      "asr": "Hi John, good to see you again.",
+      "match": true
+    },
+    {
+      "id": "w8-line-02female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "How have things been",
+      "asr": "How have things been?",
+      "match": true
+    },
+    {
+      "id": "w8-line-02female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "since our last session?",
+      "asr": "since our last session.",
+      "match": true
+    },
+    {
+      "id": "w8-line-02female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "How have things been since our last session?",
+      "asr": "How have things been since our last session?",
+      "match": true
+    },
+    {
+      "id": "w8-line-02male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "How have things been",
+      "asr": "How have things been?",
+      "match": true
+    },
+    {
+      "id": "w8-line-02male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "since our last session?",
+      "asr": "since our last session.",
+      "match": true
+    },
+    {
+      "id": "w8-line-02male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "How have things been since our last session?",
+      "asr": "How have things been since our last session?",
+      "match": true
+    },
+    {
+      "id": "w8-line-04patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-04/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "My back",
+      "asr": "my back",
+      "match": true
+    },
+    {
+      "id": "w8-line-04patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-04/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "still feels uncomfortable",
+      "asr": "still feels uncomfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-04patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-04/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "sometimes, though.",
+      "asr": "sometimes though.",
+      "match": true
+    },
+    {
+      "id": "w8-line-04patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-04/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "My back still feels uncomfortable",
+      "asr": "My back still feels uncomfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-04patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-04/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "My back still feels uncomfortable sometimes, though.",
+      "asr": "My back still feels uncomfortable sometimes though.",
+      "match": true
+    },
+    {
+      "id": "w8-line-06female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been",
+      "asr": "And how have you been...",
+      "match": true
+    },
+    {
+      "id": "w8-line-06female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "getting on",
+      "asr": "getting on.",
+      "match": true
+    },
+    {
+      "id": "w8-line-06female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "with your home exercises?",
+      "asr": "with your home exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-06female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been getting on",
+      "asr": "And how have you been getting on?",
+      "match": true
+    },
+    {
+      "id": "w8-line-06female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been getting on with your home exercises?",
+      "asr": "And how have you been getting on with your home exercises?",
+      "match": true
+    },
+    {
+      "id": "w8-line-06male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been",
+      "asr": "And how have you been-",
+      "match": true
+    },
+    {
+      "id": "w8-line-06male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "getting on",
+      "asr": "getting on.",
+      "match": true
+    },
+    {
+      "id": "w8-line-06male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "with your home exercises?",
+      "asr": "with your home exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-06male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been getting on",
+      "asr": "And how have you been getting on-",
+      "match": true
+    },
+    {
+      "id": "w8-line-06male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-06/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "And how have you been getting on with your home exercises?",
+      "asr": "And how have you been getting on with your home exercises?",
+      "match": true
+    },
+    {
+      "id": "w8-line-07patient",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "To be honest,",
+      "asr": "To be honest.",
+      "match": true
+    },
+    {
+      "id": "w8-line-07patient",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I haven't been doing them",
+      "asr": "I haven't been doing them",
+      "match": true
+    },
+    {
+      "id": "w8-line-07patient",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "very regularly.",
+      "asr": "very regularly.",
+      "match": true
+    },
+    {
+      "id": "w8-line-07patient",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "To be honest, I haven't been doing them",
+      "asr": "To be honest, I haven't been doing them",
+      "match": true
+    },
+    {
+      "id": "w8-line-07patient",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "To be honest, I haven't been doing them very regularly.",
+      "asr": "To be honest, I haven't been doing them very regularly.",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I've been quite busy",
+      "asr": "I've been quite busy",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "with work,",
+      "asr": "with work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and I'm usually",
+      "asr": "and I'm usually",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "too tired",
+      "asr": "too tired.",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/chunk-5.m4a",
+      "start": 0,
+      "end": null,
+      "text": "when I get home.",
+      "asr": "when I get home.",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I've been quite busy with work,",
+      "asr": "I've been quite busy with work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I've been quite busy with work, and I'm usually",
+      "asr": "I've been quite busy with work and I'm usually",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/build-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I've been quite busy with work, and I'm usually too tired",
+      "asr": "I've been quite busy with work and I'm usually too tired",
+      "match": true
+    },
+    {
+      "id": "w8-line-08patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-08/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I've been quite busy with work, and I'm usually too tired when I get home.",
+      "asr": "I've been quite busy with work and I'm usually too tired when I get home.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like",
+      "asr": "It sounds like",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "fitting the exercises",
+      "asr": "fitting the exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "into your daily routine",
+      "asr": "into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "has been a bit challenging.",
+      "asr": "has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises",
+      "asr": "It sounds like fitting the exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises into your daily routine",
+      "asr": "It sounds like fitting the exercises into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10female",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "asr": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like",
+      "asr": "It sounds like",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "fitting the exercises",
+      "asr": "fitting the exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "into your daily routine",
+      "asr": "into your daily routine.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "has been a bit challenging.",
+      "asr": "has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises",
+      "asr": "It sounds like fitting the exercises",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises into your daily routine",
+      "asr": "It sounds like fitting the exercises into your daily routine",
+      "match": true
+    },
+    {
+      "id": "w8-line-10male",
+      "path": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "asr": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "match": true
+    },
+    {
+      "id": "w8-line-11female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me",
+      "asr": "Can you tell me?",
+      "match": true
+    },
+    {
+      "id": "w8-line-11female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a little more",
+      "asr": "a little more.",
+      "match": true
+    },
+    {
+      "id": "w8-line-11female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "about what makes it difficult?",
+      "asr": "about what makes it difficult.",
+      "match": true
+    },
+    {
+      "id": "w8-line-11female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me a little more",
+      "asr": "Can you tell me a little more?",
+      "match": true
+    },
+    {
+      "id": "w8-line-11female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me a little more about what makes it difficult?",
+      "asr": "Can you tell me a little more about what makes it difficult?",
+      "match": true
+    },
+    {
+      "id": "w8-line-11male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me",
+      "asr": "Can you tell me?",
+      "match": true
+    },
+    {
+      "id": "w8-line-11male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a little more",
+      "asr": "a little more",
+      "match": true
+    },
+    {
+      "id": "w8-line-11male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "about what makes it difficult?",
+      "asr": "about what makes it difficult.",
+      "match": true
+    },
+    {
+      "id": "w8-line-11male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me a little more",
+      "asr": "Can you tell me a little more?",
+      "match": true
+    },
+    {
+      "id": "w8-line-11male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-11/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Can you tell me a little more about what makes it difficult?",
+      "asr": "Can you tell me a little more about what makes it difficult?",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I usually leave home",
+      "asr": "I usually leave home",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "early for work,",
+      "asr": "early for work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and when I get back,",
+      "asr": "And when I get back...",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I need to sort out dinner",
+      "asr": "I need to sort out dinner.",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/chunk-5.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and a few other things.",
+      "asr": "and a few other things.",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I usually leave home early for work,",
+      "asr": "I usually leave home early for work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I usually leave home early for work, and when I get back,",
+      "asr": "I usually leave home early for work and when I get back",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/build-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I usually leave home early for work, and when I get back, I need to sort out dinner",
+      "asr": "I usually leave home early for work and when I get back I need to sort out dinner",
+      "match": true
+    },
+    {
+      "id": "w8-line-12patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-12/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+      "asr": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+      "match": true
+    },
+    {
+      "id": "w8-line-13patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-13/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I often forget",
+      "asr": "I often forget",
+      "match": true
+    },
+    {
+      "id": "w8-line-13patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-13/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "about the exercises.",
+      "asr": "about the exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-13patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-13/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I often forget about the exercises.",
+      "asr": "I often forget about the exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day",
+      "asr": "when during the day",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "do you think",
+      "asr": "do you think?",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "you might have",
+      "asr": "you might have.",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a little more time?",
+      "asr": "a little more time.",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think",
+      "asr": "When during the day do you think",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think you might have",
+      "asr": "When during the day do you think you might have",
+      "match": true
+    },
+    {
+      "id": "w8-line-15female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think you might have a little more time?",
+      "asr": "When during the day do you think you might have a little more time?",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day",
+      "asr": "when during the day",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "do you think",
+      "asr": "Do you think?",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "you might have",
+      "asr": "you might have.",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a little more time?",
+      "asr": "a little more time.",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think",
+      "asr": "When during the day do you think",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think you might have",
+      "asr": "When during the day do you think you might have",
+      "match": true
+    },
+    {
+      "id": "w8-line-15male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-15/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "When during the day do you think you might have a little more time?",
+      "asr": "When during the day do you think you might have a little more time?",
+      "match": true
+    },
+    {
+      "id": "w8-line-16patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-16/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Maybe in the morning,",
+      "asr": "maybe in the morning.",
+      "match": true
+    },
+    {
+      "id": "w8-line-16patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-16/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "before I leave",
+      "asr": "before I leave",
+      "match": true
+    },
+    {
+      "id": "w8-line-16patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-16/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "for work.",
+      "asr": "for work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-16patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-16/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Maybe in the morning, before I leave",
+      "asr": "maybe in the morning before I leave.",
+      "match": true
+    },
+    {
+      "id": "w8-line-16patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-16/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Maybe in the morning, before I leave for work.",
+      "asr": "maybe in the morning before I leave for work.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to",
+      "asr": "We don't need to",
+      "match": true
+    },
+    {
+      "id": "w8-line-19female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "fit everything in",
+      "asr": "fit everything in.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "at once.",
+      "asr": "at once.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to fit everything in",
+      "asr": "We don't need to fit everything in.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to fit everything in at once.",
+      "asr": "We don't need to fit everything in at once.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to",
+      "asr": "We don't need to-",
+      "match": true
+    },
+    {
+      "id": "w8-line-19male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "fit everything in",
+      "asr": "fit everything in.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "at once.",
+      "asr": "at once.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to fit everything in",
+      "asr": "We don't need to fit everything in.",
+      "match": true
+    },
+    {
+      "id": "w8-line-19male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-19/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "We don't need to fit everything in at once.",
+      "asr": "We don't need to fit everything in at once.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with",
+      "asr": "What if we started with",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "just five minutes",
+      "asr": "just five minutes.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "in the morning,",
+      "asr": "in the morning",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "perhaps after brushing your teeth?",
+      "asr": "perhaps after brushing your teeth.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes",
+      "asr": "What if we started with just five minutes?",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes in the morning,",
+      "asr": "What if we started with just five minutes in the morning?",
+      "match": true
+    },
+    {
+      "id": "w8-line-20female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "asr": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with",
+      "asr": "What if we started with",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "just five minutes",
+      "asr": "just five minutes.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "in the morning,",
+      "asr": "in the morning.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "perhaps after brushing your teeth?",
+      "asr": "perhaps after brushing your teeth.",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes",
+      "asr": "What if we started with just five minutes",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes in the morning,",
+      "asr": "What if we started with just five minutes in the morning?",
+      "match": true
+    },
+    {
+      "id": "w8-line-20male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-20/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "asr": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "match": true
+    },
+    {
+      "id": "w8-line-21patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-21/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I think",
+      "asr": "I think",
+      "match": true
+    },
+    {
+      "id": "w8-line-21patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-21/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I could manage that.",
+      "asr": "I could manage that.",
+      "match": true
+    },
+    {
+      "id": "w8-line-21patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-21/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "I think I could manage that.",
+      "asr": "I think I could manage that.",
+      "match": true
+    },
+    {
+      "id": "w8-line-22patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-22/patient/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Having a set time",
+      "asr": "Having a set time.",
+      "match": true
+    },
+    {
+      "id": "w8-line-22patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-22/patient/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "would probably",
+      "asr": "would probably.",
+      "match": true
+    },
+    {
+      "id": "w8-line-22patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-22/patient/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "help me remember.",
+      "asr": "help me remember.",
+      "match": true
+    },
+    {
+      "id": "w8-line-22patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-22/patient/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Having a set time would probably",
+      "asr": "Having a set time would probably",
+      "match": true
+    },
+    {
+      "id": "w8-line-22patient",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-22/patient/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Having a set time would probably help me remember.",
+      "asr": "Having a set time would probably help me remember.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with",
+      "asr": "Let's start with",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a few exercises",
+      "asr": "a few exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and gradually build up",
+      "asr": "and gradually build up.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "as you get more comfortable.",
+      "asr": "as you get more comfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises",
+      "asr": "Let's start with a few exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises and gradually build up",
+      "asr": "Let's start with a few exercises and gradually build up",
+      "match": true
+    },
+    {
+      "id": "w8-line-24female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "asr": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with",
+      "asr": "Let's start with",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "a few exercises",
+      "asr": "a few exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and gradually build up",
+      "asr": "and gradually build up",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "as you get more comfortable.",
+      "asr": "as you get more comfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises",
+      "asr": "Let's start with a few exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises and gradually build up",
+      "asr": "Let's start with a few exercises and gradually build up",
+      "match": true
+    },
+    {
+      "id": "w8-line-24male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-24/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "asr": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about",
+      "asr": "It's not about-",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "being perfect,",
+      "asr": "being perfect.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "but finding a routine",
+      "asr": "but finding a routine",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "that works for you.",
+      "asr": "that works for you.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect,",
+      "asr": "It's not about being perfect.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect, but finding a routine",
+      "asr": "It's not about being perfect, but finding a routine",
+      "match": true
+    },
+    {
+      "id": "w8-line-27female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect, but finding a routine that works for you.",
+      "asr": "It's not about being perfect but finding a routine that works for you.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about",
+      "asr": "It's not about...",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "being perfect,",
+      "asr": "being perfect.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "but finding a routine",
+      "asr": "but finding a routine",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "that works for you.",
+      "asr": "that works for you.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect,",
+      "asr": "It's not about being perfect.",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect, but finding a routine",
+      "asr": "It's not about being perfect, but finding a routine",
+      "match": true
+    },
+    {
+      "id": "w8-line-27male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-27/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "It’s not about being perfect, but finding a routine that works for you.",
+      "asr": "It's not about being perfect, but finding a routine that works for you.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises",
+      "asr": "your home exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "help manage",
+      "asr": "help manage.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "your back pain,",
+      "asr": "your back pain.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "build strength",
+      "asr": "Build strength.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/chunk-5.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and keep you active.",
+      "asr": "and keep you active.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage",
+      "asr": "Your home exercises help manage...",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain,",
+      "asr": "Your home exercises help manage your back pain.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/build-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain, build strength",
+      "asr": "Your home exercises help manage your back pain. Build strength.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "asr": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises",
+      "asr": "your home exercises.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "help manage",
+      "asr": "help manage.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "your back pain,",
+      "asr": "your back pain.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "build strength",
+      "asr": "Build strength.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/chunk-5.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and keep you active.",
+      "asr": "and keep you active.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage",
+      "asr": "your home exercises help manage.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain,",
+      "asr": "Your home exercises help manage your back pain.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/build-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain, build strength",
+      "asr": "Your home exercises help manage your back pain. Build strength.",
+      "match": true
+    },
+    {
+      "id": "w8-line-28male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-28/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "asr": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go",
+      "asr": "Give that routine a go.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "this week,",
+      "asr": "this week.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and we can adjust it",
+      "asr": "and we can adjust it.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "if needed!",
+      "asr": "if needed.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week,",
+      "asr": "Give that routine a go this week.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week, and we can adjust it",
+      "asr": "Give that routine a go this week and we can adjust it.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32female",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/female/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week, and we can adjust it if needed!",
+      "asr": "Give that routine a go this week and we can adjust it if needed.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/chunk-1.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go",
+      "asr": "Give that routine a go.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/chunk-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "this week,",
+      "asr": "this week.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/chunk-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "and we can adjust it",
+      "asr": "and we can adjust it.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/chunk-4.m4a",
+      "start": 0,
+      "end": null,
+      "text": "if needed!",
+      "asr": "if needed.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/build-2.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week,",
+      "asr": "Give that routine a go this week.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/build-3.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week, and we can adjust it",
+      "asr": "Give that routine a go this week and we can adjust it.",
+      "match": true
+    },
+    {
+      "id": "w8-line-32male",
+      "path": "audio/week-08/practice-2026-12-15-v2/w8-line-32/male/full.m4a",
+      "start": 0,
+      "end": null,
+      "text": "Give that routine a go this week, and we can adjust it if needed!",
+      "asr": "Give that routine a go this week and we can adjust it if needed.",
+      "match": true
+    }
+  ]
+}

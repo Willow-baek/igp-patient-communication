@@ -27,7 +27,8 @@
               "with your home exercises?"
             ],
             "fine": [
-              "And how have you been getting on",
+              "And how have you been",
+              "getting on",
               "with your home exercises?"
             ]
           },
@@ -57,7 +58,7 @@
                 0.989
               ],
               [
-                0.989,
+                1.01256,
                 1.269
               ],
               [
@@ -83,6 +84,11 @@
             ],
             "cuts": [
               {
+                "word": 5,
+                "leftEnd": 1.01256,
+                "rightStart": 1.01256
+              },
+              {
                 "word": 7,
                 "leftEnd": 1.407,
                 "rightStart": 1.407
@@ -106,7 +112,14 @@
               "with the exercises at home?"
             ],
             "fine": [
-              "How have you been getting on",
+              "How have you been",
+              "getting on",
+              "with the exercises",
+              "at home?"
+            ],
+            "middle": [
+              "How have you been",
+              "getting on",
               "with the exercises at home?"
             ]
           },
@@ -132,7 +145,7 @@
                 0.727
               ],
               [
-                0.727,
+                0.73025,
                 1.037
               ],
               [
@@ -162,9 +175,19 @@
             ],
             "cuts": [
               {
+                "word": 4,
+                "leftEnd": 0.73025,
+                "rightStart": 0.73025
+              },
+              {
                 "word": 6,
-                "leftEnd": 1.15437,
+                "leftEnd": 1.18437,
                 "rightStart": 1.15437
+              },
+              {
+                "word": 9,
+                "leftEnd": 2.23075,
+                "rightStart": 2.23075
               }
             ]
           }
@@ -184,7 +207,8 @@
               "with your morning walks?"
             ],
             "fine": [
-              "How have you been getting on",
+              "How have you been",
+              "getting on",
               "with your morning walks?"
             ]
           },
@@ -210,7 +234,7 @@
                 3.867
               ],
               [
-                3.867,
+                3.89631,
                 4.117
               ],
               [
@@ -235,6 +259,11 @@
               ]
             ],
             "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 3.89631,
+                "rightStart": 3.89631
+              },
               {
                 "word": 6,
                 "leftEnd": 4.23775,
@@ -269,7 +298,8 @@
               "about what makes it difficult?"
             ],
             "fine": [
-              "Can you tell me a little more",
+              "Can you tell me",
+              "a little more",
               "about what makes it difficult?"
             ]
           },
@@ -292,7 +322,7 @@
               ],
               [
                 0.69,
-                0.81
+                0.77463
               ],
               [
                 0.815,
@@ -329,6 +359,11 @@
             ],
             "cuts": [
               {
+                "word": 4,
+                "leftEnd": 0.80463,
+                "rightStart": 0.76463
+              },
+              {
                 "word": 7,
                 "leftEnd": 1.323,
                 "rightStart": 1.323
@@ -352,7 +387,8 @@
               "about your work schedule?"
             ],
             "fine": [
-              "Can you tell me a little more",
+              "Can you tell me",
+              "a little more",
               "about your work schedule?"
             ]
           },
@@ -375,7 +411,7 @@
               ],
               [
                 6.207,
-                6.307
+                6.30056
               ],
               [
                 6.307,
@@ -408,6 +444,11 @@
             ],
             "cuts": [
               {
+                "word": 4,
+                "leftEnd": 6.30056,
+                "rightStart": 6.27556
+              },
+              {
                 "word": 7,
                 "leftEnd": 6.81219,
                 "rightStart": 6.81219
@@ -430,9 +471,15 @@
               "about how you feel after the exercises?"
             ],
             "fine": [
-              "Can you tell me a little more",
+              "Can you tell me",
+              "a little more",
               "about how you feel",
               "after the exercises?"
+            ],
+            "middle": [
+              "Can you tell me",
+              "a little more",
+              "about how you feel after the exercises?"
             ]
           },
           "recording": {
@@ -454,7 +501,7 @@
               ],
               [
                 9.007,
-                9.107
+                9.10069
               ],
               [
                 9.107,
@@ -499,6 +546,11 @@
             ],
             "cuts": [
               {
+                "word": 4,
+                "leftEnd": 9.10069,
+                "rightStart": 9.10069
+              },
+              {
                 "word": 7,
                 "leftEnd": 9.57,
                 "rightStart": 9.57
@@ -541,6 +593,11 @@
               "It sounds like",
               "fitting the exercises",
               "into your daily routine",
+              "has been a bit challenging."
+            ],
+            "middle": [
+              "It sounds like",
+              "fitting the exercises into your daily routine",
               "has been a bit challenging."
             ]
           },
@@ -646,6 +703,12 @@
             ],
             "fine": [
               "It sounds like",
+              "finding time",
+              "after work",
+              "has been a bit challenging."
+            ],
+            "middle": [
+              "It sounds like",
               "finding time after work",
               "has been a bit challenging."
             ]
@@ -676,7 +739,7 @@
                 19.537
               ],
               [
-                19.537,
+                19.53775,
                 19.787
               ],
               [
@@ -709,6 +772,11 @@
                 "word": 3,
                 "leftEnd": 18.88287,
                 "rightStart": 18.88287
+              },
+              {
+                "word": 5,
+                "leftEnd": 19.53775,
+                "rightStart": 19.53775
               },
               {
                 "word": 7,
@@ -829,6 +897,12 @@
             ],
             "fine": [
               "What if we started with",
+              "just five minutes",
+              "in the morning,",
+              "perhaps after brushing your teeth?"
+            ],
+            "middle": [
+              "What if we started with",
               "just five minutes in the morning,",
               "perhaps after brushing your teeth?"
             ]
@@ -868,7 +942,7 @@
               ],
               [
                 1.665,
-                1.965
+                1.95225
               ],
               [
                 1.965,
@@ -910,6 +984,11 @@
                 "rightStart": 1.148
               },
               {
+                "word": 8,
+                "leftEnd": 1.98225,
+                "rightStart": 1.93225
+              },
+              {
                 "word": 11,
                 "leftEnd": 2.469,
                 "rightStart": 2.469
@@ -929,12 +1008,13 @@
           ],
           "chunks": {
             "basic": [
-              "What if we started with",
-              "a short walk after lunch?"
+              "What if we started",
+              "with a short walk after lunch?"
             ],
             "fine": [
-              "What if we started with",
-              "a short walk after lunch?"
+              "What if we started",
+              "with a short walk",
+              "after lunch?"
             ]
           },
           "recording": {
@@ -956,10 +1036,10 @@
               ],
               [
                 12.512,
-                12.847
+                12.855
               ],
               [
-                12.847,
+                12.855,
                 12.96862
               ],
               [
@@ -972,7 +1052,7 @@
               ],
               [
                 13.357,
-                13.597
+                13.59225
               ],
               [
                 13.612,
@@ -985,9 +1065,14 @@
             ],
             "cuts": [
               {
-                "word": 5,
-                "leftEnd": 12.96862,
-                "rightStart": 12.96862
+                "word": 4,
+                "leftEnd": 12.855,
+                "rightStart": 12.855
+              },
+              {
+                "word": 8,
+                "leftEnd": 13.61725,
+                "rightStart": 13.59225
               }
             ]
           }
@@ -1008,7 +1093,8 @@
             ],
             "fine": [
               "What if we started with",
-              "just one exercise before breakfast?"
+              "just one exercise",
+              "before breakfast?"
             ]
           },
           "recording": {
@@ -1049,7 +1135,7 @@
                 16.747
               ],
               [
-                16.752,
+                16.77488,
                 17.087
               ],
               [
@@ -1062,6 +1148,11 @@
                 "word": 5,
                 "leftEnd": 15.66494,
                 "rightStart": 15.66494
+              },
+              {
+                "word": 8,
+                "leftEnd": 16.77488,
+                "rightStart": 16.77488
               }
             ]
           }
@@ -1153,8 +1244,15 @@
               "to fit them into your day?"
             ],
             "fine": [
+              "What's been making",
+              "it difficult",
+              "to fit them",
+              "into your day?"
+            ],
+            "middle": [
               "What's been making it difficult",
-              "to fit them into your day?"
+              "to fit them",
+              "into your day?"
             ]
           },
           "recording": {
@@ -1172,7 +1270,7 @@
               ],
               [
                 26.007,
-                26.317
+                26.30594
               ],
               [
                 26.317,
@@ -1192,7 +1290,7 @@
               ],
               [
                 27.157,
-                27.297
+                27.26194
               ],
               [
                 27.297,
@@ -1209,9 +1307,19 @@
             ],
             "cuts": [
               {
+                "word": 3,
+                "leftEnd": 26.30594,
+                "rightStart": 26.30594
+              },
+              {
                 "word": 5,
                 "leftEnd": 26.87081,
                 "rightStart": 26.87081
+              },
+              {
+                "word": 8,
+                "leftEnd": 27.29194,
+                "rightStart": 27.26194
               }
             ]
           }
@@ -1230,7 +1338,8 @@
             ],
             "fine": [
               "We don't need to",
-              "fit everything in at once."
+              "fit everything in",
+              "at once."
             ]
           },
           "recording": {
@@ -1264,7 +1373,7 @@
               ],
               [
                 1.447,
-                1.557
+                1.54781
               ],
               [
                 1.562,
@@ -1280,6 +1389,11 @@
                 "word": 4,
                 "leftEnd": 0.861,
                 "rightStart": 0.861
+              },
+              {
+                "word": 7,
+                "leftEnd": 1.54781,
+                "rightStart": 1.54781
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-19/female/full.m4a"
@@ -1298,8 +1412,15 @@
               "but finding a routine that works for you."
             ],
             "fine": [
+              "It’s not about",
+              "being perfect,",
+              "but finding a routine",
+              "that works for you."
+            ],
+            "middle": [
               "It’s not about being perfect,",
-              "but finding a routine that works for you."
+              "but finding a routine",
+              "that works for you."
             ]
           },
           "recording": {
@@ -1320,7 +1441,7 @@
                 1.086
               ],
               [
-                1.086,
+                1.11806,
                 1.336
               ],
               [
@@ -1341,7 +1462,7 @@
               ],
               [
                 2.801,
-                3.226
+                3.22019
               ],
               [
                 3.226,
@@ -1362,9 +1483,19 @@
             ],
             "cuts": [
               {
+                "word": 3,
+                "leftEnd": 1.11806,
+                "rightStart": 1.11806
+              },
+              {
                 "word": 5,
                 "leftEnd": 1.959,
                 "rightStart": 1.959
+              },
+              {
+                "word": 9,
+                "leftEnd": 3.22019,
+                "rightStart": 3.22019
               }
             ],
             "url": "./audio/week-08/practice-2026-12-15-v1/w8-line-27/female/full.m4a"
@@ -1383,7 +1514,8 @@
               "about giving that a try?"
             ],
             "fine": [
-              "How confident do you feel",
+              "How confident",
+              "do you feel",
               "about giving that a try?"
             ]
           },
@@ -1401,7 +1533,7 @@
                 29.357
               ],
               [
-                29.357,
+                29.38281,
                 29.427
               ],
               [
@@ -1435,6 +1567,11 @@
             ],
             "cuts": [
               {
+                "word": 2,
+                "leftEnd": 29.38281,
+                "rightStart": 29.38281
+              },
+              {
                 "word": 5,
                 "leftEnd": 29.93306,
                 "rightStart": 29.93306
@@ -1444,5 +1581,6 @@
         }
       ]
     }
-  ]
+  ],
+  "startWithChunks": true
 }

@@ -62,6 +62,8 @@ Week 5는 제공된 워크북의 4개 패턴·12개 예문을 같은 방식으�
 
 ## 정식 Week 6·7·8 패턴 쉐도잉·암기
 
+정식 Week 8 쉐도잉은 `startWithChunks` 설정으로 두 조각부터 표시한다. 구절을 선택하지 않으면 가운데 버튼으로 문장 전체를 듣는다. 같은 막대를 다시 누르면 선택이 풀린다. 17개 중 7개는 2·3·4조각, 9개는 2·3조각, 한 문장은 2조각으로 연습한다. 4조각 예문의 `chunks.middle`은 3조각 단계다. 대화 연습은 `tools/week-08-practice-beginners-v2.json`을 사용해 20문장을 68구간으로 나눈다. 재현 명령은 `python tools/build-practice-audio.py tools/week-08-practice-beginners-v2.json`이다.
+
 정식 Week 8은 제공받은 대화 32문장을 유지하며 `docs/week-08-study.json`에서 바꿔 말하기 4개 패턴의 예문 12개와 통암기 문장 5개를 제공한다. 기존 Rachel 대화 녹음 7개를 재사용한다. Google Docs Day 2 연습 질문 3개와 변형 예문 7개는 `docs/audio/week-08/shadow-rachel-v1/`에 Rachel 원본과 음량을 맞춘 재생 파일로 보관한다.
 
 `docs/week-07-study.json`은 Sally의 표현북과 확정 대화에서 고른 운동 지도 예문 14개를 담는다. 같은 패턴에 운동 이름·자세·근육을 바꿔 넣는다. Blanks는 바꿔 말할 구절을 빈칸 하나씩으로 가리며, 통째로 외울 문장에는 한국어만 표시한다. 듣기와 따라 말하기에는 기존 노래방 효과를 사용한다. 기존 Rachel 대화 음성 6개를 재사용하고, 새 변형 8개만 ElevenLabs에서 생성했다. 재생 구간의 ASR 검증은 직접 청취 검수와 구분한다.

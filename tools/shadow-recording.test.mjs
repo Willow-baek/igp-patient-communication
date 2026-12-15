@@ -94,3 +94,26 @@ test('each visible level subdivides the previous one and the reported sentence h
   ]);
   assert.deepEqual(shadowLevelOptions(items.find(item=>item.id==='3-2')).map(option=>option.count),[1]);
 });
+
+test('Week 8 starts split and keeps every coarser boundary when subdividing',()=>{
+  const data=JSON.parse(readFileSync(new URL('../docs/week-08-study.json',import.meta.url)));
+  const {study}=installWeekStudy(weeks,data).find(w=>w.id==='week-08');
+  assert.equal(study.startWithChunks,true);
+  const items=study.patterns.flatMap(p=>p.exercises);
+  for(const item of items){
+    const levels=shadowLevelOptions(item,study.startWithChunks);
+    assert.deepEqual(levels.map(l=>l.count),[2,3,4].slice(0,item.chunks.fine.length-1));
+    let previous=[];
+    for(const {id,count} of levels){
+      const chunks=practiceChunks(item,id);
+      assert.equal(chunks.length,count);
+      assert(previous.every(end=>chunks.some(c=>c.last===end)));
+      previous=chunks.map(c=>c.last);
+      assert.deepEqual(recordingRange(item.recording,{first:0,last:chunks.at(-1).last}),recordingRange(item.recording));
+    }
+  }
+  const example=items.find(q=>q.id==='example-1');
+  assert.deepEqual(example.chunks.fine,['How have you been','getting on','with the exercises','at home?']);
+  delete example.chunks.middle;
+  assert.equal(installWeekStudy(weeks,data),weeks);
+});

@@ -9,11 +9,14 @@ export function practiceChunks(item,level){
   });
 }
 
-export function shadowLevelOptions(item){
+export function shadowLevelOptions(item,startWithChunks=false){
   const options=[{id:'whole',label:'전체',count:1}];
-  for(const [id,label] of [['basic','구절'],['fine','짧게']]){
+  for(const [id,label] of [['basic','구절'],['middle','세 구절'],['fine','짧게']]){
     const count=item.chunks?.[id]?.length??0;
     if(count>options.at(-1).count)options.push({id,label,count});
+  }
+  if(startWithChunks&&options.length>1){
+    return options.slice(1).map(option=>({...option,label:option.count+'조각'}));
   }
   return options;
 }

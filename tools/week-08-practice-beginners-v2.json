@@ -1,0 +1,685 @@
+{
+  "week": "week-08",
+  "scriptRevision": "2026-12-15-provided-week-08-day-02",
+  "assetVersion": "practice-2026-12-15-v2",
+  "units": [
+    {
+      "id": "w8-line-01",
+      "lines": [
+        0
+      ],
+      "speaker": "Physio",
+      "text": "Hi John, good to see you again.",
+      "chunks": [
+        "Hi John,",
+        "good to see you again."
+      ],
+      "audio": {
+        "female": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-01/female/full.m4a"
+        },
+        "male": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-01/male/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w8-line-02",
+      "lines": [
+        1
+      ],
+      "speaker": "Physio",
+      "text": "How have things been since our last session?",
+      "chunks": [
+        "How have things been",
+        "since our last session?"
+      ],
+      "audio": {
+        "female": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-02/female/full.m4a"
+        },
+        "male": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/chunk-2.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-02/male/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w8-line-04",
+      "lines": [
+        3
+      ],
+      "text": "My back still feels uncomfortable sometimes, though.",
+      "speaker": "Patient",
+      "chunks": [
+        "My back",
+        "still feels uncomfortable",
+        "sometimes, though."
+      ]
+    },
+    {
+      "id": "w8-line-06",
+      "lines": [
+        5
+      ],
+      "text": "And how have you been getting on with your home exercises?",
+      "speaker": "Physio",
+      "chunks": [
+        "And how have you been",
+        "getting on",
+        "with your home exercises?"
+      ]
+    },
+    {
+      "id": "w8-line-07",
+      "lines": [
+        6
+      ],
+      "speaker": "Patient",
+      "text": "To be honest, I haven't been doing them very regularly.",
+      "chunks": [
+        "To be honest,",
+        "I haven't been doing them",
+        "very regularly."
+      ],
+      "audio": {
+        "patient": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/chunk-3.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/build-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-07/patient/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w8-line-08",
+      "lines": [
+        7
+      ],
+      "text": "I've been quite busy with work, and I'm usually too tired when I get home.",
+      "speaker": "Patient",
+      "chunks": [
+        "I've been quite busy",
+        "with work,",
+        "and I'm usually",
+        "too tired",
+        "when I get home."
+      ]
+    },
+    {
+      "id": "w8-line-10",
+      "lines": [
+        9
+      ],
+      "speaker": "Physio",
+      "text": "It sounds like fitting the exercises into your daily routine has been a bit challenging.",
+      "chunks": [
+        "It sounds like",
+        "fitting the exercises",
+        "into your daily routine",
+        "has been a bit challenging."
+      ],
+      "audio": {
+        "female": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-3.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/chunk-4.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/build-3.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-10/female/full.m4a"
+        },
+        "male": {
+          "chunks": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-1.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-3.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/chunk-4.m4a"
+          ],
+          "buildUp": [
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-2.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/build-3.m4a",
+            "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a"
+          ],
+          "full": "audio/week-08/practice-2026-12-15-v1/w8-line-10/male/full.m4a"
+        }
+      }
+    },
+    {
+      "id": "w8-line-11",
+      "lines": [
+        10
+      ],
+      "text": "Can you tell me a little more about what makes it difficult?",
+      "speaker": "Physio",
+      "chunks": [
+        "Can you tell me",
+        "a little more",
+        "about what makes it difficult?"
+      ]
+    },
+    {
+      "id": "w8-line-12",
+      "lines": [
+        11
+      ],
+      "text": "I usually leave home early for work, and when I get back, I need to sort out dinner and a few other things.",
+      "speaker": "Patient",
+      "chunks": [
+        "I usually leave home",
+        "early for work,",
+        "and when I get back,",
+        "I need to sort out dinner",
+        "and a few other things."
+      ]
+    },
+    {
+      "id": "w8-line-13",
+      "lines": [
+        12
+      ],
+      "text": "I often forget about the exercises.",
+      "speaker": "Patient",
+      "chunks": [
+        "I often forget",
+        "about the exercises."
+      ]
+    },
+    {
+      "id": "w8-line-15",
+      "lines": [
+        14
+      ],
+      "text": "When during the day do you think you might have a little more time?",
+      "speaker": "Physio",
+      "chunks": [
+        "When during the day",
+        "do you think",
+        "you might have",
+        "a little more time?"
+      ]
+    },
+    {
+      "id": "w8-line-16",
+      "lines": [
+        15
+      ],
+      "text": "Maybe in the morning, before I leave for work.",
+      "speaker": "Patient",
+      "chunks": [
+        "Maybe in the morning,",
+        "before I leave",
+        "for work."
+      ]
+    },
+    {
+      "id": "w8-line-19",
+      "lines": [
+        18
+      ],
+      "text": "We don't need to fit everything in at once.",
+      "speaker": "Physio",
+      "chunks": [
+        "We don't need to",
+        "fit everything in",
+        "at once."
+      ]
+    },
+    {
+      "id": "w8-line-20",
+      "lines": [
+        19
+      ],
+      "text": "What if we started with just five minutes in the morning, perhaps after brushing your teeth?",
+      "speaker": "Physio",
+      "chunks": [
+        "What if we started with",
+        "just five minutes",
+        "in the morning,",
+        "perhaps after brushing your teeth?"
+      ]
+    },
+    {
+      "id": "w8-line-21",
+      "lines": [
+        20
+      ],
+      "text": "I think I could manage that.",
+      "speaker": "Patient",
+      "chunks": [
+        "I think",
+        "I could manage that."
+      ]
+    },
+    {
+      "id": "w8-line-22",
+      "lines": [
+        21
+      ],
+      "text": "Having a set time would probably help me remember.",
+      "speaker": "Patient",
+      "chunks": [
+        "Having a set time",
+        "would probably",
+        "help me remember."
+      ]
+    },
+    {
+      "id": "w8-line-24",
+      "lines": [
+        23
+      ],
+      "text": "Let's start with a few exercises and gradually build up as you get more comfortable.",
+      "speaker": "Physio",
+      "chunks": [
+        "Let's start with",
+        "a few exercises",
+        "and gradually build up",
+        "as you get more comfortable."
+      ]
+    },
+    {
+      "id": "w8-line-27",
+      "lines": [
+        26
+      ],
+      "text": "It’s not about being perfect, but finding a routine that works for you.",
+      "speaker": "Physio",
+      "chunks": [
+        "It’s not about",
+        "being perfect,",
+        "but finding a routine",
+        "that works for you."
+      ]
+    },
+    {
+      "id": "w8-line-28",
+      "lines": [
+        27
+      ],
+      "text": "Your home exercises help manage your back pain, build strength and keep you active.",
+      "speaker": "Physio",
+      "chunks": [
+        "Your home exercises",
+        "help manage",
+        "your back pain,",
+        "build strength",
+        "and keep you active."
+      ]
+    },
+    {
+      "id": "w8-line-32",
+      "lines": [
+        31
+      ],
+      "text": "Give that routine a go this week, and we can adjust it if needed!",
+      "speaker": "Physio",
+      "chunks": [
+        "Give that routine a go",
+        "this week,",
+        "and we can adjust it",
+        "if needed!"
+      ]
+    }
+  ],
+  "tracks": {
+    "female": [
+      {
+        "unit": 3,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 6.378,
+        "end": 9.518,
+        "cuts": [
+          7.39056,
+          7.76
+        ],
+        "tailPadding": [
+          0,
+          0.025,
+          0
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 7,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 15.377,
+        "end": 18.272,
+        "cuts": [
+          16.15163,
+          16.7
+        ],
+        "tailPadding": [
+          0.03,
+          0,
+          0
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 10,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 19.808,
+        "end": 22.896,
+        "cuts": [
+          21.049,
+          21.462,
+          21.90019
+        ],
+        "tailPadding": [
+          0,
+          0,
+          0.03,
+          0
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 12,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 23.91,
+        "end": 26.192,
+        "cuts": [
+          24.771,
+          25.45781
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 13,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 26.192,
+        "end": 30.048,
+        "cuts": [
+          27.34,
+          28.14425,
+          28.661
+        ],
+        "tailPadding": [
+          0,
+          0.03,
+          0,
+          0
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 16,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 30.927,
+        "end": 36.412,
+        "cuts": [
+          32.00138,
+          33.246,
+          34.509
+        ],
+        "tailPadding": [
+          0.025,
+          0,
+          0,
+          0
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 17,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 38.271,
+        "end": 42.462,
+        "cuts": [
+          39.38906,
+          40.23,
+          41.49119
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 18,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 42.462,
+        "end": 47.212,
+        "cuts": [
+          43.704,
+          44.24437,
+          45.077,
+          45.905
+        ],
+        "gainDb": 8.57
+      },
+      {
+        "unit": 19,
+        "source": "audio/week-08/original/W8_PT_female.mp3",
+        "start": 48.221,
+        "end": 51.7747,
+        "cuts": [
+          49.40631,
+          49.941,
+          50.9185
+        ],
+        "gainDb": 8.57
+      }
+    ],
+    "male": [
+      {
+        "unit": 3,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 5.996,
+        "end": 8.861,
+        "cuts": [
+          6.92406,
+          7.303
+        ]
+      },
+      {
+        "unit": 7,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 15.282,
+        "end": 18.335,
+        "cuts": [
+          16.0735,
+          16.544
+        ]
+      },
+      {
+        "unit": 10,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 19.853,
+        "end": 23.469,
+        "cuts": [
+          21.529,
+          21.972,
+          22.40131
+        ]
+      },
+      {
+        "unit": 12,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 24.659,
+        "end": 26.94,
+        "cuts": [
+          25.53,
+          26.18625
+        ]
+      },
+      {
+        "unit": 13,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 26.94,
+        "end": 31.837,
+        "cuts": [
+          28.4,
+          29.21625,
+          29.984
+        ],
+        "tailPadding": [
+          0,
+          0.03,
+          0,
+          0
+        ]
+      },
+      {
+        "unit": 16,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 32.733,
+        "end": 37.975,
+        "cuts": [
+          33.68756,
+          34.96,
+          36.186
+        ]
+      },
+      {
+        "unit": 17,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 38.799,
+        "end": 43.736,
+        "cuts": [
+          39.7435,
+          40.607,
+          41.93688
+        ]
+      },
+      {
+        "unit": 18,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 43.736,
+        "end": 48.369,
+        "cuts": [
+          44.904,
+          45.35156,
+          46.32,
+          47.187
+        ]
+      },
+      {
+        "unit": 19,
+        "source": "audio/week-08/original/W8_PT_male.mp3",
+        "start": 49.537,
+        "end": 53.4988,
+        "cuts": [
+          50.859,
+          51.462,
+          52.60281
+        ]
+      }
+    ],
+    "patient": [
+      {
+        "unit": 2,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 1.25,
+        "end": 4.154,
+        "cuts": [
+          1.92894,
+          2.92
+        ]
+      },
+      {
+        "unit": 5,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 7.484,
+        "end": 11.334,
+        "cuts": [
+          8.54,
+          9.2,
+          9.92294,
+          10.435
+        ]
+      },
+      {
+        "unit": 8,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 11.334,
+        "end": 16.493,
+        "cuts": [
+          12.48975,
+          13.2,
+          14.17,
+          15.353
+        ]
+      },
+      {
+        "unit": 9,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 16.493,
+        "end": 18.579,
+        "cuts": [
+          17.21019
+        ]
+      },
+      {
+        "unit": 11,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 18.579,
+        "end": 21.168,
+        "cuts": [
+          19.781,
+          20.519
+        ],
+        "tailPadding": [
+          0,
+          0.025,
+          0
+        ]
+      },
+      {
+        "unit": 14,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 22.785,
+        "end": 24.462,
+        "cuts": [
+          23.379
+        ]
+      },
+      {
+        "unit": 15,
+        "source": "audio/week-08/original/W8_pt.mp3",
+        "start": 24.462,
+        "end": 27.023,
+        "cuts": [
+          25.7,
+          26.11281
+        ]
+      }
+    ]
+  }
+}
