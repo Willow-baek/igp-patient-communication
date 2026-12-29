@@ -132,7 +132,7 @@ test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
   assert(nav.includes('data-week="week-05"'));
   assert(nav.includes('data-week="week-06"'));
   assert(nav.includes('data-week="week-07"'));
-  for(const id of ['week-02','week-08'])assert(!nav.includes(`data-week="${id}"`));
+  for(const id of ['week-02','week-08','week-09'])assert(!nav.includes(`data-week="${id}"`));
   assert(result.elements.get('#content').innerHTML.includes(content.weeks[0].title));
   assert.deepEqual(result.replaced,['#week-01']);
 });
@@ -260,4 +260,14 @@ test('missing study module falls back to the canonical Week 4 dialogue',async()=
 test('a stale study module keeps normal dialogue and does not show the workbook',async()=>{
  const result=await load({hash:'#week-04',staleStudy:true});const html=result.elements.get('#content').innerHTML;
  assert.equal((html.match(/data-play=/g)||[]).length,20);assert(!html.includes('role="tablist"'));
+});
+
+test('paid Week 9 renders the 29 dialogue sentences with both voice choices and stays absent from the free page',async()=>{
+  const main=await load({hash:'#week-09'});
+  assert.equal(main.elements.get('#currentWeek').textContent,'Week 9');
+  assert.equal((main.elements.get('#content').innerHTML.match(/data-play=/g)||[]).length,29);
+  assert.equal(main.elements.get('#playAll').disabled,false);
+  const free=await load({free:true,hash:'#week-09'});
+  assert(!free.elements.get('#weeks').innerHTML.includes('data-week="week-09"'));
+  assert.deepEqual(free.replaced,['#week-01']);
 });

@@ -1,0 +1,471 @@
+{
+  "week": "week-09",
+  "scriptRevision": "2026-12-30-provided-week-09-day-02",
+  "generation": {
+    "service": "ElevenLabs",
+    "model": "Eleven Multilingual v2",
+    "voices": {
+      "female": "Rachel",
+      "male": "Australian Neutral",
+      "patient": "John C"
+    }
+  },
+  "validation": {
+    "speechRecognition": "faster-whisper small.en, local CPU, word-level timestamps",
+    "boundaryMethod": "each adjacent sentence aligned to waveform silence; audio extracted continuously from source",
+    "directListening": "not performed; ASR and waveform only",
+    "isolatedFemaleLine11": "Standalone clip ASR matched source verbatim after duplicated and appeared at a full-track ASR segment boundary."
+  },
+  "tracks": {
+    "female": {
+      "original": "audio/week-09/original/W9_PT_female.mp3",
+      "sha256": "294f794bf702a6967e3b0e6cca0384302688a189f243ce4fcf404ab1d0b15604",
+      "sourceLufs": -32.57,
+      "sourceTruePeakDbfs": -13.84,
+      "gainDb": 7.07,
+      "clips": [
+        {
+          "line": 1,
+          "start": 0.0,
+          "end": 4.3527,
+          "text": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+          "asrText": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/01.m4a"
+        },
+        {
+          "line": 4,
+          "start": 4.3527,
+          "end": 8.5733,
+          "text": "You mentioned that you've been experiencing some unusual symptoms recently.",
+          "asrText": "You mentioned that you've been experiencing some unusual symptoms recently.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/04.m4a"
+        },
+        {
+          "line": 5,
+          "start": 8.5733,
+          "end": 12.4202,
+          "text": "I'd like you to book an appointment with your GP to get those checked out.",
+          "asrText": "I'd like you to book an appointment with your GP to get those checked out.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/05.m4a"
+        },
+        {
+          "line": 7,
+          "start": 12.4202,
+          "end": 14.9039,
+          "text": "I can understand why you'd be worried.",
+          "asrText": "I can understand why you'd be worried.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/07.m4a"
+        },
+        {
+          "line": 8,
+          "start": 14.9039,
+          "end": 22.6149,
+          "text": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+          "asrText": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/08.m4a"
+        },
+        {
+          "line": 10,
+          "start": 22.6149,
+          "end": 24.638,
+          "text": "It's hard to say at this stage.",
+          "asrText": "It's hard to say at this stage.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/10.m4a"
+        },
+        {
+          "line": 11,
+          "start": 24.638,
+          "end": 29.9172,
+          "text": "Your GP can take a closer look and decide if you need any further tests.",
+          "asrText": "Your GP can take a closer look and decide if you need any further tests.",
+          "asrSimilarity": 1,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/11.m4a"
+        },
+        {
+          "line": 13,
+          "start": 29.9172,
+          "end": 34.4718,
+          "text": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+          "asrText": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/13.m4a"
+        },
+        {
+          "line": 14,
+          "start": 34.4718,
+          "end": 37.6598,
+          "text": "Once you've had that checked, we can review your treatment plan.",
+          "asrText": "Once you've had that checked, we can review your treatment plan.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/14.m4a"
+        },
+        {
+          "line": 17,
+          "start": 37.6598,
+          "end": 40.5078,
+          "text": "I'd suggest seeing your GP first.",
+          "asrText": "I'd suggest seeing your GP first.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/17.m4a"
+        },
+        {
+          "line": 18,
+          "start": 40.5078,
+          "end": 45.1883,
+          "text": "They can decide whether you need any further tests or a referral to a specialist.",
+          "asrText": "They can decide whether you need any further tests or a referral to a specialist.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/18.m4a"
+        },
+        {
+          "line": 21,
+          "start": 45.1883,
+          "end": 49.6138,
+          "text": "Just contact your GP and explain the symptoms you've been experiencing.",
+          "asrText": "Just contact your GP and explain the symptoms you've been experiencing.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/21.m4a"
+        },
+        {
+          "line": 22,
+          "start": 49.6138,
+          "end": 52.9729,
+          "text": "I'll also make a note of our discussion in your clinical notes.",
+          "asrText": "I'll also make a note of our discussion in your clinical notes.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/22.m4a"
+        },
+        {
+          "line": 24,
+          "start": 52.9729,
+          "end": 54.3787,
+          "text": "Sounds good.",
+          "asrText": "Sounds good.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/24.m4a"
+        },
+        {
+          "line": 25,
+          "start": 54.3787,
+          "end": 57.0694,
+          "text": "If your symptoms get worse, don't wait for your appointment.",
+          "asrText": "If your symptoms get worse, don't wait for your appointment.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/25.m4a"
+        },
+        {
+          "line": 26,
+          "start": 57.0694,
+          "end": 59.0972,
+          "text": "Please seek medical attention sooner.",
+          "asrText": "Please seek medical attention sooner.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/26.m4a"
+        },
+        {
+          "line": 28,
+          "start": 59.0972,
+          "end": 60.3677,
+          "text": "No problem, John.",
+          "asrText": "No problem John.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/28.m4a"
+        },
+        {
+          "line": 29,
+          "start": 60.3677,
+          "end": 63.1379,
+          "text": "Do you have any other questions before we finish today?",
+          "asrText": "Do you have any other questions before we finish today?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/female/29.m4a"
+        }
+      ]
+    },
+    "male": {
+      "original": "audio/week-09/original/W9_PT_male.mp3",
+      "sha256": "963b6de23167e91852f58955699e8b69aea2be969a5c3df6685ca6ef94066bfb",
+      "sourceLufs": -25.5,
+      "sourceTruePeakDbfs": -3.42,
+      "gainDb": 0,
+      "clips": [
+        {
+          "line": 1,
+          "start": 0.0,
+          "end": 5.0545,
+          "text": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+          "asrText": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/01.m4a"
+        },
+        {
+          "line": 4,
+          "start": 5.0545,
+          "end": 8.8629,
+          "text": "You mentioned that you've been experiencing some unusual symptoms recently.",
+          "asrText": "You mentioned that you've been experiencing some unusual symptoms recently.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/04.m4a"
+        },
+        {
+          "line": 5,
+          "start": 8.8629,
+          "end": 12.7374,
+          "text": "I'd like you to book an appointment with your GP to get those checked out.",
+          "asrText": "I'd like you to book an appointment with your GP to get those checked out.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/05.m4a"
+        },
+        {
+          "line": 7,
+          "start": 12.7374,
+          "end": 14.9653,
+          "text": "I can understand why you'd be worried.",
+          "asrText": "I can understand why you'd be worried.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/07.m4a"
+        },
+        {
+          "line": 8,
+          "start": 14.9653,
+          "end": 21.6781,
+          "text": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+          "asrText": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/08.m4a"
+        },
+        {
+          "line": 10,
+          "start": 21.6781,
+          "end": 23.7606,
+          "text": "It's hard to say at this stage.",
+          "asrText": "It's hard to say at this stage.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/10.m4a"
+        },
+        {
+          "line": 11,
+          "start": 23.7606,
+          "end": 27.9238,
+          "text": "Your GP can take a closer look and decide if you need any further tests.",
+          "asrText": "Your GP can take a closer look and decide if you need any further tests,",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/11.m4a"
+        },
+        {
+          "line": 13,
+          "start": 27.9238,
+          "end": 32.1544,
+          "text": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+          "asrText": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/13.m4a"
+        },
+        {
+          "line": 14,
+          "start": 32.1544,
+          "end": 35.7554,
+          "text": "Once you've had that checked, we can review your treatment plan.",
+          "asrText": "Once you've had that checked, we can review your treatment plan.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/14.m4a"
+        },
+        {
+          "line": 17,
+          "start": 35.7554,
+          "end": 38.1622,
+          "text": "I'd suggest seeing your GP first.",
+          "asrText": "I'd suggest seeing your GP first.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/17.m4a"
+        },
+        {
+          "line": 18,
+          "start": 38.1622,
+          "end": 42.877,
+          "text": "They can decide whether you need any further tests or a referral to a specialist.",
+          "asrText": "They can decide whether you need any further tests or a referral to a specialist.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/18.m4a"
+        },
+        {
+          "line": 21,
+          "start": 42.877,
+          "end": 46.9685,
+          "text": "Just contact your GP and explain the symptoms you've been experiencing.",
+          "asrText": "Just contact your GP and explain the symptoms you've been experiencing.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/21.m4a"
+        },
+        {
+          "line": 22,
+          "start": 46.9685,
+          "end": 50.3419,
+          "text": "I'll also make a note of our discussion in your clinical notes.",
+          "asrText": "I'll also make a note of our discussion in your clinical notes.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/22.m4a"
+        },
+        {
+          "line": 24,
+          "start": 50.3419,
+          "end": 51.591,
+          "text": "Sounds good.",
+          "asrText": "Sounds good.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/24.m4a"
+        },
+        {
+          "line": 25,
+          "start": 51.591,
+          "end": 54.6126,
+          "text": "If your symptoms get worse, don't wait for your appointment.",
+          "asrText": "If your symptoms get worse, Don't wait for your appointment.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/25.m4a"
+        },
+        {
+          "line": 26,
+          "start": 54.6126,
+          "end": 56.897,
+          "text": "Please seek medical attention sooner.",
+          "asrText": "Please seek medical attention sooner",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/26.m4a"
+        },
+        {
+          "line": 28,
+          "start": 56.897,
+          "end": 58.3789,
+          "text": "No problem, John.",
+          "asrText": "No problem, John.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/28.m4a"
+        },
+        {
+          "line": 29,
+          "start": 58.3789,
+          "end": 60.9175,
+          "text": "Do you have any other questions before we finish today?",
+          "asrText": "Do you have any other questions before we finish today?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/male/29.m4a"
+        }
+      ]
+    },
+    "patient": {
+      "original": "audio/week-09/original/W9_pt.mp3",
+      "sha256": "54ef01164fcaec9ec5a7b512917de1ccc18f27fec1ff14eb9f9e39044107ae1e",
+      "sourceLufs": -18.14,
+      "sourceTruePeakDbfs": -1.13,
+      "gainDb": 0,
+      "clips": [
+        {
+          "line": 2,
+          "start": 0.0,
+          "end": 0.7372,
+          "text": "Sure.",
+          "asrText": "Sure.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/02.m4a"
+        },
+        {
+          "line": 3,
+          "start": 0.7372,
+          "end": 2.3038,
+          "text": "Is everything okay?",
+          "asrText": "Is everything okay?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/03.m4a"
+        },
+        {
+          "line": 6,
+          "start": 2.3038,
+          "end": 3.9126,
+          "text": "Oh, should I be worried?",
+          "asrText": "Oh, should I be worried?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/06.m4a"
+        },
+        {
+          "line": 9,
+          "start": 3.9126,
+          "end": 6.1041,
+          "text": "Do you think it could be related to my back pain?",
+          "asrText": "Do you think it could be related to my back pain?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/09.m4a"
+        },
+        {
+          "line": 12,
+          "start": 6.1041,
+          "end": 8.8471,
+          "text": "Does that mean I should stop physiotherapy for now?",
+          "asrText": "Does that mean I should stop physiotherapy for now?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/12.m4a"
+        },
+        {
+          "line": 15,
+          "start": 8.8471,
+          "end": 9.9256,
+          "text": "I see.",
+          "asrText": "I see.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/15.m4a"
+        },
+        {
+          "line": 16,
+          "start": 9.9256,
+          "end": 11.5153,
+          "text": "Do I need to see a specialist?",
+          "asrText": "Do I need to see a specialist?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/16.m4a"
+        },
+        {
+          "line": 19,
+          "start": 11.5153,
+          "end": 12.4909,
+          "text": "All right.",
+          "asrText": "All right.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/19.m4a"
+        },
+        {
+          "line": 20,
+          "start": 12.4909,
+          "end": 14.1949,
+          "text": "What should I do next?",
+          "asrText": "What should I do next?",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/20.m4a"
+        },
+        {
+          "line": 23,
+          "start": 14.1949,
+          "end": 17.096,
+          "text": "Okay, I'll give them a call and book an appointment.",
+          "asrText": "Okay, I'll give them a call and book an appointment.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/23.m4a"
+        },
+        {
+          "line": 27,
+          "start": 17.096,
+          "end": 18.4686,
+          "text": "Thanks for explaining that.",
+          "asrText": "Thanks for explaining that.",
+          "asrSimilarity": 1.0,
+          "audio": "audio/week-09/sentences-2026-12-30-v1/patient/27.m4a"
+        }
+      ]
+    }
+  }
+}

@@ -176,3 +176,26 @@ test('Week 8 preserves the supplied turns and plays all 32 sentences with either
     assert.equal(a.element('#playAll').textContent,'전체 듣기');
   }
 });
+
+test('Week 9 preserves the supplied turns and plays all 29 sentences with either physio',async()=>{
+  const index=content.findIndex(w=>w.id==='week-09');
+  const week=content[index];
+  const source=fs.readFileSync(new URL('../W9/W9_script.md',import.meta.url),'utf8');
+  const turns=Map.groupBy(week.lines,line=>line.turn);
+  assert.deepEqual([...turns.values()].map(lines=>
+    (lines[0].speaker==='Patient'?'John':'Physio')+': '+lines.map(l=>l.en).join(' ')
+  ),source.split('## Dialogue\n')[1].trim().split('\n\n'));
+  assert.equal(week.lines.length,29);
+  for(const voice of ['female','male']){
+    const a=app(index,voice);
+    await a.play(0,true);
+    for(const [i,line] of week.lines.entries()){
+      if(i)await a.next();
+      const url=line.speaker==='Patient'?line.audio:line.audioVoices[voice];
+      assert.equal(a.audio.plays[i].url,url);
+      assert(fs.statSync(new URL('../docs/'+url,import.meta.url)).size>0);
+      a.audio.onended();
+    }
+    assert.equal(a.element('#playAll').textContent,'전체 듣기');
+  }
+});

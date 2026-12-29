@@ -225,3 +225,7 @@ Week 4 환자의 여러 문장이 있는 말풍선은 첫 문장부터 순서대
 2026-11-17 사용자가 4주차 대화문 전체에 `/` 구분을 지정했다. 현재는 기존 20개 본문 말풍선 모두에서 치료사 남녀·환자 고정 보이스로 총 70개의 사용자 지정 구간을 연습한다. 원본의 마지막 치료사 차례는 기존처럼 두 본문 말풍선에 유지하며 선택한 구간도 각 말풍선 안에 둔다. 완성된 구간 끝에서 누적 연결을 다시 시작하되, 사용자가 한 구간으로 표시한 “over the last few weeks. Initially, I only felt it occasionally,”는 마침표를 가로질러도 그대로 유지한다. 첫 환자 대사의 이전 9구간은 이번 7구간으로 대체하며 `incident` 끝 8.42초는 유지한다. 최신 계획은 `tools/week-04-all-manual-v7.json`, 최종 재현은 `python tools/build-week-04-all-manual-practice.py`, 현재 파일은 `practice-all-manual-2026-11-17-v7/`다. 본문·일반 재생·전체 듣기·음량·기존 자산은 유지한다. 원본 대사별 단어 시간 재확인은 `tools/week-04-all-manual-word-review-v7.json`, 인접 조각 경계 검토는 `tools/week-04-all-manual-boundary-review-v7.json`, 현재 파일의 ASR 결과는 `tools/week-04-audio-verification.json`에 보존한다. 직접 청취 검수와 구분한다.
 
 전체 수동 구분 v7의 검증 요약은 `tools/week-04-all-manual-validation-v7.json`이다. 새 연습 파일 163개 중 156개는 ASR 문구가 일치하고, 짧은 접속사·어미·연결 발음 등 7개는 인식 차이를 검토 항목으로 남겼다. 완성 연습 그룹 39개와 원본 대사별 재정렬 31개는 모두 대본과 일치했다. 이 결과는 직접 청취 확인을 대신하지 않는다.
+
+## Week 9 — 주치의 진료 권하기
+
+정식 Week 9는 사용자가 제공한 *Referring a Patient to Their GP* 17개 발화를 정확한 29개 문장별 말풍선으로 표시한다. Eleven Multilingual v2 Rachel·Australian Neutral·John C 원본과 47개 문장 음성은 `docs/audio/week-09/`에 있다. ASR 검증과 실제 무음 구간을 확인하여 원본에서 문장 음성을 추출하고 여성 음성을 남성 수준으로 +7.07dB 보정했다. 원문과 역할별 대본, 구간·검증 기록은 `W9/`를 기준으로 한다. 무료 공개 범위 및 기존 비밀번호 설정에는 변경이 없다. 별도 패턴 워크북과 구절 세분화 음성은 추가하지 않았다. 직접 청취 검수와 ASR·파형 검증을 구분한다.
