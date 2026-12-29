@@ -237,3 +237,25 @@ test('Week 4 follows every user-selected slash, including the explicit cross-sen
   }
   assert.equal(practiceForLine(week,5).chunks[1],'over the last few weeks. Initially, I only felt it occasionally,');
 });
+
+test('Week 9 exposes verified two-phrase practice without changing full sentence playback',()=>{
+  const week=weeks.find(w=>w.id==='week-09');
+  const source=JSON.parse(fs.readFileSync(new URL('week-09-practice-boundaries.json',import.meta.url)));
+  assert.equal(week.practice.units.length,11);
+  assert.deepEqual(week.practice.units.map(u=>u.lines[0]+1),[1,5,8,9,13,14,18,21,23,25,29]);
+  assert.equal(practiceForLine(week,1),null);
+  for(const unit of week.practice.units){
+    const line=week.lines[unit.lines[0]];
+    assert.equal(unit.chunks.join(' '),line.en);
+    for(const voice of ['female','male']){
+      const steps=practiceSteps(unit,voice);
+      assert.deepEqual(steps.map(s=>s.kind),['chunk','chunk','full']);
+      assert.equal(steps[2].url,line.speaker==='Patient'?line.audio:line.audioVoices[voice]);
+      const spec=source.units.find(s=>s.id===unit.id);
+      const track=spec.tracks[line.speaker==='Patient'?'patient':voice];
+      assert(track.start<track.cuts[0]&&track.cuts[0]<track.end);
+      for(const step of steps)assert(fs.statSync(new URL('../docs/'+step.url,import.meta.url)).size>0);
+    }
+    if(line.speaker==='Patient')assert.deepEqual(practiceSteps(unit,'female'),practiceSteps(unit,'male'));
+  }
+});

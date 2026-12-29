@@ -228,4 +228,4 @@ Week 4 환자의 여러 문장이 있는 말풍선은 첫 문장부터 순서대
 
 ## Week 9 — 주치의 진료 권하기
 
-정식 Week 9는 사용자가 제공한 *Referring a Patient to Their GP* 17개 발화를 정확한 29개 문장별 말풍선으로 표시한다. Eleven Multilingual v2 Rachel·Australian Neutral·John C 원본과 47개 문장 음성은 `docs/audio/week-09/`에 있다. ASR 검증과 실제 무음 구간을 확인하여 원본에서 문장 음성을 추출하고 여성 음성을 남성 수준으로 +7.07dB 보정했다. 원문과 역할별 대본, 구간·검증 기록은 `W9/`를 기준으로 한다. 무료 공개 범위 및 기존 비밀번호 설정에는 변경이 없다. 별도 패턴 워크북과 구절 세분화 음성은 추가하지 않았다. 직접 청취 검수와 ASR·파형 검증을 구분한다.
+정식 Week 9는 사용자가 제공한 *Referring a Patient to Their GP* 17개 발화를 정확한 29개 문장별 말풍선으로 표시한다. Eleven Multilingual v2 Rachel·Australian Neutral·John C 원본과 47개 문장 음성은 `docs/audio/week-09/`에 있다. ASR 검증과 실제 무음 구간을 확인하여 원본에서 문장 음성을 추출하고 여성 음성을 남성 수준으로 +7.07dB 보정했다. 원문과 역할별 대본, 구간·검증 기록은 `W9/`를 기준으로 한다. 무료 공개 범위 및 기존 비밀번호 설정에는 변경이 없다. 긴 11개 대화 문장은 22개 의미 구간으로 나눠 연습한다. PC 더블클릭/모바일 길게 누르기 또는 Shift+Enter로 기존 구간 연습을 열며, 짧은 대사와 안전한 구간 경계를 확보하지 못한 대사는 일반 재생을 유지한다. 원본의 연속 추출 구간 및 기존 문장 전체 음성을 사용하며, 합성 무음을 넣지 않는다. 재현: `python tools/build-week-09-practice.py`, 경계 및 구간별 ASR 확인은 `tools/week-09-practice-boundaries.json`. 별도 패턴 워크북은 추가하지 않았다. 직접 청취 검수와 ASR·파형 검증을 구분한다.

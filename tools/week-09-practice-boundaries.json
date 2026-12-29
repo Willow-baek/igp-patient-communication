@@ -1,0 +1,905 @@
+{
+  "week": "week-09",
+  "scriptRevision": "2026-12-30-provided-week-09-day-02",
+  "assetVersion": "practice-2026-12-30-v1",
+  "method": "Local faster-whisper small.en word alignment and quiet waveform valleys, followed by separate ASR on each proposed chunk. Original sentence clips reused for final continuous playback. Direct listening not performed.",
+  "units": [
+    {
+      "id": "w9-line-01",
+      "lines": [
+        0
+      ],
+      "speaker": "Physio",
+      "text": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+      "chunks": [
+        "John, before we continue with your treatment today,",
+        "there's something I'd like to discuss with you."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 0.0,
+          "end": 4.3527,
+          "cuts": [
+            2.3746
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 2.3746,
+              "quiet": [
+                2.3347,
+                2.4145
+              ],
+              "before": " today,",
+              "after": " there's",
+              "asr": [
+                2.24,
+                2.4
+              ],
+              "quality": 0.0525
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 0.0,
+          "end": 5.0545,
+          "cuts": [
+            2.8186
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 2.8186,
+              "quiet": [
+                2.5841,
+                3.0531
+              ],
+              "before": " today,",
+              "after": " there's",
+              "asr": [
+                2.52,
+                3.02
+              ],
+              "quality": 0.4446
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "John, before we continue with your treatment today,",
+            "actual": "John, before we continue with your treatment today...",
+            "similarity": 1.0,
+            "start": 0.0,
+            "end": 2.3746
+          },
+          {
+            "expected": "there's something I'd like to discuss with you.",
+            "actual": "There's something I'd like to discuss with you.",
+            "similarity": 1.0,
+            "start": 2.3746,
+            "end": 4.3527
+          }
+        ],
+        "male": [
+          {
+            "expected": "John, before we continue with your treatment today,",
+            "actual": "John, before we continue with your treatment today",
+            "similarity": 1.0,
+            "start": 0.0,
+            "end": 2.8186
+          },
+          {
+            "expected": "there's something I'd like to discuss with you.",
+            "actual": "There's something I'd like to discuss with you.",
+            "similarity": 1.0,
+            "start": 2.8186,
+            "end": 5.0545
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-05",
+      "lines": [
+        4
+      ],
+      "speaker": "Physio",
+      "text": "I'd like you to book an appointment with your GP to get those checked out.",
+      "chunks": [
+        "I'd like you to book an appointment with your GP",
+        "to get those checked out."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 8.5733,
+          "end": 12.4202,
+          "cuts": [
+            11.0798
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 11.0798,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 8.8629,
+          "end": 12.7374,
+          "cuts": [
+            11.3816
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 11.3816,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "I'd like you to book an appointment with your GP",
+            "actual": "I'd like you to book an appointment with your GP.",
+            "similarity": 1.0,
+            "start": 8.5733,
+            "end": 11.0798
+          },
+          {
+            "expected": "to get those checked out.",
+            "actual": "to get those checked out.",
+            "similarity": 1.0,
+            "start": 11.0798,
+            "end": 12.4202
+          }
+        ],
+        "male": [
+          {
+            "expected": "I'd like you to book an appointment with your GP",
+            "actual": "I'd like you to book an appointment with your GP.",
+            "similarity": 1.0,
+            "start": 8.8629,
+            "end": 11.3816
+          },
+          {
+            "expected": "to get those checked out.",
+            "actual": "to get those checked out.",
+            "similarity": 1.0,
+            "start": 11.3816,
+            "end": 12.7374
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-08",
+      "lines": [
+        7
+      ],
+      "speaker": "Physio",
+      "text": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+      "chunks": [
+        "It doesn't necessarily mean there's anything serious going on,",
+        "but I think it's important to have those symptoms checked properly."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 14.9039,
+          "end": 22.6149,
+          "cuts": [
+            18.8347
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 18.8347,
+              "quiet": [
+                18.5977,
+                19.0717
+              ],
+              "before": " on,",
+              "after": " but",
+              "asr": [
+                18.62,
+                18.94
+              ],
+              "quality": 0.4466
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 14.9653,
+          "end": 21.6781,
+          "cuts": [
+            18.3034
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 18.3034,
+              "quiet": [
+                17.9791,
+                18.6277
+              ],
+              "before": " on,",
+              "after": " but",
+              "asr": [
+                18.08,
+                18.44
+              ],
+              "quality": 0.6268
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "It doesn't necessarily mean there's anything serious going on,",
+            "actual": "It doesn't necessarily mean there's anything serious going on.",
+            "similarity": 1.0,
+            "start": 14.9039,
+            "end": 18.8347
+          },
+          {
+            "expected": "but I think it's important to have those symptoms checked properly.",
+            "actual": "But I think it's important to have those symptoms checked properly.",
+            "similarity": 1.0,
+            "start": 18.8347,
+            "end": 22.6149
+          }
+        ],
+        "male": [
+          {
+            "expected": "It doesn't necessarily mean there's anything serious going on,",
+            "actual": "It doesn't necessarily mean there's anything serious going on.",
+            "similarity": 1.0,
+            "start": 14.9653,
+            "end": 18.3034
+          },
+          {
+            "expected": "but I think it's important to have those symptoms checked properly.",
+            "actual": "But I think it's important to have those symptoms checked properly.",
+            "similarity": 1.0,
+            "start": 18.3034,
+            "end": 21.6781
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-09",
+      "lines": [
+        8
+      ],
+      "speaker": "Patient",
+      "text": "Do you think it could be related to my back pain?",
+      "chunks": [
+        "Do you think it could be related",
+        "to my back pain?"
+      ],
+      "tracks": {
+        "patient": {
+          "source": "audio/week-09/original/W9_pt.mp3",
+          "start": 3.9126,
+          "end": 6.1041,
+          "cuts": [
+            5.1308
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 5.1308,
+              "quiet": [
+                5.1184,
+                5.1433
+              ],
+              "before": " related",
+              "after": " to",
+              "asr": [
+                5.04,
+                5.04
+              ],
+              "quality": -0.0205
+            }
+          ]
+        }
+      },
+      "validation": {
+        "patient": [
+          {
+            "expected": "Do you think it could be related",
+            "actual": "Do you think it could be related?",
+            "similarity": 1.0,
+            "start": 3.9126,
+            "end": 5.1308
+          },
+          {
+            "expected": "to my back pain?",
+            "actual": "to my back pain.",
+            "similarity": 1.0,
+            "start": 5.1308,
+            "end": 6.1041
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-13",
+      "lines": [
+        12
+      ],
+      "speaker": "Physio",
+      "text": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+      "chunks": [
+        "I'd prefer to get your GP's opinion",
+        "before we continue with your current treatment."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 29.9172,
+          "end": 34.4718,
+          "cuts": [
+            32.2642
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 32.2642,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 27.9238,
+          "end": 32.1544,
+          "cuts": [
+            29.937
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 29.937,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "I'd prefer to get your GP's opinion",
+            "actual": "I prefer to get your GP's opinion",
+            "similarity": 0.9811,
+            "start": 29.9172,
+            "end": 32.2642
+          },
+          {
+            "expected": "before we continue with your current treatment.",
+            "actual": "before we continue with your current treatment.",
+            "similarity": 1.0,
+            "start": 32.2642,
+            "end": 34.4718
+          }
+        ],
+        "male": [
+          {
+            "expected": "I'd prefer to get your GP's opinion",
+            "actual": "I'd prefer to get your GP's opinion",
+            "similarity": 1.0,
+            "start": 27.9238,
+            "end": 29.937
+          },
+          {
+            "expected": "before we continue with your current treatment.",
+            "actual": "before we continue with your current treatment.",
+            "similarity": 1.0,
+            "start": 29.937,
+            "end": 32.1544
+          }
+        ]
+      },
+      "verificationNote": "Female isolated ASR dropped the initial contraction 'd, unrelated to the internal cut; full-track ASR verified 'I'd prefer', and both adjacent boundary words and second chunks match."
+    },
+    {
+      "id": "w9-line-14",
+      "lines": [
+        13
+      ],
+      "speaker": "Physio",
+      "text": "Once you've had that checked, we can review your treatment plan.",
+      "chunks": [
+        "Once you've had that checked,",
+        "we can review your treatment plan."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 34.4718,
+          "end": 37.6598,
+          "cuts": [
+            35.8785
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 35.8785,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 32.1544,
+          "end": 35.7554,
+          "cuts": [
+            33.8381
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 33.8381,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "Once you've had that checked,",
+            "actual": "Once you've had that checked...",
+            "similarity": 1.0,
+            "start": 34.4718,
+            "end": 35.8785
+          },
+          {
+            "expected": "we can review your treatment plan.",
+            "actual": "We can review your treatment plan.",
+            "similarity": 1.0,
+            "start": 35.8785,
+            "end": 37.6598
+          }
+        ],
+        "male": [
+          {
+            "expected": "Once you've had that checked,",
+            "actual": "Once you've had that checked...",
+            "similarity": 1.0,
+            "start": 32.1544,
+            "end": 33.8381
+          },
+          {
+            "expected": "we can review your treatment plan.",
+            "actual": "We can review your treatment plan.",
+            "similarity": 1.0,
+            "start": 33.8381,
+            "end": 35.7554
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-18",
+      "lines": [
+        17
+      ],
+      "speaker": "Physio",
+      "text": "They can decide whether you need any further tests or a referral to a specialist.",
+      "chunks": [
+        "They can decide whether you need any further tests",
+        "or a referral to a specialist."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 40.5078,
+          "end": 45.1883,
+          "cuts": [
+            42.9599
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 42.9599,
+              "quiet": [
+                42.9175,
+                43.0023
+              ],
+              "before": " tests",
+              "after": " or",
+              "asr": [
+                42.94,
+                42.94
+              ],
+              "quality": 0.0749
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 38.1622,
+          "end": 42.877,
+          "cuts": [
+            40.5104
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 40.5104,
+              "quiet": [
+                40.473,
+                40.5478
+              ],
+              "before": " tests",
+              "after": " or",
+              "asr": [
+                40.56,
+                40.56
+              ],
+              "quality": 0.05
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "They can decide whether you need any further tests",
+            "actual": "They can decide whether you need any further tests",
+            "similarity": 1.0,
+            "start": 40.5078,
+            "end": 42.9599
+          },
+          {
+            "expected": "or a referral to a specialist.",
+            "actual": "or a referral to a specialist.",
+            "similarity": 1.0,
+            "start": 42.9599,
+            "end": 45.1883
+          }
+        ],
+        "male": [
+          {
+            "expected": "They can decide whether you need any further tests",
+            "actual": "They can decide whether you need any further tests",
+            "similarity": 1.0,
+            "start": 38.1622,
+            "end": 40.5104
+          },
+          {
+            "expected": "or a referral to a specialist.",
+            "actual": "or a referral to a specialist.",
+            "similarity": 1.0,
+            "start": 40.5104,
+            "end": 42.877
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-21",
+      "lines": [
+        20
+      ],
+      "speaker": "Physio",
+      "text": "Just contact your GP and explain the symptoms you've been experiencing.",
+      "chunks": [
+        "Just contact your GP",
+        "and explain the symptoms you've been experiencing."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 45.1883,
+          "end": 49.6138,
+          "cuts": [
+            46.9184
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 46.9184,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 42.877,
+          "end": 46.9685,
+          "cuts": [
+            44.5512
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 44.5512,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "Just contact your GP",
+            "actual": "Just contact your GP",
+            "similarity": 1.0,
+            "start": 45.1883,
+            "end": 46.9184
+          },
+          {
+            "expected": "and explain the symptoms you've been experiencing.",
+            "actual": "and explain the symptoms you've been experiencing.",
+            "similarity": 1.0,
+            "start": 46.9184,
+            "end": 49.6138
+          }
+        ],
+        "male": [
+          {
+            "expected": "Just contact your GP",
+            "actual": "Just contact your GP",
+            "similarity": 1.0,
+            "start": 42.877,
+            "end": 44.5512
+          },
+          {
+            "expected": "and explain the symptoms you've been experiencing.",
+            "actual": "and explain the symptoms you've been experiencing.",
+            "similarity": 1.0,
+            "start": 44.5512,
+            "end": 46.9685
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-23",
+      "lines": [
+        22
+      ],
+      "speaker": "Patient",
+      "text": "Okay, I'll give them a call and book an appointment.",
+      "chunks": [
+        "Okay,",
+        "I'll give them a call and book an appointment."
+      ],
+      "tracks": {
+        "patient": {
+          "source": "audio/week-09/original/W9_pt.mp3",
+          "start": 14.1949,
+          "end": 17.096,
+          "cuts": [
+            15.2005
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 15.2005,
+              "quiet": [
+                14.951,
+                15.4499
+              ],
+              "before": " Okay,",
+              "after": " I'll",
+              "asr": [
+                14.92,
+                15.36
+              ],
+              "quality": 0.4686
+            }
+          ]
+        }
+      },
+      "validation": {
+        "patient": [
+          {
+            "expected": "Okay,",
+            "actual": "Okay.",
+            "similarity": 1.0,
+            "start": 14.1949,
+            "end": 15.2005
+          },
+          {
+            "expected": "I'll give them a call and book an appointment.",
+            "actual": "I'll give them a call and book an appointment.",
+            "similarity": 1.0,
+            "start": 15.2005,
+            "end": 17.096
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-25",
+      "lines": [
+        24
+      ],
+      "speaker": "Physio",
+      "text": "If your symptoms get worse, don't wait for your appointment.",
+      "chunks": [
+        "If your symptoms get worse,",
+        "don't wait for your appointment."
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 54.3787,
+          "end": 57.0694,
+          "cuts": [
+            55.873
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 55.873,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 51.591,
+          "end": 54.6126,
+          "cuts": [
+            53.1966
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 53.1966,
+              "method": "neighboring low-energy waveform valley; isolated-clip ASR recheck"
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "If your symptoms get worse,",
+            "actual": "If your symptoms get worse",
+            "similarity": 1.0,
+            "start": 54.3787,
+            "end": 55.873
+          },
+          {
+            "expected": "don't wait for your appointment.",
+            "actual": "Don't wait for your appointment.",
+            "similarity": 1.0,
+            "start": 55.873,
+            "end": 57.0694
+          }
+        ],
+        "male": [
+          {
+            "expected": "If your symptoms get worse,",
+            "actual": "If your symptoms get worse",
+            "similarity": 1.0,
+            "start": 51.591,
+            "end": 53.1966
+          },
+          {
+            "expected": "don't wait for your appointment.",
+            "actual": "Don't wait for your appointment.",
+            "similarity": 1.0,
+            "start": 53.1966,
+            "end": 54.6126
+          }
+        ]
+      }
+    },
+    {
+      "id": "w9-line-29",
+      "lines": [
+        28
+      ],
+      "speaker": "Physio",
+      "text": "Do you have any other questions before we finish today?",
+      "chunks": [
+        "Do you have any other questions",
+        "before we finish today?"
+      ],
+      "tracks": {
+        "female": {
+          "source": "audio/week-09/original/W9_PT_female.mp3",
+          "start": 60.3677,
+          "end": 63.1379,
+          "cuts": [
+            61.827
+          ],
+          "gainDb": 7.07,
+          "waveformChecks": [
+            {
+              "cut": 61.827,
+              "quiet": [
+                61.8045,
+                61.8494
+              ],
+              "before": " questions",
+              "after": " before",
+              "asr": [
+                61.72,
+                61.72
+              ],
+              "quality": -0.0086
+            }
+          ]
+        },
+        "male": {
+          "source": "audio/week-09/original/W9_PT_male.mp3",
+          "start": 58.3789,
+          "end": 60.9175,
+          "cuts": [
+            59.6993
+          ],
+          "gainDb": 0,
+          "waveformChecks": [
+            {
+              "cut": 59.6993,
+              "quiet": [
+                59.6744,
+                59.7243
+              ],
+              "before": " questions",
+              "after": " before",
+              "asr": [
+                59.58,
+                59.58
+              ],
+              "quality": -0.0098
+            }
+          ]
+        }
+      },
+      "validation": {
+        "female": [
+          {
+            "expected": "Do you have any other questions",
+            "actual": "Do you have any other questions?",
+            "similarity": 1.0,
+            "start": 60.3677,
+            "end": 61.827
+          },
+          {
+            "expected": "before we finish today?",
+            "actual": "before we finish today.",
+            "similarity": 1.0,
+            "start": 61.827,
+            "end": 63.1379
+          }
+        ],
+        "male": [
+          {
+            "expected": "Do you have any other questions",
+            "actual": "Do you have any other questions?",
+            "similarity": 1.0,
+            "start": 58.3789,
+            "end": 59.6993
+          },
+          {
+            "expected": "before we finish today?",
+            "actual": "before we finish today.",
+            "similarity": 1.0,
+            "start": 59.6993,
+            "end": 60.9175
+          }
+        ]
+      }
+    }
+  ]
+}

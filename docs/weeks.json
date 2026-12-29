@@ -6243,6 +6243,365 @@
       "source": {
         "type": "user-provided",
         "date": "2026-12-30"
+      },
+      "practice": {
+        "scriptRevision": "2026-12-30-provided-week-09-day-02",
+        "units": [
+          {
+            "id": "w9-line-01",
+            "lines": [
+              0
+            ],
+            "speaker": "Physio",
+            "text": "John, before we continue with your treatment today, there's something I'd like to discuss with you.",
+            "chunks": [
+              "John, before we continue with your treatment today,",
+              "there's something I'd like to discuss with you."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-01/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-01/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/01.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/01.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-01/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-01/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/01.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/01.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-05",
+            "lines": [
+              4
+            ],
+            "speaker": "Physio",
+            "text": "I'd like you to book an appointment with your GP to get those checked out.",
+            "chunks": [
+              "I'd like you to book an appointment with your GP",
+              "to get those checked out."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-05/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-05/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/05.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/05.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-05/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-05/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/05.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/05.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-08",
+            "lines": [
+              7
+            ],
+            "speaker": "Physio",
+            "text": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+            "chunks": [
+              "It doesn't necessarily mean there's anything serious going on,",
+              "but I think it's important to have those symptoms checked properly."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-08/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-08/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/08.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/08.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-08/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-08/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/08.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/08.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-09",
+            "lines": [
+              8
+            ],
+            "speaker": "Patient",
+            "text": "Do you think it could be related to my back pain?",
+            "chunks": [
+              "Do you think it could be related",
+              "to my back pain?"
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-09/patient/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-09/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/patient/09.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/patient/09.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-13",
+            "lines": [
+              12
+            ],
+            "speaker": "Physio",
+            "text": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+            "chunks": [
+              "I'd prefer to get your GP's opinion",
+              "before we continue with your current treatment."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-13/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-13/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/13.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/13.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-13/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-13/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/13.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/13.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-14",
+            "lines": [
+              13
+            ],
+            "speaker": "Physio",
+            "text": "Once you've had that checked, we can review your treatment plan.",
+            "chunks": [
+              "Once you've had that checked,",
+              "we can review your treatment plan."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-14/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-14/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/14.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/14.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-14/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-14/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/14.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/14.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-18",
+            "lines": [
+              17
+            ],
+            "speaker": "Physio",
+            "text": "They can decide whether you need any further tests or a referral to a specialist.",
+            "chunks": [
+              "They can decide whether you need any further tests",
+              "or a referral to a specialist."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-18/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-18/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/18.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/18.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-18/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-18/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/18.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/18.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-21",
+            "lines": [
+              20
+            ],
+            "speaker": "Physio",
+            "text": "Just contact your GP and explain the symptoms you've been experiencing.",
+            "chunks": [
+              "Just contact your GP",
+              "and explain the symptoms you've been experiencing."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-21/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-21/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/21.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/21.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-21/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-21/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/21.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/21.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-23",
+            "lines": [
+              22
+            ],
+            "speaker": "Patient",
+            "text": "Okay, I'll give them a call and book an appointment.",
+            "chunks": [
+              "Okay,",
+              "I'll give them a call and book an appointment."
+            ],
+            "audio": {
+              "patient": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-23/patient/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-23/patient/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/patient/23.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/patient/23.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-25",
+            "lines": [
+              24
+            ],
+            "speaker": "Physio",
+            "text": "If your symptoms get worse, don't wait for your appointment.",
+            "chunks": [
+              "If your symptoms get worse,",
+              "don't wait for your appointment."
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-25/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-25/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/25.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/25.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-25/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-25/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/25.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/25.m4a"
+              }
+            }
+          },
+          {
+            "id": "w9-line-29",
+            "lines": [
+              28
+            ],
+            "speaker": "Physio",
+            "text": "Do you have any other questions before we finish today?",
+            "chunks": [
+              "Do you have any other questions",
+              "before we finish today?"
+            ],
+            "audio": {
+              "female": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-29/female/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-29/female/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/female/29.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/female/29.m4a"
+              },
+              "male": {
+                "chunks": [
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-29/male/chunk-1.m4a",
+                  "audio/week-09/practice-2026-12-30-v1/w9-line-29/male/chunk-2.m4a"
+                ],
+                "buildUp": [
+                  "audio/week-09/sentences-2026-12-30-v1/male/29.m4a"
+                ],
+                "full": "audio/week-09/sentences-2026-12-30-v1/male/29.m4a"
+              }
+            }
+          }
+        ]
       }
     }
   ]
