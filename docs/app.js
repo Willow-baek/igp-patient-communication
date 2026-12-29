@@ -3,7 +3,7 @@ import {installWeekStudy,patternMarkup,phraseRanges} from './week-study.mjs?v=8'
 import {createWorkbook} from './workbook-ui.mjs?v=21';
 import {resolveAudio} from './audio-source.mjs';
 import {createPractice} from './practice-ui.mjs?v=8';
-import {selectPublishedWeeks} from './week-catalog.mjs?v=2';
+import {selectPublishedWeeks} from './week-catalog.mjs?v=3';
 import {bindExerciseSpeaking,exerciseSpeakingPanel} from './exercise-speaking.mjs?v=10';
 'use strict';
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -178,11 +178,12 @@ document.addEventListener('keydown',event=>{
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;workbook.stop();memo.stop();if(painButton)stop();});
 window.addEventListener('pagehide',()=>{workbook.stop();memo.stop();practice.close();stop();});
 fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(async data=>{
+  let release;
   if(releaseFile){
     const response=await fetch(releaseFile,{cache:'no-cache'});
     if(!response.ok)throw Error();
-    const release=await response.json();
-    weeks=selectPublishedWeeks(data.weeks,release.publishedWeekIds,release.displayLabels);
+    release=await response.json();
+    weeks=selectPublishedWeeks(data.weeks,release.publishedWeekIds,release.displayLabels,release);
   }else{
     weeks=data.weeks;
   }
@@ -202,8 +203,9 @@ fetch('weeks.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.
   }
   if(!weeks.length){$('#content').innerHTML='<div class="empty"><h1>첫 대화를 준비하고 있어요</h1><p>새 주제가 등록되면 이곳에 표시됩니다.</p></div>';return;}
   let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{}
-  const requested=weeks.find(w=>w.id===id);
+  const alias=release?.hashAliases?.[id];
+  const requested=weeks.find(w=>w.id===id)||weeks.find(w=>w.id===alias);
   week=requested||weeks[0];
-  if(id&&!requested)history.replaceState(null,'','#'+encodeURIComponent(week.id));
+  if(id&&(!requested||id!==requested.id))history.replaceState(null,'','#'+encodeURIComponent(week.id));
   render();
 }).catch(()=>{$('#content').innerHTML='<p class="error">학습 자료를 불러오지 못했어요. 네트워크를 확인한 뒤 새로고침해 주세요.</p>'});

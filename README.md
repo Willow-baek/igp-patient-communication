@@ -18,11 +18,11 @@
 
 ## 무료 공개 페이지
 
-[무료 공개 링크](https://willow-baek.github.io/igp-patient-communication/free-speaking-session.html)는 현재 Week 1·2·3·4·5·6을 표시한다. 무료 Week 2·3·4·5·6은 각각 전체 페이지의 Week 3·4·5·6·7 자료를 사용한다. 기존 전체 학습 페이지는 모든 주차를 유지한다. 두 페이지는 `docs/weeks.json`의 대본·오디오와 같은 화면·재생·나눠 연습 기능을 사용하며, 자료를 복사하지 않는다. 같은 브라우저의 설정·복습 기록과 운영자 집계 제외 설정도 공유한다.
+[무료 공개 링크](https://willow-baek.github.io/igp-patient-communication/free-speaking-session.html)는 현재 Week 1·2·3·4·5·6을 표시한다. 무료 Week 2·3·4·5·6은 각각 전체 페이지의 Week 3·4·5·6·2 자료를 사용한다. 기존 전체 학습 페이지는 모든 주차를 유지한다. 두 페이지는 `docs/weeks.json`의 대본·오디오와 같은 화면·재생·나눠 연습 기능을 사용하며, 자료를 복사하지 않는다. 같은 브라우저의 설정·복습 기록과 운영자 집계 제외 설정도 공유한다.
 
-무료 페이지는 대화 연습·패턴 쉐도잉·패턴 암기 중 해당 주차에 자료가 있는 탭만 제공한다. 통증 표현·운동 지도 연습 등 별도 워크북은 정식 페이지에서만 표시한다. 무료 Week 1·2는 대화 연습, Week 3은 대화 연습과 패턴 쉐도잉, Week 4·5·6은 세 가지 모두 제공한다.
+무료 페이지는 대화 연습·패턴 쉐도잉·패턴 암기 중 해당 주차에 자료가 있는 탭만 제공한다. 통증 표현·운동 지도 연습 등 별도 워크북은 정식 페이지에서만 표시한다. 무료 Week 1·2는 대화 연습, Week 3은 대화 연습과 패턴 쉐도잉, Week 4·5는 세 가지 모두 제공하며 Week 6은 대화 연습을 제공한다.
 
-무료 공개 주차는 `docs/free-weeks.json`의 `publishedWeekIds`에서 관리한다. 공개할 원본 주차 id를 목록에 추가한다. 무료 화면에 다른 주차 이름을 표시하려면 `displayLabels`에 원본 id와 표시 이름을 지정한다. 무료 Week 2·3·4·5·6의 링크는 각각 `free-speaking-session.html#week-03`, `free-speaking-session.html#week-04`, `free-speaking-session.html#week-05`, `free-speaking-session.html#week-06`, `free-speaking-session.html#week-07`이다. 새 자료를 원본에 추가하는 것만으로 무료 페이지에 자동 공개되지는 않는다. 공개하지 않은 주차의 해시로 접속해도 첫 공개 주차로 이동한다. 이 설정은 공개 사이트의 표시 범위를 정한다. `free-speaking-session.html`에만 참여자 공통 비밀번호를 확인하는 편의용 입장 화면을 제공한다. 서버 인증은 아니며 기존 전체 페이지와 정적 자료·오디오는 계속 공개되어 직접 접근할 수 있다.
+무료 공개 주차는 `docs/free-weeks.json`의 `publishedWeekIds`에서 관리한다. 공개할 원본 주차 id를 목록에 추가한다. 무료 화면에 다른 주차 이름을 표시하려면 `displayLabels`에 원본 id와 표시 이름을 지정한다. 무료 Week 2·3·4·5·6의 링크는 각각 `free-speaking-session.html#week-03`, `free-speaking-session.html#week-04`, `free-speaking-session.html#week-05`, `free-speaking-session.html#week-06`, `free-speaking-session.html#week-02`이다. 이전 무료 Week 6 링크 `#week-07`은 `#week-02`로 이동한다. 새 자료를 원본에 추가하는 것만으로 무료 페이지에 자동 공개되지는 않는다. 공개하지 않은 주차의 해시로 접속해도 첫 공개 주차로 이동한다. 이 설정은 공개 사이트의 표시 범위를 정한다. `free-speaking-session.html`에만 참여자 공통 비밀번호를 확인하는 편의용 입장 화면을 제공한다. 서버 인증은 아니며 기존 전체 페이지와 정적 자료·오디오는 계속 공개되어 직접 접근할 수 있다.
 
 입장 전에는 학습 화면을 숨기고 학습 데이터를 불러오지 않는다. 올바른 비밀번호를 입력하면 같은 공유 앱을 실행한다. `docs/free-access.json`에는 평문 비밀번호 대신 `salt`, SHA-256 `digest`, `version`을 저장한다. 브라우저는 `version:digest` 확인값을 localStorage에 기억하며 설정 교체 또는 사이트 데이터 삭제 시 다시 입력한다. 저장이 차단되어도 현재 페이지에는 입장할 수 있지만 재방문 시 다시 입력한다. 비밀번호 변경은 새 salt·digest·version으로 설정을 교체하며 문서에 평문을 기록하지 않는다.
 
@@ -66,7 +66,7 @@ Week 5는 제공된 워크북의 4개 패턴·12개 예문을 같은 방식으�
 
 정식 Week 8 쉐도잉은 `startWithChunks` 설정으로 두 조각부터 표시한다. 구절을 선택하지 않으면 가운데 버튼으로 문장 전체를 듣는다. 같은 막대를 다시 누르면 선택이 풀린다. 17개 중 7개는 2·3·4조각, 9개는 2·3조각, 한 문장은 2조각으로 연습한다. 4조각 예문의 `chunks.middle`은 3조각 단계다. 대화 연습은 `tools/week-08-practice-beginners-v2.json`을 사용해 20문장을 68구간으로 나눈다. 재현 명령은 `python tools/build-practice-audio.py tools/week-08-practice-beginners-v2.json`이다.
 
-정식 Week 6·7·8과 무료 Week 5·6의 패턴 암기 Blanks는 통암기 문장까지 모든 예문에서 영어 단서와 한국어 뜻을 함께 보여준다. `recallBlanks`에 문장 순서대로 적은 핵심 표현을 단어별 밑줄로 가린다. 각 밑줄은 해당 단어의 녹음 시간에 맞춰 색이 차오른다. `blanks`는 기존의 바꿔 말할 구절 구분을 보존하며 `recallBlanks`가 없는 주차에는 기존 방식으로 적용한다.
+정식 Week 6·7·8과 무료 Week 5의 패턴 암기 Blanks는 통암기 문장까지 모든 예문에서 영어 단서와 한국어 뜻을 함께 보여준다. `recallBlanks`에 문장 순서대로 적은 핵심 표현을 단어별 밑줄로 가린다. 각 밑줄은 해당 단어의 녹음 시간에 맞춰 색이 차오른다. `blanks`는 기존의 바꿔 말할 구절 구분을 보존하며 `recallBlanks`가 없는 주차에는 기존 방식으로 적용한다.
 
 정식 Week 8은 제공받은 대화 32문장을 유지하며 `docs/week-08-study.json`에서 바꿔 말하기 4개 패턴의 예문 12개와 통암기 문장 5개를 제공한다. 기존 Rachel 대화 녹음 7개를 재사용한다. Google Docs Day 2 연습 질문 3개와 변형 예문 7개는 `docs/audio/week-08/shadow-rachel-v1/`에 Rachel 원본과 음량을 맞춘 재생 파일로 보관한다.
 

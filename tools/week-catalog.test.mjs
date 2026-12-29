@@ -18,16 +18,21 @@ const recordedStudies=Object.fromEntries(content.weeks.filter(w=>w.patternStudy)
 const release=JSON.parse(fs.readFileSync(new URL('../docs/free-weeks.json',import.meta.url),'utf8'));
 const appSource=fs.readFileSync(new URL('../docs/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/gm,'');
 
-test('free release reuses Week 1 and relabels canonical Weeks 3 through 7',()=>{
-  assert.deepEqual(release.publishedWeekIds,['week-01','week-03','week-04','week-05','week-06','week-07']);
-  const initial=selectPublishedWeeks(content.weeks,release.publishedWeekIds,release.displayLabels);
+test('free release reuses prior Weeks 1–5 and relabels canonical Week 2 as Week 6',()=>{
+  assert.deepEqual(release.publishedWeekIds,['week-01','week-03','week-04','week-05','week-06','week-02']);
+  const initial=selectPublishedWeeks(content.weeks,release.publishedWeekIds,release.displayLabels,release);
   assert.equal(initial[0],content.weeks[0]);
   assert.deepEqual(initial[1],{...content.weeks[2],label:'Week 2'});
   assert.equal(initial[1].lines,content.weeks[2].lines);
   assert.deepEqual(initial[2],{...content.weeks[3],label:'Week 3'});
   assert.deepEqual(initial[3],{...content.weeks[4],label:'Week 4'});
   assert.deepEqual(initial[4],{...content.weeks[5],label:'Week 5'});
-  assert.deepEqual(initial[5],{...content.weeks[6],label:'Week 6'});
+  assert.deepEqual(initial[5],{...content.weeks[1],label:'Week 6',...release.displayOverrides['week-02']});
+  assert.equal(initial[5].lines,content.weeks[1].lines);
+  assert.equal(initial[5].practice,content.weeks[1].practice);
+  assert.equal(content.weeks[1].title,'Setting goals with your patient');
+  assert.match(content.weeks[1].scenario,/usual walks/);
+  assert.match(initial[5].scenario,/return to running/);
   assert.equal(content.weeks[2].label,'Week 3');
   assert.deepEqual(selectPublishedWeeks(content.weeks,['week-03','week-01','week-02']).map(w=>w.id),['week-01','week-02','week-03']);
   assert.deepEqual(selectPublishedWeeks(content.weeks,[]),[]);
@@ -122,19 +127,20 @@ test('Week 5 falls back to its playable dialogue if the workbook is unavailable'
   assert.equal(result.elements.get('#playAll').disabled,false);
 });
 
-test('free entry cannot select canonical Week 2 with its URL hash',async()=>{
+test('free entry selects canonical Week 2 as the final public Week 6 with its URL hash',async()=>{
   const result=await load({free:true,hash:'#week-02'});
-  assert.deepEqual(result.requests,['weeks.json','free-weeks.json','week-04-study.json','week-05-study.json','week-06-study.json','week-07-study.json']);
+  assert.deepEqual(result.requests,['weeks.json','free-weeks.json','week-04-study.json','week-05-study.json','week-06-study.json']);
   const nav=result.elements.get('#weeks').innerHTML;
   assert(nav.includes('data-week="week-01"'));
   assert(nav.includes('data-week="week-03"'));
   assert(nav.includes('data-week="week-04"'));
   assert(nav.includes('data-week="week-05"'));
   assert(nav.includes('data-week="week-06"'));
-  assert(nav.includes('data-week="week-07"'));
-  for(const id of ['week-02','week-08','week-09'])assert(!nav.includes(`data-week="${id}"`));
-  assert(result.elements.get('#content').innerHTML.includes(content.weeks[0].title));
-  assert.deepEqual(result.replaced,['#week-01']);
+  assert(nav.includes('data-week="week-02"'));
+  assert(nav.indexOf('data-week="week-02"')>nav.indexOf('data-week="week-06"'));
+  for(const id of ['week-07','week-08','week-09'])assert(!nav.includes(`data-week="${id}"`));
+  assert(result.elements.get('#content').innerHTML.includes('Goal Setting'));
+  assert.deepEqual(result.replaced,[]);
 });
 
 test('free Week 5 keeps the original dialogue and both pattern tabs only',async()=>{
@@ -149,15 +155,22 @@ test('free Week 5 keeps the original dialogue and both pattern tabs only',async(
   assert.deepEqual(result.replaced,[]);
 });
 
-test('free Week 6 reuses Week 7 dialogue and patterns without the full exercise workbook',async()=>{
+test('old free Week 6 URL resolves to Goal Setting, retaining dialogue and chunk audio',async()=>{
   const {elements,replaced}=await load({free:true,hash:'#week-07'});
   assert.equal(elements.get('#currentWeek').textContent,'Week 6');
-  assert.equal((elements.get('#content').innerHTML.match(/data-play=/g)||[]).length,20);
-  assert.equal(elements.get('#playAll').disabled,false);
-  assert.deepEqual(replaced,[]);
   const html=elements.get('#content').innerHTML;
-  assert.deepEqual([...html.matchAll(/role="tab" data-study-view="([^"]+)"/g)].map(m=>m[1]),['dialogue','workbook','memo']);
+  assert.equal((html.match(/data-play=/g)||[]).length,14);
+  assert.equal(elements.get('#playAll').disabled,false);
+  assert.deepEqual(replaced,['#week-02']);
+  assert(html.includes('Goal Setting'));
+  assert(html.includes('재활 목표 설정'));
+  assert(html.includes('return to running'));
+  assert(!html.includes('Guiding a Bodyweight Squat'));
   assert(!html.includes('exerciseView'));
+  const paid=await load({hash:'#week-07'});
+  assert.equal(paid.elements.get('#currentWeek').textContent,'Week 7');
+  assert(paid.elements.get('#content').innerHTML.includes('Guiding a Bodyweight Squat'));
+  assert.deepEqual(paid.replaced,[]);
 });
 
 test('free Week 3 reuses the full Week 4 dialogue and workbook under its free label',async()=>{

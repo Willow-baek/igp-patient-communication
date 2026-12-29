@@ -5,13 +5,24 @@
     "week-04",
     "week-05",
     "week-06",
-    "week-07"
+    "week-02"
   ],
   "displayLabels": {
     "week-03": "Week 2",
     "week-04": "Week 3",
     "week-05": "Week 4",
     "week-06": "Week 5",
-    "week-07": "Week 6"
+    "week-02": "Week 6"
+  },
+  "usePublishedOrder": true,
+  "displayOverrides": {
+    "week-02": {
+      "title": "Goal Setting",
+      "shortTitle": "재활 목표 설정",
+      "scenario": "John says he wants to sit more comfortably at work, sleep better and return to running. He is unsure which goal to focus on first."
+    }
+  },
+  "hashAliases": {
+    "week-07": "week-02"
   }
 }
