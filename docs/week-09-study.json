@@ -1,0 +1,1487 @@
+{
+  "weekId": "week-09",
+  "baseScriptRevision": "2026-12-30-provided-week-09-day-02",
+  "recordingUrl": "./audio/week-09/shadow-rachel-v1/examples.m4a",
+  "patterns": [
+    {
+      "id": "like-you-to",
+      "title": "I'd like you to ___",
+      "meaning": "다음 행동을 정중하게 권하기",
+      "explanation": "to 뒤에 환자가 취할 행동을 넣어 연습해 보세요.",
+      "emphasis": [
+        "I'd like you to"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-5",
+          "before": "",
+          "answer": "I'd like you to book an appointment with your GP to get those checked out.",
+          "after": "",
+          "ko": "그 증상을 확인받을 수 있도록 주치의 진료를 예약해 주셨으면 해요.",
+          "blanks": [
+            "book an appointment with your GP"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd like you to book an appointment with your GP",
+              "to get those checked out."
+            ],
+            "fine": [
+              "I'd like you to",
+              "book an appointment with your GP",
+              "to get those checked out."
+            ]
+          },
+          "recording": {
+            "text": "I'd like you to book an appointment with your GP to get those checked out.",
+            "start": 0,
+            "end": 3.8545,
+            "words": [
+              [
+                0,
+                0.4
+              ],
+              [
+                0.4,
+                0.5
+              ],
+              [
+                0.5,
+                0.66
+              ],
+              [
+                0.66,
+                0.76
+              ],
+              [
+                0.76,
+                0.88
+              ],
+              [
+                0.88,
+                1.04
+              ],
+              [
+                1.04,
+                1.32
+              ],
+              [
+                1.32,
+                1.64
+              ],
+              [
+                1.64,
+                1.84
+              ],
+              [
+                1.84,
+                2.5065
+              ],
+              [
+                2.5065,
+                2.62
+              ],
+              [
+                2.62,
+                2.76
+              ],
+              [
+                2.76,
+                2.96
+              ],
+              [
+                2.96,
+                3.24
+              ],
+              [
+                3.24,
+                3.6
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 0.76,
+                "rightStart": 0.76
+              },
+              {
+                "word": 10,
+                "leftEnd": 2.5065,
+                "rightStart": 2.5065
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/05.m4a"
+          },
+          "recallBlanks": [
+            "I'd like you to",
+            "get those checked out"
+          ]
+        },
+        {
+          "id": "example-1",
+          "before": "",
+          "answer": "I'd like you to arrange a follow-up appointment with your GP.",
+          "after": "",
+          "ko": "주치의와 후속 진료를 예약해 주셨으면 해요.",
+          "blanks": [
+            "arrange a follow-up appointment with your GP"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd like you to",
+              "arrange a follow-up appointment with your GP."
+            ],
+            "fine": [
+              "I'd like you to",
+              "arrange a follow-up appointment",
+              "with your GP."
+            ]
+          },
+          "recording": {
+            "text": "I'd like you to arrange a follow-up appointment with your GP.",
+            "start": 0,
+            "end": 3.052,
+            "words": [
+              [
+                0,
+                0.24
+              ],
+              [
+                0.24,
+                0.32
+              ],
+              [
+                0.32,
+                0.5
+              ],
+              [
+                0.5,
+                0.62
+              ],
+              [
+                0.62,
+                0.84
+              ],
+              [
+                0.84,
+                1.06
+              ],
+              [
+                1.06,
+                1.42
+              ],
+              [
+                1.42,
+                1.78
+              ],
+              [
+                1.78,
+                2.04
+              ],
+              [
+                2.04,
+                2.26
+              ],
+              [
+                2.26,
+                2.6
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 0.62,
+                "rightStart": 0.62
+              },
+              {
+                "word": 8,
+                "leftEnd": 1.78,
+                "rightStart": 1.78
+              }
+            ]
+          },
+          "recallBlanks": [
+            "I'd like you to",
+            "follow-up appointment"
+          ]
+        },
+        {
+          "id": "example-2",
+          "before": "",
+          "answer": "I'd like you to discuss these new symptoms with your doctor.",
+          "after": "",
+          "ko": "새로운 증상을 담당 의사와 상의해 주셨으면 해요.",
+          "blanks": [
+            "discuss these new symptoms with your doctor"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd like you to",
+              "discuss these new symptoms with your doctor."
+            ],
+            "fine": [
+              "I'd like you to",
+              "discuss these new symptoms",
+              "with your doctor."
+            ]
+          },
+          "recording": {
+            "text": "I'd like you to discuss these new symptoms with your doctor.",
+            "start": 3.052,
+            "end": 6.367,
+            "words": [
+              [
+                3.4,
+                3.66
+              ],
+              [
+                3.66,
+                3.78
+              ],
+              [
+                3.78,
+                3.94
+              ],
+              [
+                3.94,
+                4.08
+              ],
+              [
+                4.08,
+                4.38
+              ],
+              [
+                4.38,
+                4.66
+              ],
+              [
+                4.66,
+                4.92
+              ],
+              [
+                4.92,
+                5.28
+              ],
+              [
+                5.28,
+                5.54
+              ],
+              [
+                5.54,
+                5.7
+              ],
+              [
+                5.7,
+                6.02
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 4.08,
+                "rightStart": 4.08
+              },
+              {
+                "word": 8,
+                "leftEnd": 5.28,
+                "rightStart": 5.28
+              }
+            ]
+          },
+          "recallBlanks": [
+            "I'd like you to",
+            "discuss these new symptoms"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "necessarily",
+      "title": "It doesn't necessarily mean ___",
+      "meaning": "불필요한 걱정을 줄이기",
+      "explanation": "확정적인 진단을 피하면서 현재 증상의 의미를 조심스럽게 설명합니다.",
+      "emphasis": [
+        "It doesn't necessarily mean"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-8",
+          "before": "",
+          "answer": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+          "after": "",
+          "ko": "꼭 심각한 문제가 있다는 뜻은 아니지만, 그 증상을 제대로 확인받는 게 중요하다고 생각해요.",
+          "blanks": [
+            "there's anything serious going on"
+          ],
+          "chunks": {
+            "basic": [
+              "It doesn't necessarily mean there's anything serious going on,",
+              "but I think it's important to have those symptoms checked properly."
+            ],
+            "fine": [
+              "It doesn't necessarily mean",
+              "there's anything serious going on,",
+              "but I think it's important to have those symptoms checked properly."
+            ]
+          },
+          "recording": {
+            "text": "It doesn't necessarily mean there's anything serious going on, but I think it's important to have those symptoms checked properly.",
+            "start": 0,
+            "end": 7.7322,
+            "words": [
+              [
+                0,
+                0.4161
+              ],
+              [
+                0.4161,
+                0.7161
+              ],
+              [
+                0.7161,
+                1.1361
+              ],
+              [
+                1.1361,
+                1.5
+              ],
+              [
+                1.5,
+                1.78
+              ],
+              [
+                1.78,
+                2.16
+              ],
+              [
+                2.16,
+                2.66
+              ],
+              [
+                2.66,
+                3.16
+              ],
+              [
+                3.16,
+                3.72
+              ],
+              [
+                4.08,
+                4.36
+              ],
+              [
+                4.36,
+                4.58
+              ],
+              [
+                4.58,
+                4.78
+              ],
+              [
+                4.78,
+                4.98
+              ],
+              [
+                4.98,
+                5.3
+              ],
+              [
+                5.3,
+                5.6
+              ],
+              [
+                5.6,
+                5.72
+              ],
+              [
+                5.72,
+                5.92
+              ],
+              [
+                5.92,
+                6.28
+              ],
+              [
+                6.28,
+                6.68
+              ],
+              [
+                6.68,
+                7.12
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 1.5,
+                "rightStart": 1.5
+              },
+              {
+                "word": 9,
+                "leftEnd": 3.992,
+                "rightStart": 3.992
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/08.m4a"
+          },
+          "recallBlanks": [
+            "doesn't necessarily mean",
+            "important to have"
+          ]
+        },
+        {
+          "id": "example-3",
+          "before": "",
+          "answer": "It doesn't necessarily mean you have a serious condition.",
+          "after": "",
+          "ko": "꼭 심각한 질환이 있다는 뜻은 아니에요.",
+          "blanks": [
+            "you have a serious condition"
+          ],
+          "chunks": {
+            "basic": [
+              "It doesn't necessarily mean",
+              "you have a serious condition."
+            ],
+            "fine": [
+              "It doesn't necessarily mean",
+              "you have a serious condition."
+            ]
+          },
+          "recording": {
+            "text": "It doesn't necessarily mean you have a serious condition.",
+            "start": 6.367,
+            "end": 9.502,
+            "words": [
+              [
+                6.62,
+                6.76
+              ],
+              [
+                6.76,
+                7.08
+              ],
+              [
+                7.08,
+                7.48
+              ],
+              [
+                7.48,
+                7.84
+              ],
+              [
+                7.84,
+                8.02
+              ],
+              [
+                8.02,
+                8.16
+              ],
+              [
+                8.16,
+                8.3
+              ],
+              [
+                8.3,
+                8.6
+              ],
+              [
+                8.6,
+                9.12
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 7.84,
+                "rightStart": 7.84
+              }
+            ]
+          },
+          "recallBlanks": [
+            "doesn't necessarily mean",
+            "serious condition"
+          ]
+        },
+        {
+          "id": "example-4",
+          "before": "",
+          "answer": "It doesn't necessarily mean you need further treatment.",
+          "after": "",
+          "ko": "반드시 추가 치료가 필요하다는 의미는 아니에요.",
+          "blanks": [
+            "you need further treatment"
+          ],
+          "chunks": {
+            "basic": [
+              "It doesn't necessarily mean",
+              "you need further treatment."
+            ],
+            "fine": [
+              "It doesn't necessarily mean",
+              "you need further treatment."
+            ]
+          },
+          "recording": {
+            "text": "It doesn't necessarily mean you need further treatment.",
+            "start": 9.502,
+            "end": 11.967,
+            "words": [
+              [
+                9.58,
+                9.7
+              ],
+              [
+                9.7,
+                9.98
+              ],
+              [
+                9.98,
+                10.36
+              ],
+              [
+                10.36,
+                10.74
+              ],
+              [
+                10.74,
+                10.92
+              ],
+              [
+                10.92,
+                11.1
+              ],
+              [
+                11.1,
+                11.36
+              ],
+              [
+                11.36,
+                11.82
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 10.74,
+                "rightStart": 10.74
+              }
+            ]
+          },
+          "recallBlanks": [
+            "doesn't necessarily mean",
+            "further treatment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prefer-before",
+      "title": "I'd prefer to ___ before ___",
+      "meaning": "치료 전 필요한 절차 설명하기",
+      "explanation": "먼저 하고 싶은 행동과 그 다음 단계의 순서를 설명해 보세요.",
+      "emphasis": [
+        "I'd prefer to",
+        "before"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-13",
+          "before": "",
+          "answer": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+          "after": "",
+          "ko": "지금 치료를 계속하기 전에 주치의의 의견을 먼저 듣는 게 좋겠어요.",
+          "blanks": [
+            "get your GP's opinion",
+            "we continue with your current treatment"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd prefer to get your GP's opinion",
+              "before we continue with your current treatment."
+            ],
+            "fine": [
+              "I'd prefer to",
+              "get your GP's opinion",
+              "before we continue with your current treatment."
+            ]
+          },
+          "recording": {
+            "text": "I'd prefer to get your GP's opinion before we continue with your current treatment.",
+            "start": 0,
+            "end": 4.5743,
+            "words": [
+              [
+                0,
+                0.42
+              ],
+              [
+                0.42,
+                0.74
+              ],
+              [
+                0.74,
+                0.92
+              ],
+              [
+                0.92,
+                1.04
+              ],
+              [
+                1.04,
+                1.24
+              ],
+              [
+                1.24,
+                1.9
+              ],
+              [
+                1.9,
+                2.347
+              ],
+              [
+                2.347,
+                2.62
+              ],
+              [
+                2.62,
+                2.78
+              ],
+              [
+                2.78,
+                3.12
+              ],
+              [
+                3.12,
+                3.38
+              ],
+              [
+                3.38,
+                3.54
+              ],
+              [
+                3.54,
+                3.8
+              ],
+              [
+                3.8,
+                4.2
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 0.92,
+                "rightStart": 0.92
+              },
+              {
+                "word": 7,
+                "leftEnd": 2.347,
+                "rightStart": 2.347
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/13.m4a"
+          },
+          "recallBlanks": [
+            "I'd prefer to",
+            "before we continue"
+          ]
+        },
+        {
+          "id": "example-5",
+          "before": "",
+          "answer": "I'd prefer to get the results back before we change your treatment plan.",
+          "after": "",
+          "ko": "치료 계획을 변경하기 전에 검사 결과를 먼저 받는 게 좋겠어요.",
+          "blanks": [
+            "get the results back",
+            "we change your treatment plan"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd prefer to get the results back",
+              "before we change your treatment plan."
+            ],
+            "fine": [
+              "I'd prefer to",
+              "get the results back",
+              "before we change your treatment plan."
+            ]
+          },
+          "recording": {
+            "text": "I'd prefer to get the results back before we change your treatment plan.",
+            "start": 11.967,
+            "end": 15.707,
+            "words": [
+              [
+                12.4,
+                12.58
+              ],
+              [
+                12.58,
+                12.82
+              ],
+              [
+                12.82,
+                12.98
+              ],
+              [
+                12.98,
+                13.08
+              ],
+              [
+                13.08,
+                13.24
+              ],
+              [
+                13.24,
+                13.5
+              ],
+              [
+                13.5,
+                13.82
+              ],
+              [
+                13.82,
+                14.14
+              ],
+              [
+                14.14,
+                14.3
+              ],
+              [
+                14.3,
+                14.52
+              ],
+              [
+                14.52,
+                14.7
+              ],
+              [
+                14.7,
+                14.98
+              ],
+              [
+                14.98,
+                15.34
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 12.98,
+                "rightStart": 12.98
+              },
+              {
+                "word": 7,
+                "leftEnd": 13.82,
+                "rightStart": 13.82
+              }
+            ]
+          },
+          "recallBlanks": [
+            "I'd prefer to",
+            "before we change"
+          ]
+        },
+        {
+          "id": "example-6",
+          "before": "",
+          "answer": "I'd prefer to speak with your GP before we give you new exercises.",
+          "after": "",
+          "ko": "새 운동을 안내하기 전에 주치의와 먼저 이야기하는 게 좋겠어요.",
+          "blanks": [
+            "speak with your GP",
+            "we give you new exercises"
+          ],
+          "chunks": {
+            "basic": [
+              "I'd prefer to speak with your GP",
+              "before we give you new exercises."
+            ],
+            "fine": [
+              "I'd prefer to",
+              "speak with your GP",
+              "before we give you new exercises."
+            ]
+          },
+          "recording": {
+            "text": "I'd prefer to speak with your GP before we give you new exercises.",
+            "start": 15.707,
+            "end": 19.722,
+            "words": [
+              [
+                15.96,
+                16.22
+              ],
+              [
+                16.22,
+                16.4
+              ],
+              [
+                16.4,
+                16.58
+              ],
+              [
+                16.58,
+                16.78
+              ],
+              [
+                16.78,
+                16.96
+              ],
+              [
+                16.96,
+                17.14
+              ],
+              [
+                17.14,
+                17.56
+              ],
+              [
+                17.56,
+                18.0
+              ],
+              [
+                18.0,
+                18.16
+              ],
+              [
+                18.16,
+                18.3
+              ],
+              [
+                18.3,
+                18.46
+              ],
+              [
+                18.46,
+                18.6
+              ],
+              [
+                18.6,
+                19.14
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 16.58,
+                "rightStart": 16.58
+              },
+              {
+                "word": 7,
+                "leftEnd": 17.56,
+                "rightStart": 17.56
+              }
+            ]
+          },
+          "recallBlanks": [
+            "I'd prefer to",
+            "before we give"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "once",
+      "title": "Once you've ___, we can ___",
+      "meaning": "이후 치료 계획 안내하기",
+      "explanation": "확인이 끝난 뒤 함께할 다음 단계를 제안해 보세요.",
+      "emphasis": [
+        "Once",
+        "we can"
+      ],
+      "exercises": [
+        {
+          "id": "dialogue-14",
+          "before": "",
+          "answer": "Once you've had that checked, we can review your treatment plan.",
+          "after": "",
+          "ko": "확인을 받으신 뒤에 치료 계획을 다시 검토할 수 있어요.",
+          "blanks": [
+            "had that checked",
+            "review your treatment plan"
+          ],
+          "chunks": {
+            "basic": [
+              "Once you've had that checked,",
+              "we can review your treatment plan."
+            ],
+            "fine": [
+              "Once you've had that checked,",
+              "we can review your treatment plan."
+            ]
+          },
+          "recording": {
+            "text": "Once you've had that checked, we can review your treatment plan.",
+            "start": 0,
+            "end": 3.2044,
+            "words": [
+              [
+                0,
+                0.5
+              ],
+              [
+                0.5,
+                0.74
+              ],
+              [
+                0.74,
+                0.84
+              ],
+              [
+                0.84,
+                1.0
+              ],
+              [
+                1.0,
+                1.28
+              ],
+              [
+                1.5,
+                1.54
+              ],
+              [
+                1.54,
+                1.68
+              ],
+              [
+                1.68,
+                1.94
+              ],
+              [
+                1.94,
+                2.14
+              ],
+              [
+                2.14,
+                2.4
+              ],
+              [
+                2.4,
+                2.8
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 1.432,
+                "rightStart": 1.432
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/14.m4a"
+          },
+          "recallBlanks": [
+            "Once you've",
+            "we can review"
+          ]
+        },
+        {
+          "id": "example-7",
+          "before": "",
+          "answer": "Once you've spoken to your GP, we can discuss the next steps.",
+          "after": "",
+          "ko": "주치의와 상담하신 뒤에 다음 단계에 대해 이야기할 수 있어요.",
+          "blanks": [
+            "spoken to your GP",
+            "discuss the next steps"
+          ],
+          "chunks": {
+            "basic": [
+              "Once you've spoken to your GP,",
+              "we can discuss the next steps."
+            ],
+            "fine": [
+              "Once you've spoken to your GP,",
+              "we can discuss the next steps."
+            ]
+          },
+          "recording": {
+            "text": "Once you've spoken to your GP, we can discuss the next steps.",
+            "start": 19.722,
+            "end": 23.4,
+            "words": [
+              [
+                20.02,
+                20.16
+              ],
+              [
+                20.16,
+                20.44
+              ],
+              [
+                20.44,
+                20.66
+              ],
+              [
+                20.66,
+                20.9
+              ],
+              [
+                20.9,
+                21.02
+              ],
+              [
+                21.02,
+                21.42
+              ],
+              [
+                21.62,
+                21.8
+              ],
+              [
+                21.8,
+                21.96
+              ],
+              [
+                21.96,
+                22.24
+              ],
+              [
+                22.24,
+                22.46
+              ],
+              [
+                22.46,
+                22.6
+              ],
+              [
+                22.6,
+                22.98
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 6,
+                "leftEnd": 21.607,
+                "rightStart": 21.607
+              }
+            ]
+          },
+          "recallBlanks": [
+            "Once you've",
+            "we can discuss"
+          ]
+        },
+        {
+          "id": "example-8",
+          "before": "",
+          "answer": "Once we've received the results, we can review your treatment plan.",
+          "after": "",
+          "ko": "검사 결과를 받은 뒤에 치료 계획을 다시 검토할 수 있어요.",
+          "blanks": [
+            "received the results",
+            "review your treatment plan"
+          ],
+          "chunks": {
+            "basic": [
+              "Once we've received the results,",
+              "we can review your treatment plan."
+            ],
+            "fine": [
+              "Once we've received the results,",
+              "we can review your treatment plan."
+            ]
+          },
+          "recording": {
+            "text": "Once we've received the results, we can review your treatment plan.",
+            "start": 23.4,
+            "end": 26.6565,
+            "words": [
+              [
+                23.7,
+                23.86
+              ],
+              [
+                23.86,
+                24.12
+              ],
+              [
+                24.12,
+                24.36
+              ],
+              [
+                24.36,
+                24.52
+              ],
+              [
+                24.52,
+                24.8
+              ],
+              [
+                25.04,
+                25.06
+              ],
+              [
+                25.06,
+                25.2
+              ],
+              [
+                25.2,
+                25.46
+              ],
+              [
+                25.46,
+                25.66
+              ],
+              [
+                25.66,
+                25.9
+              ],
+              [
+                25.9,
+                26.28
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 24.952,
+                "rightStart": 24.952
+              }
+            ]
+          },
+          "recallBlanks": [
+            "Once we've received",
+            "we can review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "title": "Whole sentences",
+      "meaning": "핵심 문장 통째로 익히기",
+      "explanation": "환자의 불안에 공감하고, 진료 권유와 악화 시 행동을 자연스럽게 전달해 보세요.",
+      "emphasis": [],
+      "exercises": [
+        {
+          "id": "dialogue-7",
+          "before": "",
+          "answer": "I can understand why you'd be worried.",
+          "after": "",
+          "ko": "걱정되실 수 있다는 걸 이해해요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "I can understand",
+              "why you'd be worried."
+            ],
+            "fine": [
+              "I can understand",
+              "why you'd be worried."
+            ]
+          },
+          "recording": {
+            "text": "I can understand why you'd be worried.",
+            "start": 0,
+            "end": 2.4846,
+            "words": [
+              [
+                0,
+                0.38
+              ],
+              [
+                0.38,
+                0.52
+              ],
+              [
+                0.52,
+                1.0
+              ],
+              [
+                1.0,
+                1.34
+              ],
+              [
+                1.34,
+                1.54
+              ],
+              [
+                1.54,
+                1.66
+              ],
+              [
+                1.66,
+                1.98
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 3,
+                "leftEnd": 1.0,
+                "rightStart": 1.0
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/07.m4a"
+          },
+          "recallBlanks": [
+            "can understand",
+            "you'd be worried"
+          ]
+        },
+        {
+          "id": "dialogue-10",
+          "before": "",
+          "answer": "It's hard to say at this stage.",
+          "after": "",
+          "ko": "지금 단계에서는 단정하기 어려워요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "It's hard to say",
+              "at this stage."
+            ],
+            "fine": [
+              "It's hard to say",
+              "at this stage."
+            ]
+          },
+          "recording": {
+            "text": "It's hard to say at this stage.",
+            "start": 0,
+            "end": 2.0434,
+            "words": [
+              [
+                0,
+                0.52
+              ],
+              [
+                0.52,
+                0.64
+              ],
+              [
+                0.64,
+                0.82
+              ],
+              [
+                0.82,
+                0.98
+              ],
+              [
+                0.98,
+                1.12
+              ],
+              [
+                1.12,
+                1.26
+              ],
+              [
+                1.26,
+                1.6
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 4,
+                "leftEnd": 0.98,
+                "rightStart": 0.98
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/10.m4a"
+          },
+          "recallBlanks": [
+            "hard to say",
+            "this stage"
+          ]
+        },
+        {
+          "id": "dialogue-17",
+          "before": "",
+          "answer": "I'd suggest seeing your GP first.",
+          "after": "",
+          "ko": "먼저 주치의를 만나 보시는 걸 권해요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "I'd suggest",
+              "seeing your GP first."
+            ],
+            "fine": [
+              "I'd suggest",
+              "seeing your GP first."
+            ]
+          },
+          "recording": {
+            "text": "I'd suggest seeing your GP first.",
+            "start": 0,
+            "end": 2.8561,
+            "words": [
+              [
+                0,
+                0.48
+              ],
+              [
+                0.48,
+                0.88
+              ],
+              [
+                0.88,
+                1.12
+              ],
+              [
+                1.12,
+                1.4
+              ],
+              [
+                1.4,
+                1.76
+              ],
+              [
+                1.76,
+                2.4
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 2,
+                "leftEnd": 0.88,
+                "rightStart": 0.88
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/17.m4a"
+          },
+          "recallBlanks": [
+            "I'd suggest",
+            "your GP"
+          ]
+        },
+        {
+          "id": "dialogue-25",
+          "before": "",
+          "answer": "If your symptoms get worse, don't wait for your appointment.",
+          "after": "",
+          "ko": "증상이 악화되면 예약일까지 기다리지 마세요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "If your symptoms get worse,",
+              "don't wait for your appointment."
+            ],
+            "fine": [
+              "If your symptoms get worse,",
+              "don't wait for your appointment."
+            ]
+          },
+          "recording": {
+            "text": "If your symptoms get worse, don't wait for your appointment.",
+            "start": 0,
+            "end": 2.6935,
+            "words": [
+              [
+                0,
+                0.42
+              ],
+              [
+                0.42,
+                0.56
+              ],
+              [
+                0.56,
+                0.82
+              ],
+              [
+                0.82,
+                1.1
+              ],
+              [
+                1.1,
+                1.36
+              ],
+              [
+                1.58,
+                1.7
+              ],
+              [
+                1.7,
+                1.8
+              ],
+              [
+                1.8,
+                1.98
+              ],
+              [
+                1.98,
+                2.08
+              ],
+              [
+                2.08,
+                2.36
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 5,
+                "leftEnd": 1.512,
+                "rightStart": 1.512
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/25.m4a"
+          },
+          "recallBlanks": [
+            "symptoms get worse",
+            "don't wait"
+          ]
+        },
+        {
+          "id": "dialogue-26",
+          "before": "",
+          "answer": "Please seek medical attention sooner.",
+          "after": "",
+          "ko": "더 일찍 의료진의 진료를 받으세요.",
+          "blanks": [],
+          "chunks": {
+            "basic": [
+              "Please seek",
+              "medical attention sooner."
+            ],
+            "fine": [
+              "Please seek",
+              "medical attention sooner."
+            ]
+          },
+          "recording": {
+            "text": "Please seek medical attention sooner.",
+            "start": 0,
+            "end": 2.0434,
+            "words": [
+              [
+                0,
+                0.36
+              ],
+              [
+                0.36,
+                0.63
+              ],
+              [
+                0.63,
+                0.88
+              ],
+              [
+                0.88,
+                1.36
+              ],
+              [
+                1.36,
+                1.7
+              ]
+            ],
+            "cuts": [
+              {
+                "word": 2,
+                "leftEnd": 0.63,
+                "rightStart": 0.63
+              }
+            ],
+            "url": "./audio/week-09/sentences-2026-12-30-v1/female/26.m4a"
+          },
+          "recallBlanks": [
+            "seek medical attention"
+          ]
+        }
+      ]
+    }
+  ],
+  "startWithChunks": true
+}

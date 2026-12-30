@@ -6602,7 +6602,8 @@
             }
           }
         ]
-      }
+      },
+      "patternStudy": true
     }
   ]
 }
